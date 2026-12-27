@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Square One Roofing</title>
+<meta name="description" content="Start a roofing company in Lancaster County with a truck, a notebook and $3,000. Bid jobs, beat the dark, hire crews and sell for a high score.">
+<meta property="og:title" content="Square One Roofing">
+<meta property="og:description" content="Start a roofing company in Lancaster County with a truck, a notebook and $3,000. Bid jobs, beat the dark, hire crews and sell for a high score.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1558b8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231558b8'/%3E%3Cpath d='M4 18 16 7l12 11' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#12181f);--ink:light-dark(#16202b,#edf2f7);--dim:light-dark(#52606e,#a3b1bf);--line:light-dark(#d3dbe3,#2f3b47);--card:light-dark(#eef3f8,#1c2630);--blue:#1558b8;--link:light-dark(#1558b8,#7db4ff);--hot:#e8501f;--good:light-dark(#19733f,#66d190);--bad:light-dark(#bf2d14,#ff8f73)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Barlow,system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,.big{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0}
+h2{font-size:26px}h3{font-size:20px}p{margin:0}
+button{font:600 16px/1.15 Barlow,system-ui,sans-serif;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:8px 14px;cursor:pointer;touch-action:manipulation}
+button.go{background:var(--hot);border-color:var(--hot);color:#fff}button.blue{background:var(--blue);border-color:var(--blue);color:#fff}
+button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,input:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+input[type=range]{width:100%;height:44px;accent-color:var(--hot);margin:0}
+input[type=text]{font:600 18px Barlow,sans-serif;width:100%;min-height:48px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.dim{color:var(--dim)}.good{color:var(--good)}.bad{color:var(--bad)}small{font-size:14px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.sp{justify-content:space-between}.row>.x{flex:1}
+.kv{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px solid var(--line)}.kv b{font-variant-numeric:tabular-nums;text-align:right}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#app{height:100%;max-width:620px;margin:auto;display:flex;flex-direction:column;position:relative}
+#top{background:var(--blue);color:#fff;padding:8px 14px;display:grid;grid-template-columns:1fr auto;gap:0 12px;align-items:center}
+#cash{font-size:32px}#top small{color:#dce9ff}#date{font-weight:600;text-align:right}
+#yard{display:block;width:100%;height:clamp(150px,27vh,230px);flex:none}
+#main{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:14px;-webkit-overflow-scrolling:touch}
+#main>*{flex:none}
+.item{background:var(--card);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.goal{background:var(--blue);color:#fff}.goal .dim{color:#dce9ff}
+.fc{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;text-align:center;font-size:14px;line-height:1.25}.fc svg{width:28px;height:28px;display:block;margin:2px auto}
+.bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--hot)}
+nav{display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--line);background:var(--bg);padding-bottom:4px}
+nav button{border:0;background:none;border-radius:0;padding:6px 0;font-size:14px;display:grid;justify-items:center;gap:2px;color:var(--dim);position:relative;min-height:54px}
+nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+nav button.on{background:none;color:var(--link);font-weight:700}
+nav i{position:absolute;top:3px;left:calc(50% + 8px);background:var(--hot);color:#fff;font:700 13px/18px Barlow;min-width:18px;border-radius:9px;padding:0 4px}
+#veil,#roof,#start{position:absolute;inset:0;z-index:5}
+#veil{background:#0a1018b8;display:flex;align-items:flex-end;z-index:9}
+#sheet{background:var(--bg);width:100%;max-height:92%;overflow-y:auto;border-radius:16px 16px 0 0;padding:20px 16px 22px;display:flex;flex-direction:column;gap:12px}
+#roof{background:var(--bg);display:flex;flex-direction:column}
+#rc{flex:1;width:100%;min-height:0;touch-action:none;display:block}
+#rp{padding:10px 14px 14px;display:flex;flex-direction:column;gap:8px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.three button,.two button{padding:6px 4px}
+.sun{height:16px;border-radius:8px;background:linear-gradient(90deg,#ffd36b,#ff8f4a 75%,#3a3f78);position:relative}.sun i{position:absolute;top:-4px;width:24px;height:24px;border-radius:50%;background:#fff3c4;border:3px solid #e8501f;margin-left:-12px}
+#start{background:#1558b8;color:#fff;display:flex;flex-direction:column}#start canvas{flex:1;width:100%;min-height:0;display:block}#start div{padding:20px 18px 26px;display:flex;flex-direction:column;gap:12px}#start h1{font-size:50px;font-weight:800}
+.note{background:#fffef6;color:#1b2733;border-radius:6px;padding:0 14px 6px 34px;background-image:linear-gradient(90deg,transparent 24px,#e98a8a 24px,#e98a8a 25px,transparent 25px),repeating-linear-gradient(transparent 0 29px,#bcd3ee 29px 30px,transparent 30px 32px);line-height:32px}
+.note b{float:right;font-variant-numeric:tabular-nums}.note div{overflow:hidden}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{padding:6px 10px;line-height:1.2}
+#meter{position:relative;height:56px;border-radius:8px;background:linear-gradient(90deg,#b9402a 0 30%,#e3b341 30% 42%,#2f9a5a 42% 58%,#e3b341 58% 70%,#b9402a 70%)}#meter i{position:absolute;top:-6px;bottom:-6px;width:6px;margin-left:-3px;background:var(--ink);border-radius:3px;outline:2px solid var(--bg)}
+#lawn{position:relative;height:250px;border-radius:10px;background:#4f8a3d;touch-action:none;overflow:hidden}#lawn i{position:absolute;width:18px;height:4px;background:#e4e9ee;box-shadow:0 2px 0 #23401b}
+#toast{position:absolute;left:16px;right:16px;top:10px;z-index:12;background:var(--ink);color:var(--bg);border-radius:8px;padding:12px 14px;font-weight:600;pointer-events:none}
+.cols{display:flex;align-items:flex-end;gap:6px;height:110px}.cols div{flex:1;text-align:center;font-size:13px;display:flex;flex-direction:column;justify-content:flex-end;height:100%}.cols i{display:block;background:var(--link);border-radius:3px 3px 0 0;min-height:2px}
+#sheet>*{flex:none}
+.stp{display:grid;grid-template-columns:48px 1fr 48px;gap:8px;align-items:center;text-align:center;line-height:1.25}.stp button{padding:0}
+.rec{display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--line);padding-top:10px}
+#coach{background:#ffd84a;color:#1b2733;padding:10px 14px;display:flex;gap:10px;align-items:center;font-weight:600;line-height:1.35;flex:none}#coach p{flex:1}#coach button{background:none;border-color:#1b2733;color:#1b2733;flex:none}
+.tip{background:#ffd84a;color:#1b2733;padding:10px 12px;border-radius:8px;font-weight:600;line-height:1.35}
+.pt{outline:4px solid #ffb800;outline-offset:1px}nav .pt{outline-offset:-4px}
+.chat{display:flex;flex-direction:column;gap:8px}.chat p{background:var(--card);border-radius:14px 14px 14px 4px;padding:10px 13px;max-width:88%;align-self:flex-start}.chat p.me{background:var(--blue);color:#fff;border-radius:14px 14px 4px 14px;align-self:flex-end}
+.hs{list-style:none;margin:0;padding:0}.hs li{display:grid;grid-template-columns:24px 1fr auto;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);line-height:1.25}.hs li.me{background:var(--blue);color:#fff;padding:8px;border-radius:8px}.hs li.me .dim{color:#dce9ff}
+[hidden]{display:none!important}
+</style>
+<div id="app">
+<header id="top"><div class="big" id="cash"></div><div id="date"></div><small id="stars"></small><small id="left" style="text-align:right"></small></header>
+<canvas id="yard" role="img" aria-label="Your yard, truck and shop"></canvas>
+<div id="coach" hidden></div>
+<main id="main"></main>
+<nav id="nav"></nav>
+<section id="roof" hidden><canvas id="rc" aria-label="The roof. Drag across it to work."></canvas><div id="rp"></div></section>
+<section id="start" hidden><canvas id="sc"></canvas><div><h1>Square One</h1><p>You have a truck, a notebook and $3,000. Build the biggest roofing company in Lancaster County.</p><label for="cname">Company name</label><input type="text" id="cname" maxlength="26" value="Square One Roofing"><label for="pname">Your name, for your family's list (optional)</label><input type="text" id="pname" maxlength="18" autocomplete="given-name"><button class="go" data-a="begin">Start the company</button><button data-a="usecode" style="background:none;border-color:#fff">I have a save code</button><button data-a="ul" style="background:none;border-color:#fff">Load a backup file</button><button data-a="scores" style="background:none;border-color:#fff">Biggest sales</button></div></section>
+<div id="veil" hidden><div id="sheet" role="dialog" aria-modal="true"></div></div>
+<div id="toast" role="status" hidden></div>
+</div>
+<script>
+{
+const $=i=>document.getElementById(i);
+const R=Math.random, ri=(a,b)=>a+Math.floor(R()*(b-a+1)), rf=(a,b)=>a+R()*(b-a), pick=a=>a[Math.floor(R()*a.length)], cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+const usd=n=>(n<0?'-$':'$')+Math.abs(Math.round(n)).toLocaleString('en-US');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+
+/* ---------- game data (tune here) ---------- */
+const TOWNS=['Lancaster','Lititz','Ephrata','Manheim','Strasburg','Columbia','Mount Joy','Elizabethtown','New Holland','Willow Street','Millersville','Quarryville'];
+const LAST=['Stoltzfus','Martin','Weaver','Herr','Garcia','Nolt','Rivera','Brubaker','Hess','Miller','Nguyen','Landis','Zook','Kauffman','Ortiz','Shenk','Burkhart','Groff'];
+const FIRST=['Mike','Luis','Dave','Tyler','Jose','Sam','Kenny','Andre','Marcus','Eli','Rosa','Cody','Hector','Dana','Pete','Troy','Nate','Gabe'];
+const PITCH=[[0,'Flat',1],[4,'4/12',1.054],[6,'6/12',1.118],[8,'8/12',1.202],[10,'10/12',1.302],[12,'12/12',1.414]];
+const fac=p=>PITCH.find(x=>x[0]===p)[2];
+const LIGHT=[9.5,10.25,11.5,12,12.5,12.5,12.5,12,11.5,10.75,9.75,9.5];
+const SEASON=[.5,.55,1,1.2,1.2,1.1,1,1,1.2,1.2,.9,.5];
+const KIND={
+ repair:{n:'Repair',foot:[120,260],p:[4,6,6,8],com:0},
+ garage:{n:'Garage',foot:[380,720],p:[4,6,6],com:0},
+ ranch:{n:'Ranch house',foot:[1100,1750],p:[4,6,6],com:0},
+ colonial:{n:'Colonial',foot:[1200,2000],p:[6,8,8],com:0},
+ farm:{n:'Farmhouse',foot:[1300,2200],p:[8,10,12],com:0},
+ shop:{n:'Corner store',foot:[1800,3800],p:[0],com:1},
+ church:{n:'Fellowship hall',foot:[4000,7500],p:[0],com:1},
+ ware:{n:'Warehouse',foot:[9000,24000],p:[0],com:1}};
+const MOOD=[['Getting three quotes. Watching every dollar.',-.09],['Seems reasonable. Comparing two companies.',0],['Wants it done right the first time.',.07],['Leak over the baby\'s room. Wants it done fast.',.1],['Friendly. Already likes you.',.05]];
+const TOOLS={
+ kit:['Ladder, harness and hand tools',650,'You can\'t get on a roof without it.'],
+ papers:['State registration and insurance',260,'Needed before you can sign a contract. Adds $280 a month.'],
+ nailer:['Roofing nailer and compressor',900,'Lay shingles about 40% faster than by hand.'],
+ magnet:['Rolling magnet',120,'Picks up nails faster, with a wider sweep.'],
+ jacks:['Roof jacks and planks',600,'Work steep roofs (8/12 and up) faster and safer.'],
+ drone:['Measuring drone',1200,'Cuts an inspection from 1.5 hours to 45 minutes.'],
+ power:['Power tear-off shovels',2200,'Tear-off goes 25% faster.'],
+ trailer:['Dump trailer',7500,'Haul your own tear-off. Dump fees drop 60%.'],
+ van:['Service truck',16000,'Your estimator uses it for maintenance visits. Adds $350 a month.'],
+ hoist:['Shingle hoist',5500,'Everything on the roof goes 7% faster.'],
+ tpo:['Hot-air welder and TPO training',18000,'Opens white TPO roofs. More commercial leads, better prices and faster seams than rubber.'],
+ cam:['Infrared moisture camera',14000,'Maintenance visits find almost twice as many paid repairs, and contracts go up 12%.'],
+ rails:['Safety rails and warning lines',18000,'Cuts injuries in half and keeps OSHA happy.'],
+ soft:['Tablets and job software',6500,'Your estimator can bid one more lead a day.'],
+ boom:['Boom truck',85000,'Lifts rubber and insulation straight to the roof. Commercial work goes 8% faster. Adds $600 a month.'],
+ shop:['Rent a shop',2800,'First month and deposit. Adds $1,400 a month. Lets you run more than one truck.'],
+ rubber:['Rubber roofing kit and training',4500,'Seam rollers, screw guns, adhesive gear and a manufacturer course.'],
+ cins:['Commercial insurance and bonding',3500,'Lets you bid commercial buildings. Adds $900 a month.']};
+const ADS={
+ site:['Website',900,'Brings a slow trickle of leads.'],
+ wrap:['Truck lettering',1400,'Every drive is an ad.']};
+const FAC={T:'Tear off',D:'Dry in',S:'Shingle'}, FACR={T:'Tear off',D:'Insulate',S:'Lay rubber'};
+const PACE={c:['Careful',1.2,.985],s:['Steady',1,.93],r:['Rush',.78,.78]};
+const MATS=170, MATR=470, BURDEN=1.35, DRAW=850, MATT=455;
+const matRate=j=>(j.com?(j.sys==='tpo'?MATT:MATR):MATS)*(S?.matUp?.till>S.day?1+S.matUp.p/100:1), sysName=j=>j.sys==='tpo'?'TPO':'rubber';
+const ROLE={labor:['Laborer',.6,20],roofer:['Roofer',1,29],foreman:['Foreman',1.1,39]};
+
+/* ---------- state ---------- */
+let S=null, touched=false, tab='today';
+const T0=Date.UTC(2027,2,1);
+const dt=d=>new Date(T0+d*864e5), mon=(d=S.day)=>dt(d).getUTCMonth(), dow=(d=S.day)=>dt(d).getUTCDay();
+const dstr=(d,o={weekday:'short',month:'short',day:'numeric'})=>dt(d).toLocaleDateString('en-US',{...o,timeZone:'UTC'});
+const mk=(d=S.day)=>dt(d).toISOString().slice(0,7);
+const len=()=>LIGHT[mon()], left=()=>Math.max(0,len()-S.used), wx=()=>S.wx[0].w;
+const wet=w=>w==='rain'||w==='storm'||w==='snow';
+const clock=h=>{const m=Math.round((7+h)*60),H=Math.floor(m/60);return((H+11)%12+1)+':'+String(m%60).padStart(2,'0')+(H<12?' am':' pm')};
+const has=t=>!!S.own[t], comOK=()=>has('rubber')&&has('cins');
+const stars=()=>S.rev.length?S.rev.slice(-25).reduce((a,b)=>a+b,0)/Math.min(25,S.rev.length):0;
+const credit=()=>{const r=Math.min(150000,2000+S.rev$*.12);return S.rev.length>2&&stars()<2.6?r/2:r};
+const crewOf=c=>S.crew.filter(w=>w.c===c&&!w.out), power=(c,me)=>(me?1:0)+crewOf(c).reduce((a,w)=>a+w.s*(.75+w.m*.003),0);
+const boss=c=>crewOf(c).find(w=>w.r==='foreman');
+function book(cat,a){S.cash+=a;const b=S.books[mk()]??={};b[cat]=(b[cat]||0)+a;if(cat==='Jobs'||cat==='Maintenance')S.rev$+=a}
+function genWx(d){const m=mon(d),x=R();let w=x<.42?'sun':x<.68?'cloud':x<.76?'wind':x<.95?'rain':'storm';
+ if(m<2||m===11){if(w==='rain'&&R()<.6||w==='storm')w='snow'}else if((m===6||m===7)&&w==='sun'&&R()<.5)w='hot';
+ if(d<4&&wet(w))w='sun';return{d,w,p:wet(w)?ri(55,90):w==='cloud'?ri(25,50):ri(0,20)}}
+function next(d){d++;return dow(d)===0?d+1:d}
+function fillWx(){let d=S.wx.length?next(S.wx.at(-1).d):S.day;while(S.wx.length<5){S.wx.push(genWx(d));d=next(d)}}
+function fresh(name){S={v:1,name,cash:3000,day:0,used:0,own:{},wx:[],leads:[],jobs:[],crew:[],apps:[],trucks:1,rev:[],rev$:0,books:{},ar:[],cb:[],owed:0,done:0,com:0,signs:[],storm:0,ads:0,board:0,est:0,office:0,margin:35,red:0,id:1,worked:{},goal:0,knocks:0,over:0,t:0,roof:null,lunch:0};fillWx()}
+function newLead(com,k){
+ const n=S.done;
+ k??=com?pick(S.com<2?['shop','shop','church']:['shop','church','church','ware','ware']):pick(n<2?['repair','garage','garage']:n<7?['repair','garage','garage','ranch']:n<12?['repair','garage','ranch','ranch','colonial']:['repair','garage','ranch','ranch','colonial','colonial','farm']);
+ const K=KIND[k],foot=Math.round(ri(...K.foot)/10)*10,p=pick(K.p),cut=!K.com&&R()<.35,layers=K.com?1:R()<.22?2:1,sq=foot*fac(p)/100,[mt,me]=pick(MOOD);
+ const sys=K.com&&has('tpo')&&R()<.45?'tpo':'';const rate=K.com?(sys?1070:1010):480+(layers-1)*75+(p>=10?130:p>=8?60:0)+(cut?25:0);
+ const fair=((K.com?1500:450)+sq*rate)*rf(.95,1.06);
+ return{id:S.id++,k,com:K.com,sys,town:pick(TOWNS),who:K.com?pick(LAST)+(k==='church'?' Community Church':k==='shop'?' Market':' Supply'):pick(LAST),foot,p,cut,layers,sq,fair,mood:mt,me,st:'new',exp:S.day+ri(7,11),waste:K.com?.06:(cut?.14:.09)+rf(-.015,.015)}}
+function addLead(com,k,free){if(com&&comOK()&&!free){if(!mktLeft()&&!k)return;mkt().u++}
+ if(com&&S.leads.length>=16){const i=S.leads.findIndex(l=>!l.com&&l.st!=='bid');if(i>=0)S.leads.splice(i,1)} // a full board makes room for commercial
+ if(S.leads.length<16){const l=newLead(com,k);S.leads.push(l);return l}}
+
+/* ---------- job maths ---------- */
+function mh(j,op){
+ if(j.com)return{T:.9,D:1.1,S:j.sys==='tpo'?1.4:1.7}[op]*(op==='T'&&has('power')?.75:1)*(has('hoist')?.93:1)*(has('boom')?.92:1);
+ const st=j.p>=10?(has('jacks')?1.2:1.45):j.p>=8?(has('jacks')?1.08:1.22):1;
+ return(op==='T'?(.75+.5*(j.layers-1))*(has('power')?.75:1):op==='D'?.3:has('nailer')?1.05:1.75)*st*(has('hoist')?.93:1)}
+const total=j=>j.sq*(mh(j,'T')+mh(j,'D')+mh(j,'S'))+3+j.sq*.05;
+const dumpRate=()=>has('trailer')?9:24;
+const permit=j=>j.k==='repair'?0:j.com?450:85;
+function costs(l,e){const area=l.foot*fac(e.f),sq=area/100,ord=sq*(1+e.w/100),t={...l,sq};
+ const mat=ord*matRate(l),dump=sq*dumpRate()*(l.com?1.4:l.layers)+(l.k==='repair'?20:has('trailer')?0:180),hrs=total(t);
+ const hands=crewOf(0),pw=power(0,1),hired=pw-1,wage=hands.reduce((a,w)=>a+w.w,0)*BURDEN,lab=hrs/pw*wage;
+ return{area,sq,ord,mat,dump,per:permit(l),hrs,lab,days:Math.max(1,Math.ceil(hrs/pw/(len()-1))),cost:mat+dump+permit(l)+lab,price:Math.round(area*e.r/10)*10}}
+const winP=(l,price,tight)=>{const n=S.rev.length,rep=n?cl((stars()-4)*.09+Math.min(n,20)*.003,-.25,.13):-.05;return cl(1/(1+Math.exp(-12*(rep+l.me+1-price/l.fair+(tight||0))-.3)),.01,.96)};
+function sendBid(l,e){const c=costs(l,e);l.st='bid';l.bid={price:c.price,ord:c.ord,prom:c.days+e.pr,area:c.area,cost:c.cost,win:winP(l,c.price,e.pr===1?.03:e.pr===5?-.04:0)*rivMul(l,c.price)};l.dec=l.k==='repair'?S.day:next(S.day+ri(0,l.com?4:1));l.exp=1e9;if(S.tut&&!S.done&&l.bid.price<=l.fair*1.12)l.bid.win=1}
+function makeJob(l){
+ const b=l.bid,n=cl(l.sq,l.k==='repair'?8:15,48),cols=Math.max(3,Math.round(Math.sqrt(n*1.7))),rows=Math.max(2,Math.round(n/cols)),N=cols*rows;
+ const dep=l.k==='repair'?0:Math.round(b.price*(l.com?.3:.34));
+ const j={id:l.id,k:l.k,com:l.com,sys:l.sys,who:l.who,town:l.town,p:l.p,cut:l.cut,layers:l.layers,sq:l.sq,waste:l.waste,fair:l.fair,cols,rows,cs:l.sq/N,g:Array(N).fill(0),rot:Array.from({length:N},()=>R()<.07?1:0),price:b.price,dep,ord:b.ord,use:0,prom:b.prom,by:S.day+16,on:0,crew:0,start:0,qs:0,qn:0,flash:null,clean:null,dmg:0,extra:0,cost:0,tarp:0,col:pick(['#3c4148','#4c4038','#364452','#59493f'])};
+ j.crew=staffed().reduce((a,c)=>truckDays(c)<truckDays(a)?c:a);
+ S.jobs.push(j);if(l.com&&comOK())mkt().w++;if(dep)book('Jobs',dep);return j}
+// days of work booked: per truck, and across staffed trucks with half credit for bids still out
+const leftMh=j=>total(j)*(1-j.g.reduce((a,b)=>a+b,0)/(3*j.g.length));
+const staffed=()=>{const t=[...Array(S.trucks).keys()].filter(c=>crewOf(c).length);return t.length?t:[0]};
+const daysFor=(h,p)=>Math.max(1,Math.ceil(h/Math.max(1,p)/9)); // a crew does one roof a day, so round up
+const truckDays=c=>S.jobs.filter(j=>j.crew===c).reduce((a,j)=>a+daysFor(leftMh(j),power(c)),0);
+// crew days still open across staffed trucks, less half of the bids still out
+const openDays=()=>{const t=staffed(),pw=t.reduce((a,c)=>a+power(c),0)/t.length;return(disp()?t.length*target()-S.jobs.reduce((a,j)=>a+daysFor(leftMh(j),pw),0):t.reduce((a,c)=>a+Math.max(0,target()-truckDays(c)),0))-S.leads.filter(l=>l.st==='bid').reduce((a,l)=>a+daysFor(total(l),pw)*.5,0)};
+const estList=()=>S.leads.filter(l=>l.st!=='bid'&&(!S.estCom||l.com)).sort((a,b)=>b.sq-a.sq);
+const target=()=>S.bookTo??8;
+// supplier account: materials now, bill due in 30 days
+const bills=()=>S.bills??=[], onAcct=()=>bills().reduce((a,b)=>a+b.a,0);
+const supLimit=()=>S.sup?Math.min(400000,(10000+S.rev$*.2)*(1+Math.min(10,S.ontime||0)*.1)):0;
+const supRoom=()=>bills().some(b=>b.late)?0:Math.max(0,supLimit()-onAcct());
+const matCost=j=>j.ord*matRate(j);
+const canBuy=a=>supRoom()>=a||S.cash+credit()>=a;
+function buyMat(j,a,cash){if(!cash&&supRoom()>=a){j.cost+=a;bills().push({who:j.who,a,due:S.day+30})}else jcost(j,'Materials',a)}
+function payBill(b){book('Materials',-b.a);S.bills=bills().filter(x=>x!==b);if(b.late){S.ontime=0}else S.ontime=(S.ontime||0)+1}
+// invoice advance: 80% of a finished commercial invoice now, for 3%
+const canAdv=a=>a.com!==0&&!a.adv&&/Market|Church|Supply/.test(a.who);
+function advance(a){const t=a.a;book('Jobs',t*.8);book('Financing fees',-t*.03);a.a=t*.2;a.adv=1}
+const jcost=(j,cat,a)=>{book(cat,-a);j.cost+=a};
+function startJob(j,cash){if(j.start)return;j.start=1;
+ buyMat(j,matCost(j),cash);jcost(j,'Dump and permits',permit(j)+j.sq*dumpRate()*(j.com?1.4:j.layers)+(j.k==='repair'?20:has('trailer')?0:180))}
+function can(j,i,op){const s=j.g[i],b=i+j.cols,low=b<j.g.length?j.g[b]:3;
+ if(op==='T')return s===0;if(op==='D')return s===1&&(j.com||low>=2);return s===2&&(j.com||low===3)}
+function doCell(j,i,op,q){
+ j.g[i]={T:1,D:2,S:3}[op];
+ if(op==='D'&&j.rot[i]){jcost(j,'Materials',70);j.extra+=115;j.rot[i]=0}
+ if(op==='S'){j.use+=j.cs*(1+j.waste);j.qs+=q;j.qn++}}
+const short=j=>j.use>j.ord+.05;
+const roofDone=j=>j.g.every(x=>x===3);
+function supply(j){const a=Math.max(1,j.sq*.08);j.ord+=a;buyMat(j,a*matRate(j)*1.25)}
+function payHours(c,h,j){crewOf(c).forEach(w=>{const a=w.w*h*BURDEN;S.owed+=a;j.cost+=a})}
+function finish(j){
+ const Q=.6*(j.qs/Math.max(1,j.qn))+.4*j.flash,late=Math.max(0,j.on-j.prom);
+ let st=5.15-(1-Q)*6-late*.45-(j.clean<.7?.8:0)-(j.dmg?1:0)-(j.price>j.fair*1.15?.3:0)+rf(-.3,.3);st=cl(Math.round(st),1,5);
+ S.rev.push(st);S.done++;if(j.com){clients();S.com++;addClient({who:j.who,town:j.town,sq:j.sq,st})}S.signs.push(S.day);
+ const bal=j.price-j.dep+j.extra;let when;
+ if(j.com){when=S.day+30+(R()<(S.office?.15:.35)?ri(7,20):0)}else if(j.k!=='repair'&&R()<(S.office?.08:.2))when=S.day+ri(6,20);
+ if(when)S.ar.push({who:j.who,a:bal,due:when,com:j.com});else book('Jobs',bal);
+ if(R()<cl((.96-Q)*.95,.01,.5))S.cb.push({who:j.who,town:j.town,day:S.day+ri(6,60),k:j.com});
+ S.jobs=S.jobs.filter(x=>x!==j);
+ const pr=j.price+j.extra-j.cost;
+ return{j,st,late,pr,bal,when,Q}}
+function resultHTML(r){const j=r.j;return`<h2>Job done: ${esc(j.who)}</h2><p class="big" style="font-size:34px;color:var(--hot)" aria-label="${r.st} stars">${'★'.repeat(r.st)}${'☆'.repeat(5-r.st)}</p><p>${reviewText(r)}</p><div><div class="kv"><span>Contract</span><b>${usd(j.price)}</b></div>${j.extra?`<div class="kv"><span>Rotten decking change order</span><b>${usd(j.extra)}</b></div>`:''}<div class="kv"><span>Job costs</span><b>${usd(-j.cost)}</b></div><div class="kv"><span>Job profit</span><b class="${r.pr<0?'bad':'good'}">${usd(r.pr)} (${Math.round(100*r.pr/(j.price+j.extra))}%)</b></div><div class="kv"><span>Days on the roof</span><b>${j.on} (promised ${j.prom})</b></div></div><p class="dim">${r.when?`They owe you ${usd(r.bal)}. ${j.com?'Commercial pays about 30 days out.':'The check is running late.'}`:`Balance of ${usd(r.bal)} paid today.`}</p>`}
+const reviewText=r=>r.j.dmg?'"Water came through the ceiling. They made it right, but still."':r.late>1?'"Good roof, but it dragged on way longer than they said."':r.j.clean<.7?'"Looks great. I found a nail with my tire, though."':r.st>=5?'"On time, spotless yard, beautiful roof. Call these folks."':r.st>=4?'"Solid work. Would hire again."':r.st>=3?'"It\'s fine. Felt a little rushed."':'"I can see crooked courses from the street."';
+
+/* ---------- past clients, sales calls and maintenance contracts ---------- */
+const PLAN=[['Basic',1,.09,800,55,'One inspection a year, with photos.'],['Plus',2,.16,1500,66,'Two visits a year. Drains cleared, small repairs included.'],['Full care',4,.26,2600,78,'Four visits a year, seams and flashing, first in line after a storm.']];
+const feeFor=(c,p)=>Math.round(Math.max(PLAN[p][3],c.sq*100*PLAN[p][2])*(has('cam')?1.12:1)/10)*10;
+function clients(){if(!S.clients){ // older saves kept no client list: rebuild it from open invoices, then fill the rest
+  const nm=S.ar.filter(a=>/Market|Church|Supply/.test(a.who)).map(a=>a.who).slice(-S.com),rv=S.rev.slice(-Math.max(1,S.com));S.clients=[];
+  for(let i=0;i<S.com;i++)addClient({who:nm[i]||pick(LAST)+pick([' Market',' Community Church',' Supply']),town:pick(TOWNS),sq:0,st:rv[i]??4})}return S.clients}
+function addClient(o){const sq=o.sq||(/Supply/.test(o.who)?ri(90,240):/Church/.test(o.who)?ri(40,75):ri(18,38));S.clients.push({id:S.id++,who:o.who,town:o.town,sq,st:o.st,plan:-1,fee:0,next:0,wait:0,visits:0,man:pick(FIRST)+' '+pick(LAST),done:o.sq?S.day:undefined})}
+const signed=()=>clients().filter(c=>c.plan>=0),arr=()=>signed().reduce((a,c)=>a+c.fee,0),due=()=>signed().filter(c=>c.next<=S.day);
+const sellLv=()=>Math.min(10,Math.floor((S.sell||0)/4));
+function doVisit(c){book('Maintenance costs',-ri(50,140));c.visits++;c.next=S.day+Math.round(365/PLAN[c.plan][1]);c.st=Math.min(5,c.st+.25);
+ if(has('cam')){if(!c.cam){c.cam=1;c.fee=Math.round(c.fee*1.12/10)*10}if(R()<.05){const l=addLead(1,undefined,1);if(l){l.rv=0;l.who=c.who;l.town=c.town;l.me=.1;l.mood='Your scan found wet insulation. Wants it replaced.'}}}
+ if(R()<(has('cam')?.45:.24)){const a=Math.round(rf(500,2400)*(has('cam')?1.3:1)/10)*10;book('Maintenance',a);book('Maintenance costs',-a*.35);return a}return 0}
+// each estimator has 9 hours: a visit takes 3, a bid 3 (2.25 with job software), a follow-up call 1
+const EH=9,bidH=()=>has('soft')?2.25:3;
+const followUps=()=>S.noFu?[]:clients().filter(c=>c.plan<0&&c.wait<=S.day&&(c.done===undefined||S.day-c.done>=3)).sort((a,b)=>(b.done||0)-(a.done||0));
+// odds per call: best right after a good job, fading with time and with every "no"; some buildings can't sign at all
+const locked=c=>c.no??=R()<.15?1:0;
+const callOdds=c=>{const age=c.done===undefined?200:S.day-c.done;return cl((c.st>=4.5?.54:c.st>=3.5?.44:c.st>=2.5?.22:.08)*(age>90?.55:age>30?.8:1)*Math.pow(.5,c.tries||0)+Math.min(.06,((S.es||{}).g||0)*.002),0,.65)};
+function followUp(c,log){const e=S.es??={b:0,w:0,l:0,v:0};e.c=(e.c||0)+1;const ok=!locked(c)&&R()<callOdds(c);c.tries=(c.tries||0)+1;
+ if(!ok){c.wait=c.no||c.tries>=3?S.day+400:S.day+60;return 0}
+ const x=R(),k=x<.5?0:x<.87?1:2;c.plan=k;c.fee=feeFor(c,k);c.cam=has('cam')?1:0;c.sgn=S.day;c.tries=0;c.next=S.day+ri(20,80);e.g=(e.g||0)+1;e.f=(e.f||0)+c.fee;log.push(`<b class="good">Estimator signed ${esc(c.who)} to ${PLAN[k][0]} maintenance, ${usd(c.fee)} a year.</b>`);return 1}
+function estDay(log){const n=S.est||0;if(!n)return;let h=n*EH,vis=0,x=0,call=0,sg=0;const vans=Math.min(n,+S.own.van||0);
+ if(!wet(wx()))for(const c of due().sort((a,b)=>a.next-b.next).slice(0,vans*2)){if(h<3)break;x+=doVisit(c);vis++;h-=3}
+ if(vis)log.push(`Your estimator${n>1?'s':''} did ${vis} maintenance visit${vis>1?'s':''}.${x?` They found repairs worth ${usd(x)}.`:''}`);
+ const calls=lim=>{for(const c of followUps().slice(0,lim)){if(h<1)break;sg+=followUp(c,log);call++;h--}};calls(2*n);
+ for(const l of estList()){if(h<bidH()-.01||openDays()<=0)break;h-=bidH();l.st='seen';const e={f:l.p,w:l.com?8:l.cut?16:11,r:0,pr:3};const c=costs(l,e);const lab=c.lab||c.hrs*36;const base=c.mat+c.dump+c.per+lab;let price=Math.min(base/(1-(l.com?S.margin:S.marR??S.margin)/100),l.fair*1.12);if(rivBid(l))price=Math.max(base/(1-(S.low??25)/100),Math.min(price,l.rh*.99));e.r=price/c.area;sendBid(l,e);l.byEst=1;(S.es??={b:0,w:0,l:0,v:0}).b++;log.push(`Estimator bid ${esc(l.who)} at ${usd(l.bid.price)}.`)}
+ calls(9);if(call>sg)log.push(`Follow-up calls with no deal: ${call-sg}.`);
+ const u={v:vans||!n?due().length:0,c:followUps().length,b:openDays()>0?estList().length:0};S.undone=u;const need=u.v*3+u.c+u.b*bidH();S.eb=need>=3?Math.min(12,(S.eb||0)+1):Math.max(0,(S.eb||0)-1)}
+const undoneTxt=u=>[[u.b,'lead','to bid'],[u.v,'visit','to do'],[u.c,'follow-up call','to make']].filter(x=>x[0]).map(x=>`${x[0]} ${x[1]}${x[0]>1?'s':''} ${x[2]}`).join(', ');
+function renewals(log){for(const c of signed()){c.sgn??=S.day-ri(0,300);if(S.day-c.sgn<365)continue;c.sgn=S.day;if(R()<(c.st>=4.5?.9:c.st>=3.5?.84:.6)){c.fee=Math.round(c.fee*1.03/10)*10;log.push(`${esc(c.who)} renewed maintenance for another year.`)}else{c.plan=-1;c.wait=S.day+120;c.tries=1;log.push(`<span class="bad">${esc(c.who)} didn't renew their maintenance contract.</span>`)}}}
+function maintMorning(log){renewals(log);for(const c of signed())if(c.next+30<S.day){c.plan=-1;c.wait=S.day+90;c.st=Math.max(1,c.st-1);log.push(`<span class="bad">${esc(c.who)} cancelled their maintenance contract. Nobody showed up for the visit.</span>`)}
+ const d=due().length;if(d&&!(S.est&&has('van')))log.push(`${d} maintenance visit${d>1?'s are':' is'} due. Check Past clients.`)}
+
+const WHO={
+ num:{t:["I've got the budget sheet open, so go ahead.","Okay. What's this going to cost me?"],l:['num','doc'],h:['warm'],g:['That math works for me.','Okay, now you\'re speaking my language.'],o:['Hm. Keep going.','Noted.'],b:['I don\'t see a number in there.','That doesn\'t help me justify anything.']},
+ busy:{t:["You've got two minutes. I'm walking into a meeting.","Make it quick, it's a zoo here today."],l:['brief','num'],h:['warm','doc'],g:['Good. Short and clear.','Fine, I like that.'],o:['Okay. And?','Sure, sure.'],b:['I really don\'t have time for this.','You\'re losing me.']},
+ worry:{t:["Oh no. Is something wrong with the roof?","Please tell me this isn't about a leak."],l:['risk','proof'],h:['brief'],g:['Oh, that makes me feel better.','That\'s exactly what keeps me up at night.'],o:['Okay. I think I follow.','I hope so.'],b:['Now I\'m more nervous than before.','That doesn\'t make me feel any better.']},
+ old:{t:["Well hey there! How's that truck of yours running?","Good to hear a real person. How's the family?"],l:['warm','proof'],h:['num','doc'],g:['See, that\'s how folks used to do business.','I appreciate you saying that.'],o:['Well, alright.','I suppose so.'],b:['You sound like a salesman now.','Hm. That\'s not how I like to do things.']},
+ skept:{t:["The last contractor who called to check in wanted my wallet.","Let me guess. You're selling something."],l:['proof','doc'],h:['warm','risk'],g:['Alright. That\'s a straight answer.','Okay, you can back that up. Good.'],o:['We\'ll see.','If you say so.'],b:['That\'s what they all say.','Now it sounds like a pitch.']},
+ board:{t:["Anything I agree to has to go in front of the board.","I'll be honest, I answer to a committee."],l:['doc','num'],h:['brief','warm'],g:['I can take that to the board.','That\'s something I can put in the packet.'],o:['They\'ll have questions, but okay.','Alright, I\'m writing this down.'],b:['The board would eat me alive with that.','I can\'t bring them that.']}};
+const OPEN=[['Just wanted to hear how the roof is treating you.','warm',3],['One quick idea that could save you a headache.','brief',3],['A clogged drain can ruin a good roof, so I\'m calling before one does.','risk',3],['I have the photos from the day we finished. Want to go over them?','proof',3],['I worked out what that roof costs you a year, with and without upkeep.','num',3],['I\'d like to send you a one-page care plan and get your thoughts.','doc',3]];
+const PUSHY=[['I\'ve got a special that ends today.','push',-10],['I just need a yes and I\'ll let you go.','push',-9]];
+const EXP={good:[['That roof has been perfect. Your crew even swept the lot.','No complaints here. You did what you said you would.'],[['Glad to hear it. What mattered most to you about how we did it?','warm',6],['Then you know we show up. This is the same crew, twice a year.','proof',6],['Good. A roof like that can last 25 years or more if someone looks after it.','num',5],['So you owe me one, right?','push',-10]]],
+ mid:[['It\'s fine. Took a little longer than I hoped.','It was okay. Not perfect, but okay.'],[['Fair. What could we have done better?','warm',7],['You\'re right. We changed how we schedule since then, and I can show you.','proof',7],['Understood. I\'ll put visit dates in writing this time.','doc',6],['Well, that was a busy month for us.','push',-8]]],
+ bad:[['Honestly? I wasn\'t happy with how that job went.','I had a bad time with your company. You know that, right?'],[['You\'re right, and that\'s on me. I\'d like to fix it.','warm',9],['I\'ll come look at it free this week, whether you sign or not.','proof',10],['I\'ll put a response time in writing, so it can\'t happen twice.','doc',8],['The weather really got us on that one.','push',-10]]]};
+const FIND=[
+ ['There\'s a puddle by the AC units after every rain.',[['Standing water finds the weak seam. We\'d clear that drain every visit.','risk',7],['Clearing a drain costs very little. Replacing soaked insulation doesn\'t.','num',7],['I\'ll swing by and look at it myself.','warm',5],['A little water never hurt anybody.','push',-10]]],
+ ['The AC guys are up there every month, stomping around.',[['Dropped screws are the top thing we find. We\'d walk it and patch what they leave.','risk',7],['We photograph the roof each visit, so you know who did what.','proof',8],['I can send you a sign-in sheet for the roof hatch.','doc',6],['You should yell at them.','push',-6]]],
+ ['If that ceiling leaks, I\'ve got a very bad week.',[['Then let\'s catch it while it\'s still a loose seam.','risk',8],['One day of downtime costs more than a year of visits.','num',7],['I\'d take that personally. I\'d be out there the same day.','warm',6],['Buckets are cheap.','push',-10]]],
+ ['Those oak trees bury the drains every fall.',[['We\'ll time a visit for right after the leaves drop. Done.','brief',8],['I\'ll put a November cleaning in the schedule.','doc',7],['Plugged drains put a lot of weight on a flat roof.','risk',6],['Have you thought about cutting them down?','push',-6]]],
+ ['The warranty papers are in a drawer somewhere, I think.',[['Most warranties expect upkeep on record. We\'d keep that file for you.','doc',8],['We\'ll send dated photos every visit, so there\'s never an argument.','proof',8],['I\'ve got a copy. I\'ll drop it off.','warm',6],['You probably won\'t need them.','push',-9]]],
+ ['We\'ve talked about putting solar up there.',[['Talk to us first. Every bracket is a hole somebody has to seal.','risk',7],['We can document the roof now, before anyone else touches it.','proof',7],['A sound roof under the panels saves you paying to take them off later.','num',7],['I wouldn\'t bother with solar.','push',-7]]],
+ ['The insurance company asked for photos of the roof last month.',[['You\'d have a fresh report on file twice a year.','doc',8],['I can send you some today, no charge.','proof',8],['Send them our report. That\'s one less thing on your desk.','brief',7],['They always ask for something.','push',-6]]]];
+const OBJ=[
+ ['The roof is practically new. Why pay somebody to look at it?',[['New roofs leak at the details. Catch it early and it\'s a tube of sealant.','risk',7],['It\'s pennies a square foot to protect the biggest check you wrote this year.','num',7],['Let me show you photos of a three-year-old roof nobody looked at.','proof',8],['Because I need the work.','push',-10]]],
+ ['It\'s just not in the budget.',[['We bill monthly, so it lands like a phone bill.','num',8],['I\'ll write it up so it drops right into next year\'s budget.','doc',7],['Start with one visit a year. That\'s it.','brief',7],['You can\'t afford not to.','push',-8]]],
+ ['My maintenance guy can go up there.',[['He should. We\'ll check the seams and flashing he isn\'t trained on.','proof',8],['If he gets hurt up there, that\'s your insurance. This way it\'s ours.','risk',8],['Bring him along. I\'ll show him what to watch for.','warm',7],['No offense, but he\'ll miss things.','push',-7]]],
+ ['Can\'t I just call you when it leaks?',[['Sure, but by then the insulation is wet and you\'re paying for that too.','num',8],['By the time you see a stain, it\'s been leaking for weeks.','risk',7],['You can. Contract customers go first, though.','brief',6],['Good luck getting me on the phone.','push',-10]]],
+ ['Somebody else quoted me less.',[['Could be. Ask if they send photos and a written report.','proof',8],['Here\'s our checklist. Lay theirs next to it.','doc',8],['We built this one. Nobody knows it better.','warm',6],['They\'re hacks.','push',-9]]],
+ ['I don\'t like being locked into contracts.',[['Then don\'t be. Thirty days\' notice and you\'re out.','brief',8],['I\'ll put the cancellation terms right on page one.','doc',7],['Judge us on the first visit. If it isn\'t worth it, we shake hands.','warm',7],['Everybody signs contracts.','push',-7]]],
+ ['So what do I actually get?',[['A walk of the whole roof, clean drains and a photo report. Every time.','proof',8],['A one-page checklist, signed and dated after each visit.','doc',8],['Clean drains, tight seams, no surprises.','brief',7],['Peace of mind!','push',-4]]],
+ ['How do I know you\'ll still be around in three years?',[['Call three of our customers. I\'ll text you the numbers.','proof',8],['We bill monthly, so you never pay ahead.','num',7],['I live here. You\'ll see me at the grocery store.','warm',7],['How do I know you will?','push',-9]]]];
+let T=null;const shuf=a=>a.map(x=>[R(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+function startTalk(c){const k=pick(Object.keys(WHO)),p=WHO[k],ob=shuf(OBJ).slice(0,2);
+ T={c,p,v:20+(c.st-4)*9+sellLv()*1.2-((c.done===undefined?200:S.day-c.done)>90?5:0)-(c.tries||0)*4,step:0,log:[[0,`${c.man}, ${c.who}. ${pick(p.t)}`]],plan:null,seq:[null,EXP[c.st>=3.9?'good':c.st>=2.6?'mid':'bad'],pick(FIND),...ob]};
+ T.opts=shuf([...shuf(OPEN).slice(0,3),pick(PUSHY)]);talkUI()}
+function say(i){const o=T.opts[i],p=T.p;T.log.push([1,o[0]]);
+ const d=o[2]+(p.l.includes(o[1])?5:p.h.includes(o[1])?-6:0);T.v=cl(T.v+d,0,100);T.d=d;T.step++;
+ const re=pick(d>=9||(T.step===1&&d>=7)?p.g:d>=1?p.o:p.b),nx=T.seq[T.step];
+ if(T.v<8){T.log.push([0,re+' I\'m going to let you go.']);return endTalk(-1)}
+ if(nx){T.log.push([0,re+' '+(Array.isArray(nx[0])?pick(nx[0]):nx[0])]);T.opts=shuf(nx[1])}
+ else{T.log.push([0,re+' So what are you proposing?']);T.opts=null;T.close=1}talkUI()}
+function offer(k){const c=T.c;k=+k;if(locked(c)){T.log.push([1,`${PLAN[k][0]}: ${usd(feeFor(c,k))} a year, billed monthly.`],[0,pick(['I like it, but corporate already has a vendor for this.','I\'d sign, but the landlord handles the roof contracts.','We have a facilities company that covers all of that.'])]);c.wait=S.day+400;return endTalk(-1,1)}T.log.push([1,`${PLAN[k][0]}: ${usd(feeFor(c,k))} a year, billed monthly.`]);const v=T.v+rf(-13,13);
+ if(v>=PLAN[k][4]){T.log.push([0,pick(['Send it over. I\'ll sign it.','Alright, you\'ve got a deal.','Let\'s do it.'])]);return endTalk(k)}
+ let m=k-1;while(m>=0&&v<PLAN[m][4])m--;
+ if(m>=0){T.log.push([0,`That's more than I want to do. I could live with ${PLAN[m][0]} at ${usd(feeFor(c,m))}.`]);T.counter=m;T.close=0;return talkUI()}
+ T.log.push([0,v>42?'Not right now. Try me again in a month or so.':'I\'m going to pass.']);endTalk(-1)}
+function endTalk(k,no){const c=T.c;T.end=1;T.opts=null;T.close=0;T.counter=null;S.sell=(S.sell||0)+(k>=0?3:1);
+ if(k>=0){c.sgn=S.day;c.tries=0;c.plan=k;c.fee=feeFor(c,k);c.cam=has('cam')?1:0;c.next=S.day+ri(15,60);T.res=`<p class="good"><b>Signed: ${PLAN[k][0]}, ${usd(c.fee)} a year.</b></p>`}
+ else{c.tries=(c.tries||0)+1;if(!no)c.wait=S.day+(T.v>42?25:T.v>20?45:90);T.res=`<p class="bad"><b>No deal.</b> You can call again after ${dstr(c.wait,{month:'short',day:'numeric'})}.</p>`}
+ save();render();talkUI()}
+function talkUI(){const c=T.c,b=(a,t,s,k='')=>`<button class="${k}" style="text-align:left" data-a="${a}">${t}${s?`<br><small class="dim">${s}</small>`:''}</button>`;sheetBtns=[];$('veil').hidden=false;
+ $('sheet').innerHTML=`<div class="row sp" style="flex-wrap:nowrap"><h2>${esc(c.who)}</h2>${T.end?'':'<button data-a="hang" style="flex:none">Hang up</button>'}</div><small class="dim">${c.town}, ${Math.round(c.sq*100).toLocaleString()} sq ft of roof</small>
+ <div class="row"><small style="width:58px">Interest</small><div class="bar x" role="img" aria-label="Interest ${Math.round(T.v)} of 100"><i style="width:${T.v}%;background:${T.v>=66?'#2f9a5a':T.v>=40?'#e3a02a':'#c8402a'};transition:width .4s"></i></div></div>
+ <div class="chat">${T.log.slice(-3).map(l=>`<p class="${l[0]?'me':''}">${esc(l[1])}</p>`).join('')}</div>
+ ${T.end?T.res+'<button class="go" data-a="hang">Done</button>':T.counter!=null?b('take',`Take ${PLAN[T.counter][0]}`,usd(feeFor(c,T.counter))+' a year','go')+b('hang','Walk away',''):T.close?PLAN.map((p,i)=>b('offer:'+i,`${p[0]}, ${usd(feeFor(c,i))} a year`,p[5])).join(''):T.opts.map((o,i)=>b('say:'+i,esc(o[0]))).join('')}`;
+ $('sheet').scrollTop=0}
+function clientsHTML(){const cs=[...clients()].sort((a,b)=>(a.plan<0)-(b.plan<0)||(a.plan>=0?a.next-b.next:a.wait-b.wait)),sg=signed(),d=due().length,auto=S.est&&has('van');
+ return`<div class="item"><div class="row sp"><h3>Maintenance</h3><b>${usd(arr())} a year</b></div><p>${sg.length} contract${sg.length===1?'':'s'} signed. ${d?d+' visit'+(d>1?'s':'')+' due now.':'No visits due.'}</p><p class="dim">${auto?'Your estimator does the visits in the service truck and calls customers a few days after each job. You can still call anyone yourself, and a good call from you beats theirs.':S.est?'Buy a service truck in the Shop and your estimator will do these visits.':'You can do visits yourself. An estimator with a service truck will do them for you.'}</p><small class="dim">Your sales skill: ${sellLv()} of 10. Every call builds it.</small></div>`+
+ (cs.length?cs.map(c=>{const dd=c.plan>=0&&c.next<=S.day;return`<div class="item"><div class="row sp"><h3>${esc(c.who)}</h3><span class="dim">${c.town}</span></div><p>${Math.round(c.sq*100).toLocaleString()} sq ft. Remembers you as a ${c.st.toFixed(0)}-star job.</p>${c.plan>=0?`<p><b class="good">${PLAN[c.plan][0]}, ${usd(c.fee)} a year.</b> ${dd?'Visit due by '+dstr(c.next+30,{month:'short',day:'numeric'})+'.':'Next visit '+dstr(c.next,{month:'short',day:'numeric'})+'.'}</p>${dd?`<button data-a="visit:${c.id}">Do the visit yourself<br><small class="dim">3 h</small></button>`:''}`:c.wait>S.day?`<small class="dim">Call again after ${dstr(c.wait,{month:'short',day:'numeric'})}</small>`:`<button class="go" data-a="phone:${c.id}">Call about maintenance<br><small>1 h</small></button>`}</div>`}).join(''):'<p>Finish a commercial roof and that customer shows up here.</p>')}
+
+/* ---------- selling the company ---------- */
+function biz(){const ks=Object.keys(S.books).sort().slice(-12),skip=['Tools','Your pay','Interest','Financing fees','Taxes','Building','Building loan'];let e=0,rv=0;
+ for(const k of ks)for(const[c,v]of Object.entries(S.books[k])){if(!skip.includes(c))e+=v;if(c==='Jobs'||c==='Maintenance')rv+=v}
+ const ar=S.ar.reduce((a,x)=>a+x.a,0),bl=onAcct(),un=S.jobs.reduce((a,j)=>a+j.dep-j.cost,0);
+ e+=ar-bl-un-S.owed;rv+=ar-S.jobs.reduce((a,j)=>a+j.dep,0);
+ const mo=Math.max(1,Math.min(12,S.day/30.4)),tr=.35+.65*mo/12,yr=Math.max(0,e/mo*12*tr);
+ const assets=bldEq()+S.trucks*14000+Object.keys(S.own).reduce((a,k)=>a+(TOOLS[k]&&!['papers','cins','shop'].includes(k)?TOOLS[k][1]*.5:0),0);
+ const fm=[...Array(S.trucks).keys()].every(c=>S.crew.some(w=>w.c===c&&w.r==='foreman'));
+ return{yr,rev:Math.max(0,rv/mo*12),mo,assets,fm,net:S.cash+tx().jar-taxGap()+ar-bl-S.jobs.reduce((a,j)=>a+j.dep-(j.start?Math.min(j.cost,j.dep):0),0)-S.owed,st:stars(),arr:arr()}}
+const heir=()=>S.crew.filter(w=>w.r==='foreman'&&w.m>=60).sort((a,b)=>b.s*b.m-a.s*a.m)[0];
+const rnd=(x,n)=>Math.round(x/n)*n;
+function makeOffers(){const b=biz(),o=[],free=(b.fm?1:0)+(S.est?1:0)+(S.office?1:0),r=()=>rf(.93,1.08),rep=b.st>=4.5?.3:b.st<4?-.5:0,rec=Math.min(1.6,b.arr/50000);
+ const loc=pick(LAST)+pick([' Roofing',' and Sons Roofing',' Exteriors']);
+ o.push({k:'local',who:loc,p:rnd((b.yr*(2+rep+rec*.4)+b.assets)*r(),1000)});
+ const h=heir();if(h)o.push({k:'emp',who:h.n,p:rnd((b.yr*(2.9+rep+rec*.5)+b.assets)*r(),1000),rel:cl(.35+h.m/100*.3+(h.s-1)*.5+(b.fm?.08:0)+Math.min(.12,b.arr/4e5),.3,.95)});
+ if(b.yr>=300000&&S.com>=10)o.push({k:'pe',who:pick(['Keystone Ridge Partners','Three Rivers Capital','Blue Heron Equity','Stonebridge Home Services Group']),p:rnd((b.yr*(2.9+free*.45+rec+rep+(b.yr>1e6?.6:0))+b.assets)*r(),1000),rel:cl(.3+free*.15+Math.min(.25,b.arr/2e5),.3,.95)});
+ if(entOf(yr())==='c')o.forEach(x=>x.p=rnd(x.p*.88,1000));
+ S.offers={day:S.day,till:S.day+12,l:o}}
+const BUY={local:['Local roofer','All cash at closing. They want your trucks, your crew and your name off the road.'],emp:['Your foreman','15% down, then monthly payments for five years with 6% interest. If the company struggles, the payments stop.'],pe:['Private equity','70% cash at closing. The other 30% only pays if the company keeps performing without you.']};
+const odds=r=>r>.8?'Very likely':r>.62?'Likely':r>.45?'Could go either way':'Shaky';
+const upfront=o=>o.p*(o.k==='local'?1:o.k==='emp'?.15:.7);
+function sellHTML(){const b=biz(),of=S.offers&&S.offers.till>=S.day?S.offers:null,ck=(ok,t)=>`<div class="kv"><span>${t}</span><b class="${ok?'good':'dim'}">${ok?'Yes':'Not yet'}</b></div>`;
+ return`<h2>Sell the company</h2>`+(S.done<10||S.day<60?`<p>Buyers want to see at least 10 finished roofs and two months in business.</p>`:`<div><div class="kv"><span>Yearly profit buyers will credit</span><b>${usd(rnd(b.yr,1000))}</b></div><div class="kv"><span>Yearly maintenance income</span><b>${usd(b.arr)}</b></div></div>
+ <p class="dim">What raises your price</p><div>${ck(b.fm,'A foreman on every truck')}${ck(S.est,'An estimator')}${ck(S.office,'An office manager')}${ck(b.arr>=50000,'$50,000 a year in maintenance')}${ck(b.st>=4.5,'4.5 stars or better')}${ck(b.mo>=12,'A full year of books')}</div>
+ ${of?of.l.map((o,i)=>`<div class="item"><div class="row sp"><h3>${esc(o.who)}</h3><span class="dim">${BUY[o.k][0]}</span></div><p class="big" style="font-size:32px">${usd(o.p)}</p><p>${BUY[o.k][1]}</p>${o.rel?`<p><b>${usd(upfront(o))} at closing.</b> Getting the rest: ${odds(o.rel).toLowerCase()}.</p>`:''}<div class="row"><button class="go x" data-a="deal:${i}">Accept</button>${o.c?'':`<button class="x" data-a="haggle:${i}">Ask for more</button>`}</div></div>`).join('')+(of.l.length?`<small class="dim">Offers are good through ${dstr(of.till)}.</small>`:'<p>Every buyer has walked away for now.</p>')+(b.yr<300000||S.com<10?'<small class="dim">Private equity wants 10 commercial roofs and $300,000 in yearly profit.</small>':''):`<button class="go" data-a="shopit" ${S.offers&&S.offers.day+30>S.day?'disabled':''}>${S.offers&&S.offers.day+30>S.day?'Ask again '+dstr(S.offers.day+30,{month:'short',day:'numeric'}):'Get offers'}</button><small class="dim">Asking doesn't commit you to anything.</small>`}`)}
+function closeDeal(o){let got=o.p,why='They wired the full amount at closing.';
+ if(o.k==='emp'){const full=(o.p*.85)*1.16,ok=R()<o.rel,f=ok?1:rf(.25,.8);got=o.p*.15+full*f;why=ok?`${o.who} made every payment for five years, interest included.`:`${o.who} ran into trouble and stopped paying after ${Math.round(f*60)} months.`}
+ if(o.k==='pe'){const f=cl(o.rel+rf(-.3,.2),0,1);got=o.p*(.7+.3*f);why=f>.95?'The company hit every target, so you got the whole earn-out.':f<.25?'They missed their targets after you left. You saw almost none of the earn-out.':`The company hit some of its targets, so you got ${Math.round(f*100)}% of the earn-out.`}
+ const e={v:2,m:S.ment||0,by:S.by||'',id:'s'+Date.now().toString(36)+ri(100,999),name:S.name,price:Math.round(got),head:o.p,kind:o.k,who:o.who,day:S.day,done:S.done,net:Math.round(biz().net),why};
+ S.sold=e;S.roof=null;S.offers=null;addScore(e);save();render()}
+const BENCH=[['Ridge Runner Roofing',12000000],['Conestoga Crown Exteriors',4000000],['Red Barn Roofing',900000],['Two Guys and a Ladder',180000]];
+const LK='square-one-mine';let scores=[],famList=[],mine=[],view='all';try{mine=JSON.parse(localStorage.getItem(LK))||[]}catch{} // mine: this player's sales, sent when online
+const keepMine=()=>{try{localStorage.setItem(LK,JSON.stringify(mine))}catch{}};
+let flushing=0;async function sendScores(){if(!online||flushing)return;flushing=1;let any=0;for(const e of mine.filter(e=>!e.ok&&!e.no)){try{const r=await api('POST','scores',JSON.stringify(e));if(r.ok){e.ok=1;any=1}else if(r.status===422)e.no=1}catch{break}}flushing=0;if(any){keepMine();poll()}}
+function addScore(e){mine.push({v:2,id:e.id,name:e.name,by:e.by,price:e.price,m:e.m,kind:e.kind,day:e.day,done:e.done});keepMine();setTimeout(sendScores,1500)}
+let polling=0;async function poll(){if(!online||polling)return;polling=1;const f=fam;try{const r=await api('GET','scores');if(r.ok&&f===fam){const d=await r.json();scores=d.all;famList=d.fam||[];boardDraw()}}catch{}polling=0}
+setInterval(()=>{if(document.hidden)return;if(document.querySelector('.hsw'))poll()},10000);setInterval(()=>{if(!document.hidden)sendScores()},60000);setTimeout(sendScores,4000);
+function boardDraw(){document.querySelectorAll('.hsw').forEach(w=>w.innerHTML=scoreRows(w.dataset.me))}
+const scoreHTML=me=>`<div class="hsw" data-me="${esc(me||'')}">${scoreRows(me)}</div>`;
+const listNow=()=>{const l=view==='fam'?famList:scores,h=new Set(l.map(e=>e.id));return[...l,...mine.filter(e=>!h.has(e.id)&&(!e.ok||!online))]};
+function scoreRows(me){const F=view==='fam',tabs=`<div class="chips"><button class="${F?'':'on'}" aria-pressed="${!F}" data-a="bv:all">Everyone</button><button class="${F?'on':''}" aria-pressed="${F}" data-a="bv:fam">My family</button></div>`;
+ if(F&&!fam)return tabs+'<p>Share a private list with your family. Everyone enters the same family code.</p><button class="go" data-a="fam">Set a family code</button>';
+ const l=[...listNow().map(e=>({n:F&&e.by?e.by+', '+e.name:e.name,p:e.price,s:`${(BUY[e.kind]||[''])[0]}, ${e.done} roofs, ${Math.max(1,Math.round(e.day/30.4))} month${e.day<46?'':'s'}. ${e.m?e.m+' mentor call'+(e.m>1?'s':''):'No mentor calls'}`,id:e.id})),...BENCH.map(b=>({n:b[0],p:b[1],s:'Made-up company to beat',b:1}))].sort((a,b)=>b.p-a.p).slice(0,F?20:25);
+ return tabs+`<ol class="hs">${l.map((e,i)=>`<li class="${e.id&&(e.id===me||mine.some(m=>m.id===e.id))?'me':''}"><span>${i+1}</span><span><b>${esc(e.n)}</b><br><small class="dim">${esc(e.s)}</small></span><b>${usd(e.p)}</b></li>`).join('')}</ol>`+(F?`<button data-a="fam">Change family code</button>`:'<small class="dim">Only company names show here. Your own name shows on the family list.</small>')}
+let keepPrev=null;
+function soldUI(){const e=S.sold,rk=[...listNow().filter(x=>x.id!==e.id).map(x=>x.price),...BENCH.map(b=>b[1])].filter(p=>p>e.price).length+1;
+ ask0(`<h2>You sold ${esc(e.name)}</h2><p class="big" style="font-size:46px;color:var(--hot)">${usd(e.price)}</p><p>${esc(e.who)} bought it for ${usd(e.head)}. ${esc(e.why)}</p><p>You also walked away with ${usd(e.net)} left in the business after bills, deposits and taxes owed. ${e.done} roofs in ${Math.max(1,Math.round(e.day/30.4))} months, with ${e.m||0} mentor call${e.m===1?'':'s'}.</p><h3>Biggest sales: you're number ${rk}</h3><p class="svst">${saveTxt()}</p>${scoreHTML(e.id)}`,[['Start a new company','go',()=>{keepPrev=S.prev||null;S=null;$('start').hidden=false;drawYard($('sc'),1)}],...(S.prev?[['Switch to your other company','',()=>{const p=JSON.parse(S.prev);p.prev=null;S=p;S.roof=null;save();render()}]]:[])])}
+
+/* ---------- office manager: daily dispatch and advice ---------- */
+const disp=()=>S.office&&!S.dispOff;
+const daysLeft=(j,p)=>daysFor(leftMh(j),p);
+// one job per crew: jobs about to cancel, then jobs falling behind, then the rest by deadline; fastest crew first
+function plan(){const w=wx(),tr=[...Array(S.trucks).keys()].filter(c=>!S.worked[c]&&boss(c)&&!downT(c)).sort((a,b)=>power(b)-power(a)),avg=tr.reduce((a,c)=>a+power(c),0)/Math.max(1,tr.length),m={};
+ if(wet(w))return m;
+ // days we can still wait on an unstarted job, skipping days nobody can work
+ const wait=j=>S.wx.slice(1).filter(x=>x.d<=j.by&&!wet(x.w)&&!(j.com&&x.w==='wind')).length+(j.by>S.wx.at(-1).d?j.by-S.wx.at(-1).d:0);
+ const js=S.jobs.filter(j=>!(S.roofd===j.id&&Object.keys(S.worked).length)&&!(j.com&&w==='wind')&&(j.start||canBuy(matCost(j))));
+ const key=j=>!j.start&&wait(j)<=1?j.by-1e4:j.start?j.prom-j.on-daysLeft(j,avg)-1e3:j.by;
+ js.sort((a,b)=>key(a)-key(b));let room=supRoom(),cash=S.cash+credit();
+ for(const c of tr){let i=0;for(;i<js.length;i++){const j=js[i];if(j.start)break;const k=matCost(j);if(room>=k){room-=k;break}if(cash>=k){cash-=k;break}}
+  if(i<js.length)m[c]=js.splice(i,1)[0]}
+ // spare crews double up where the most work is left
+ for(const c of tr)if(!m[c]){const on=[...new Set(Object.values(m))].map(j=>[leftMh(j)/(Object.values(m).filter(x=>x===j).length+1),j]).filter(x=>x[0]>25).sort((a,b)=>b[0]-a[0])[0];if(on)m[c]=on[1]}
+ return m}
+function dispatch(log){if(!disp())return;
+ for(let c=0;c<S.trucks;c++)if(crewOf(c).length&&!boss(c)&&!S.worked[c]){const d=[...Array(S.trucks).keys()].find(k=>crewOf(k).filter(w=>w.r==='foreman').length>1);if(d==null)continue;
+  const f=crewOf(d).filter(w=>w.r==='foreman').sort((a,b)=>a.s-b.s)[0];if(S.crew.filter(w=>w.c===c).length>=5){const lo=crewOf(c).sort((a,b)=>a.s-b.s)[0];lo.c=d}f.c=c;log.push(`Office manager put ${esc(f.n)} in charge of truck ${c+1}.`)}
+ const m=plan();for(const c in m){const j=m[c];if(!j.start&&j.by-S.day<=3)log.push(`Office manager sent truck ${+c+1} to start ${esc(j.who)} before the deadline.`);j.crew=+c}
+ if(!wet(wx()))for(let c=0;c<S.trucks;c++)if(crewOf(c).length&&boss(c)&&!S.worked[c]&&!m[c]&&!downT(c)){if(wx()==='wind'&&S.jobs.some(j=>j.com))log.push(`Truck ${c+1} stayed in. Too windy for rubber.`);else{S.idled=S.day;log.push(`Truck ${c+1} had nothing to work on.`)}}return m}
+const PRO={labor:['roofer',.75,4,25],roofer:['foreman',1.15,6,36]};
+function recs(){const o=[],n=S.trucks,act=S.crew.filter(w=>!w.out),add=(k,t,y,a,b)=>{if(!((S.mute||{})[k]>S.day))o.push({k,t,y,a,b})};
+ const pw=n?S.crew.reduce((a,w)=>a+w.s,0)/n:1,wk=S.jobs.reduce((a,j)=>a+daysLeft(j,Math.max(1,pw)),0)/n,soon=bills().filter(b=>b.due<=S.day+10).reduce((a,b)=>a+b.a,0);
+ if(soon>S.cash&&S.ar.some(canAdv))add('cash','Advance an invoice',`${usd(soon)} in supplier bills is due within 10 days, and you have ${usd(S.cash)}.`,'tab:books','Open the books');
+ for(let c=0;c<n;c++){const m=S.crew.filter(w=>w.c===c);if(m.some(w=>w.r==='foreman'))continue;
+  const sp=S.crew.find(w=>w.r==='foreman'&&S.crew.some(x=>x!==w&&x.c===w.c&&x.r==='foreman')),up=S.crew.filter(w=>w.r==='roofer'&&w.s>=1.1).sort((a,b)=>b.s-a.s)[0],ap=S.apps.find(a=>a.r==='foreman');
+  if(sp&&m.length<5)add('fm'+c,`Move ${sp.n} to truck ${c+1}`,`Truck ${sp.c+1} has two foremen and truck ${c+1} has none, so it can't go out alone.`,`put:${sp.id}:${c}`,'Move them');
+  else if(up&&(up.c===c||m.length<5))add('fm'+c,`Promote ${up.n} to foreman of truck ${c+1}`,`That truck can't go out without one, and ${up.n} is your strongest roofer.`,`promo:${up.id}:${c}`,`Promote, $${Math.max(up.w+6,36)} an hour`);
+  else if(ap&&m.length<5)add('fm'+c,`Hire ${ap.n} to run truck ${c+1}`,'It needs a foreman before it can take a job.',`hireto:${ap.id}:${c}`,`Hire, $${ap.w} an hour`);
+  else add('fm'+c,`Find a foreman for truck ${c+1}`,'It can\'t go out without one.','recpost',S.done<5?'Post an ad, $120':'Run a new ad, $120')}
+ const low=act.filter(w=>w.m<55).sort((a,b)=>a.m-b.m)[0],av=act.reduce((a,w)=>a+w.m,0)/Math.max(1,act.length);
+ if(act.length&&!S.lunch&&(low||av<68))add('meal','Buy the crews lunch',low?`${low.n}'s morale is down to ${Math.round(low.m)}. Below 25, people quit.`:`Morale is averaging ${Math.round(av)}.`,'lunch',`Buy lunch, ${usd(16*S.crew.length)}`);
+ const bad=S.crew.filter(w=>(w.miss||0)>=3).sort((a,b)=>b.miss-a.miss)[0];
+ if(bad)add('fire'+bad.id,`Let ${bad.n} go`,`${bad.miss} no-shows. The rest of the crew is covering.`,'fire:'+bad.id,'Let them go');
+ const rd=S.crew.filter(w=>w.r==='labor'&&w.s>=PRO.labor[1]).sort((a,b)=>b.s-a.s)[0];
+ if(rd)add('pro'+rd.id,`Promote ${rd.n} to roofer`,'They\'re working at a roofer\'s level. A promotion lifts their speed and morale.',`promo:${rd.id}`,`Promote, $${Math.max(rd.w+4,25)} an hour`);
+ const slow=S.idled!=null&&S.day-S.idled<12;
+if(S.est&&S.est<3&&(S.eb||0)>=5&&S.undone){const vn=(+S.own.van||0)>=S.est,c=vn?16000:0;if(S.cash>40000+c)add('est2',`Hire a ${S.est===1?'second':'third'} estimator`,`${S.est===1?'Your estimator keeps':'They keep'} running out of day. Left over last night: ${undoneTxt(S.undone)||'more than they could get to'}.`,'est2',`Hire, $1,250 a week${vn?', plus a $16,000 truck':''}`)}
+ if(S.est>1&&(S.eb||0)===0&&S.est2d&&S.day-S.est2d>30)add('est1','You may not need every estimator','They\'ve been finishing early for a while.','estless','Let one go');
+ if(slow&&S.est&&S.estCom&&S.leads.some(l=>!l.com&&l.st!=='bid'))add('houses','Let the estimator bid houses too','Crews ran out of work lately, and there aren\'t enough commercial leads to fill every truck.','ecom','Bid everything');
+ if(wk>=5&&!slow){const c=[...Array(n).keys()].map(c=>[c,S.crew.filter(w=>w.c===c).length]).filter(x=>x[1]&&x[1]<5).sort((a,b)=>a[1]-b[1])[0];
+  if(c){const ap=S.apps.filter(a=>a.r!=='foreman').sort((a,b)=>b.s/b.w-a.s/a.w)[0];if(ap)add('seat',`Hire ${ap.n} for truck ${c[0]+1}`,`It has ${c[1]} of 5 seats filled and plenty of work ahead.`,`hireto:${ap.id}:${c[0]}`,`Hire, $${ap.w} an hour`);else add('seat',`Fill the open seat on truck ${c[0]+1}`,`It has ${c[1]} of 5 seats filled and plenty of work ahead.`,'recpost','Post an ad, $120')}
+  else if(wk>=10&&has('shop')&&S.cash-19000>Math.max(100000,soon*1.5))add('truck','Add another truck',`You have about ${Math.round(wk)} days of work per truck and every seat is full. You'd need a foreman and crew for it too.`,'truck','Buy a truck, $19,000')}
+ else if(wk<2&&slow&&S.crew.length&&!(S.est&&S.estCom)){if(!S.ads)add('ads','Turn on search ads','You have less than two days of work per truck.','ads','Turn on, $35 a day');else{const x=S.crew.filter(w=>w.r==='labor').sort((a,b)=>a.s-b.s)[0];if(x&&S.crew.length>5)add('thin'+x.id,`Consider letting ${x.n} go`,'Work is thin even with ads running, and they\'re your least experienced hand.','fire:'+x.id,'Let them go')}}
+ return o}
+function recHTML(){if(!S.office)return'';const l=recs();return`<div class="item"><h3>From your office manager</h3>${l.length?l.slice(0,4).map(x=>`<div class="rec"><b>${esc(x.t)}</b><p>${esc(x.y)}</p><div class="row"><button class="blue x" data-a="${x.a}">${esc(x.b)}</button><button data-a="mute:${x.k}">Not now</button></div></div>`).join(''):'<p>Nothing needs you today. Crews are staffed and in good spirits.</p>'}</div>`}
+function planHTML(){if(!S.office)return'';const m=disp()?plan():{};return`<div class="item"><h3>Today's truck plan</h3>${!disp()?'<p>You\'re assigning trucks yourself.</p>':wet(wx())?'<p>Rained out. Everybody stays home.</p>':[...Array(S.trucks).keys()].map(c=>{const j=m[c];return`<div class="kv"><span>Truck ${c+1}<br><small class="dim">${downT(c)?'In the shop until '+dstr(S.down[c],{month:'short',day:'numeric'}):boss(c)?'Speed '+power(c).toFixed(1):'No foreman'}</small></span><b>${S.worked[c]?'Already out today':j?esc(j.who)+`<br><small class="dim">${j.start?daysLeft(j,power(c))+' day'+(daysLeft(j,power(c))>1?'s':'')+' to go':'Start by '+dstr(j.by,{month:'short',day:'numeric'})}</small>`:downT(c)?'Off the road':'Nothing to work on'}</b></div>`}).join('')}<button data-a="disp">${disp()?'Assign trucks myself':'Let the office manager assign trucks'}</button></div>`}
+
+/* ---------- taxes: 2027 federal, Pennsylvania and Lancaster city, married filing jointly, cash-basis books ---------- */
+const TX={br:[[25600,.1],[104050,.12],[218250,.22],[416650,.24],[529100,.32],[793650,.35],[1e15,.37]],std:33200,ss:192300,qbi:416600,qbiR:150000,pa:.0307,loc:.016,corp:.21,cni:{2027:.0699,2028:.0649,2029:.0599,2030:.0549}};
+const ENT={sole:'Sole proprietor',llc:'LLC',s:'S corp',c:'C corp'},SAL=109200;
+const incTax=x=>{let t=0,p=0;for(const[u,r]of TX.br){if(x<=p)break;t+=(Math.min(x,u)-p)*r;p=u}return t};
+const qbiDed=(q,ti,w)=>{if(ti<=0||q<=0)return 0;let d=.2*q;const c=.5*w,f=cl((ti-TX.qbi)/TX.qbiR,0,1);if(c<d)d-=(d-c)*f;return Math.min(d,.2*ti)};
+// p: yearly profit before the owner's own pay, w: crew and office wages, sal: owner's yearly salary for S and C corps
+function taxOn(e,p,w,y=2027,sal=SAL){p=Math.max(0,p);const o={fed:0,pay:0,pa:0,loc:0,later:0};
+ if(e==='sole'||e==='llc'){const b=p*.9235,h=.124*Math.min(b,TX.ss)+.029*b;o.pay=h+.009*Math.max(0,b-250000);const q=p-h/2,ti=q-TX.std;o.fed=incTax(ti-qbiDed(q,ti,w));o.pa=p*TX.pa;o.loc=p*TX.loc}
+ else{sal=Math.min(sal,p);const er=.062*Math.min(sal,TX.ss)+.0145*sal,rest=Math.max(0,p-sal-er);o.pay=er*2;o.loc=sal*TX.loc;
+  if(e==='s'){const ti=sal+rest-TX.std;o.fed=incTax(ti-qbiDed(rest,ti,w+sal));o.pa=(sal+rest)*TX.pa}
+  else{const cn=rest*(TX.cni[y]??.0499),f=(rest-cn)*TX.corp,d=rest-cn-f,ot=Math.max(0,sal-TX.std);o.fed=f+incTax(ot);o.pa=cn+sal*TX.pa;
+   const hi=Math.max(0,ot+d-633600),mid=Math.max(0,Math.min(d,ot+d-102100)-hi);o.later=hi*.2+mid*.15+Math.max(0,Math.min(d,sal+d-250000))*.038+d*TX.pa}}
+ o.tot=o.fed+o.pay+o.pa+o.loc;return o}
+const tx=()=>S.tx??={paid:{},jar:0,auto:0,el:{},llc:0,nol:0,short:0,since:0,grace:S.day>50?yr():0};
+const yr=(d=S.day)=>dt(d).getUTCFullYear(),dayOf=(y,m,d)=>Math.round((Date.UTC(y,m,d)-T0)/864e5);
+const entOf=y=>{const k=Object.keys(tx().el).map(Number).filter(k=>k<=y).sort((a,b)=>b-a)[0];return k?tx().el[k]:tx().llc?'llc':'sole'};
+const ownPay=()=>['s','c'].includes(entOf(yr()))?SAL/52:DRAW;
+function yearBooks(y,m=11){let p=0,eq=0,w=0;for(const[k,b]of Object.entries(S.books)){const[a,mm]=k.split('-').map(Number);if(a!==y||mm-1>m)continue;for(const[c,v]of Object.entries(b)){if(['Taxes','Your pay','Building','Building loan'].includes(c))continue;if(c==='Tools')eq-=v;else p+=v;if(c==='Wages')w-=v/BURDEN}}const dep=bldDep(y,m);return{p:p-dep,eq,w,dep}}
+// tax owed so far for year y, through month m (or through today when m is undefined); full: the year is over
+function owed(y,m,full){const s=Math.max(0,dayOf(y,0,1)),e=dayOf(y+1,0,1),to=full?e:m===undefined?Math.max(S.day,s+20):Math.max(s+20,dayOf(y,m+1,1)),f=cl((to-s)/(e-s),.02,1),b=yearBooks(y,full?11:m);
+ const P=b.p>0?b.p/f:b.p,base=P-b.eq-tx().nol,sal=SAL*(e-s)/365,t=taxOn(entOf(y),base,b.w/f,y,sal);return{...b,f,year:base,w1:b.w/f,t,L:t.tot*f,sal}}
+const DUES=[[3,15,2,'first'],[5,15,4,'second'],[8,15,7,'third'],[0,15,11,'last']];
+function nextDue(){const y=yr();return[[y,0,15,y-1,11,1],...DUES.slice(0,3).map(d=>[y,d[0],d[1],y,d[2],0]),[y+1,0,15,y,11,1]].map(a=>({day:dayOf(a[0],a[1],a[2]),y:a[3],m:a[4],full:a[5]})).find(a=>a.day>S.day&&a.y>=2027)}
+const intOn=()=>tx().grace===yr(tx().since)?0:tx().short*.07*Math.max(0,S.day-tx().since)/365;
+function payTax(a,y,int=0){const t=tx(),j=Math.min(t.jar,a+int);t.jar-=j;S.cash+=j;book('Taxes',-(a+int));t.paid[y]=(t.paid[y]||0)+a;t.short=0;if(S.cash>=-credit())S.red=0}
+function taxDates(prev,log){const t=tx();
+ for(const Y of[yr(prev),yr()].filter((v,i,a)=>a.indexOf(v)===i)){
+  // January 1: close last year, carry a loss forward
+  if(prev<dayOf(Y,0,1)&&S.day>=dayOf(Y,0,1)){const o=owed(Y-1,11,1);t.nol=Math.max(0,-(o.year));if(t.el[Y])log.push(`You are taxed as ${t.el[Y]==='llc'?'an LLC':t.el[Y]==='s'?'an S corp':'a C corp'} starting today.`)}
+  for(const[m,d,um,nm]of DUES){const D=dayOf(Y,m,d);if(!(prev<D&&S.day>=D))continue;const y=m===0?Y-1:Y;if(y<2027)continue;
+   const o=owed(y,um,m===0),a=Math.round(o.L-(t.paid[y]||0)),i=Math.round(intOn());if(a<=0){log.push(`No ${nm} quarter tax payment due. You're paid up.`);continue}
+   ask(`${nm[0].toUpperCase()+nm.slice(1)} quarter taxes are due`,`<p class="big" style="font-size:34px">${usd(a+i)}</p><p>Federal, Pennsylvania and Lancaster taxes for ${y}.${i?` Includes ${usd(i)} in interest for paying late.`:''}</p><div><div class="kv"><span>From your tax savings</span><b>${usd(Math.min(t.jar,a+i))}</b></div><div class="kv"><span>From cash</span><b>${usd(Math.max(0,a+i-t.jar))}</b></div></div><p class="dim">${t.grace===y?'First-year break: no interest if this one waits.':'You can wait, but interest runs about 7% a year.'}${m===0?' Anything unpaid is taken on April 15.':''}</p>`,[['Pay it','go',()=>payTax(a,y,i)],['Not now','',()=>{t.short=a;t.since=S.day}]])}
+  const F=dayOf(Y,3,15);if(prev<F&&S.day>=F&&Y>2027){const a=Math.round(owed(Y-1,11,1).L-(t.paid[Y-1]||0));if(a>0){const pen=Math.round(a*.05+intOn());payTax(a,Y-1,pen);log.push(`<b class="bad">The IRS and the state took ${usd(a+pen)} for ${Y-1}, including ${usd(pen)} in penalties.</b>`)}else if(a<-50){book('Taxes',-a);t.paid[Y-1]+=a;log.push(`Tax refund for ${Y-1}: ${usd(-a)}.`)}}}
+ if(t.auto&&S.acct&&dow(prev)===5){const g=needJar();const x=Math.min(g,Math.max(0,S.cash)*.4);if(x>200){t.jar+=x;S.cash-=x;log.push(`Your accountant moved ${usd(x)} into tax savings.`)}}}
+const taxGap=()=>{const y=yr(),L=y>2027?Math.max(0,owed(y-1,11,1).L-(tx().paid[y-1]||0)):0;return L+Math.max(0,owed(y).L-(tx().paid[y]||0))};
+const soonTax=()=>{const n=nextDue();return n&&n.day-S.day<=21?Math.max(0,owed(n.y,n.m,n.full).L-(tx().paid[n.y]||0)):0};
+const needJar=()=>Math.max(0,taxGap()-tx().jar,soonTax()-tx().jar);
+/* the shop building: land never depreciates, the building goes over 39 years, straight line */
+const BLD={cost:350000,land:70000,down:70000,rate:.0725/12,n:240,carry:750};
+const bldPay=()=>{const i=BLD.rate;return 280000*i/(1-Math.pow(1+i,-BLD.n))};
+const bldDep=(y,m)=>{if(!S.bld)return 0;const a=dt(S.bld.day),s=(a.getUTCFullYear()-y)*12+a.getUTCMonth();const n=Math.min(m,y===yr()?mon():11)-Math.max(0,s)+(s>=0?.5:1);return n>0?(BLD.cost-BLD.land)/39/12*n:0};
+const bldVal=()=>S.bld?BLD.cost*Math.pow(1.03,(S.day-S.bld.day)/365):0,bldEq=()=>S.bld?bldVal()-S.bld.loan:0;
+function buyBld(cash){const a=cash?BLD.cost:BLD.down;if(S.cash<a+20000)return toast('Keep at least $20,000 in the bank after closing.');book('Building',-a);S.bld={day:S.day,loan:cash?0:BLD.cost-BLD.down};toast('You own the shop now. No more rent.');act()}
+function bldMonth(log){const b=S.bld;if(!b||b.loan<=0)return;const i=b.loan*BLD.rate,p=Math.min(b.loan,bldPay()-i);book('Interest',-i);book('Building loan',-p);b.loan-=p;log.push(`Building loan: ${usd(i+p)}, and ${usd(p)} of it paid down what you owe.`)}
+function bldHTML(){if(!has('shop'))return'';const b=S.bld;return b?`<div class="item"><div class="row sp"><h3>Your shop building</h3><b>Owned</b></div><div><div class="kv"><span>Worth about</span><b>${usd(rnd(bldVal(),1000))}</b></div><div class="kv"><span>Still owed</span><b>${usd(b.loan)}</b></div><div class="kv"><span>Yearly depreciation</span><b>${usd((BLD.cost-BLD.land)/39)}</b></div></div>${b.loan>0?`<button data-a="bldpay" ${S.cash<b.loan+20000?'disabled':''}>Pay off the loan</button>`:''}</div>`
+ :`<div class="item"><div class="row sp"><h3>Buy the shop building</h3><b>$350,000</b></div><p class="dim">Ends your $1,400 rent. You'd pay $750 a month for property tax, insurance and upkeep. What you own in it gets added to your sale price.</p><p class="dim">For taxes, $70,000 is land, which never depreciates. The other $280,000 is written off over 39 years, about $7,180 a year.</p><div class="row"><button class="x" data-a="bld:0">$70,000 down<br><small class="dim">Then ${usd(bldPay())} a month for 20 years</small></button><button class="x" data-a="bld:1">Pay cash<br><small class="dim">$350,000</small></button></div></div>`}
+/* the accountant */
+const full=e=>{const o=owed(yr());return{...taxOn(e,o.year,o.w1,yr(),o.sal),yr:o.year}};
+const cutBy=x=>{const o=owed(yr()),e=entOf(yr());return taxOn(e,o.year,o.w1,yr(),o.sal).tot-taxOn(e,o.year-x,o.w1,yr(),o.sal).tot};
+function electYear(){const y=yr();return S.day<=dayOf(y,2,15)&&S.day>=dayOf(y,0,1)&&y>2027?y:y+1}
+const pendEnt=()=>{const y=yr();return tx().el[y+1]||entOf(y)};
+function accRecs(){const o=[],t=tx(),nd=nextDue(),y=yr(),gap=needJar(),m=mon(),add=(k,q,w,a,b)=>{if(!((S.mute||{})[k]>S.day))o.push({k,t:q,y:w,a,b})};
+ if(nd&&nd.day-S.day<=21){const a=owed(nd.y,nd.m,nd.full).L-(t.paid[nd.y]||0);if(a>0)add('due',`Taxes due ${dstr(nd.day,{month:'long',day:'numeric'})}: about ${usd(rnd(a,100))}`,`You have ${usd(t.jar)} put aside.`,gap>100&&S.cash>0?'jar':'mute:due',gap>100?`Put aside ${usd(Math.min(gap,Math.max(0,S.cash)))}`:'You\'re covered')}
+ else if(gap>Math.max(2000,taxGap()*.12))add('jar',`Put ${usd(rnd(gap,100))} aside for taxes`,'That covers what you owe on this year\'s profit so far.','jar',`Move ${usd(Math.min(gap,Math.max(0,S.cash)))}`);
+ if(!t.llc)add('llc','Form an LLC','Your taxes stay the same, but a lawsuit could only reach the company and not your house. Costs $125.','ents','Compare your options');
+ const cur=pendEnt(),now=full(cur),sc=full('s');
+ if(cur!=='s'&&cur!=='c'&&sc.yr>90000){const sv=now.tot-sc.tot-3600;if(sv>3000)add('scorp',`Become an S corp and save about ${usd(rnd(sv,100))} a year`,'You\'d take a salary, and the rest of the profit skips self-employment tax and Lancaster\'s earned income tax.','ents','Compare your options')}
+ if(cur==='c'&&now.tot+now.later-sc.tot>5000)add('unC','Think about leaving C corp status',`Once you take the profit out, a C corp costs you about ${usd(rnd(now.tot+now.later-sc.tot,1000))} more on a year like this.`,'ents','Compare your options');
+ if(has('shop')&&!S.bld&&S.cash-taxGap()>220000&&S.day>90)add('bld','Buy your shop instead of renting','It costs more each month than rent, but you build value you get back when you sell, and the interest and depreciation come off your taxes.','tab:shop','See the numbers');
+ if(m>=9){const by='before December 31',buy=[];const wk=S.jobs.length?S.jobs.reduce((a,j)=>a+daysLeft(j,Math.max(1,S.crew.reduce((q,w)=>q+w.s,0)/S.trucks)),0)/S.trucks:0;
+  if(S.cash-t.jar*0>90000){for(const k of['jacks','drone','rails','soft','boom','van','cam','tpo'])if(!has(k)&&(!['boom','tpo','cam'].includes(k)||comOK())&&(k!=='van'||S.est)&&S.cash-TOOLS[k][1]>50000)buy.push([k,TOOLS[k][0],TOOLS[k][1],'buy:'+k]);if(wk>=7&&has('shop')&&S.cash>120000)buy.push(['trk','Another work truck',19000,'truck'])}
+  for(const b of buy.slice(-2)){const c=cutBy(b[2]);if(c>200)add('ye'+b[0],`Buy ${b[1].toLowerCase()} ${by}`,`The full ${usd(b[2])} comes off this year's profit and cuts your taxes about ${usd(rnd(c,100))}. Only buy it if you'll use it: you're still out ${usd(b[2]-rnd(c,100))}.`,b[3],`Buy for ${usd(b[2])}`)}
+  if(m===11){const nb=bills().filter(b=>b.due>=dayOf(y+1,0,1)).reduce((a,b)=>a+b.a,0);if(nb>5000&&S.cash>nb*.3)add('yebill',`Pay January's supplier bills ${by}`,`You're on cash-basis books, so ${usd(nb)} paid now counts this year and moves about ${usd(rnd(cutBy(Math.min(nb,S.cash)),100))} of tax into next year.`,'tab:books','See the bills');
+   if(S.ar.some(canAdv))add('yehold','Don\'t advance invoices until January','Money you haven\'t collected by December 31 isn\'t taxed this year.','mute:yehold','Good call')}}
+ return o}
+const recList=(l,n)=>l.slice(0,n).map(x=>`<div class="rec"><b>${esc(x.t)}</b><p>${esc(x.y)}</p><div class="row"><button class="blue x" data-a="${x.a}">${esc(x.b)}</button><button data-a="mute:${x.k}">Not now</button></div></div>`).join('');
+function accHTML(){if(!S.acct)return'';const l=accRecs();return l.length?`<div class="item"><h3>From your accountant</h3>${recList(l,3)}</div>`:''}
+function taxHTML(){const t=tx(),y=yr(),o=owed(y),nd=nextDue(),e=entOf(y),pe=pendEnt();
+ return`<h2>Taxes</h2><div><div class="kv"><span>Business type</span><b>${ENT[e]}${pe!==e?`, ${ENT[pe]} from Jan 1`:''}</b></div><div class="kv"><span>Next payment</span><b>${dstr(nd.day,{month:'short',day:'numeric',year:'numeric'})}</b></div>${S.acct?`<div class="kv"><span>Taxable profit so far in ${y}</span><b>${usd(o.p-o.eq-t.nol)}</b></div>${o.eq?`<div class="kv"><span>&nbsp; Trucks and tools written off</span><b>${usd(o.eq)}</b></div>`:''}${o.dep?`<div class="kv"><span>&nbsp; Building depreciation</span><b>${usd(o.dep)}</b></div>`:''}<div class="kv"><span>Tax on it so far</span><b>${usd(o.L)}</b></div><div class="kv"><span>&nbsp; Federal income tax</span><b>${usd(o.t.fed*o.f)}</b></div><div class="kv"><span>&nbsp; Social Security, Medicare</span><b>${usd(o.t.pay*o.f)}</b></div><div class="kv"><span>&nbsp; Pennsylvania</span><b>${usd(o.t.pa*o.f)}</b></div><div class="kv"><span>&nbsp; Lancaster earned income tax</span><b>${usd(o.t.loc*o.f)}</b></div>`:''}<div class="kv"><span>Already paid for ${y}</span><b>${usd(t.paid[y]||0)}</b></div><div class="kv"><span>Tax savings</span><b>${usd(t.jar)}</b></div></div>
+ ${S.acct?`${recList(accRecs(),6)}<div class="two"><button data-a="jar" ${needJar()<100||S.cash<=0?'disabled':''}>Set aside ${usd(Math.min(needJar(),Math.max(0,S.cash)))}</button><button data-a="unjar" ${t.jar<1?'disabled':''}>Take it back out</button></div><button data-a="autojar" aria-pressed="${!!t.auto}">${t.auto?'Stop setting money aside every Friday':'Set money aside every Friday'}</button><button data-a="ents">Compare LLC, S corp and C corp</button><small class="dim">Game estimate with 2027 rates for a married couple living in Lancaster city with no other income.</small>`:`<p>Taxes come due four times a year. An accountant tells you what to save, when to buy equipment and whether to change your business type.</p><button class="go" data-a="acct">Hire an accountant<br><small>$900 a month</small></button>`}`}
+const EINFO={sole:['You and the business are the same thing.','Nothing to file.','A lawsuit can reach your own savings and house.'],llc:['Taxed exactly like a sole proprietor.','Shields what you own personally. Cheap: $125 to form and a $7 yearly report.','You still owe self-employment tax on all the profit.'],s:['You take a fair salary, and the rest passes through to you.','Only the salary gets Social Security, Medicare and Lancaster earned income tax.','You must run payroll for yourself: $2,100 a week in pay and $300 a month more for the accountant.'],c:['The company pays its own tax.','A flat 21% federal rate. Good when profit stays in the company to grow.','You\'re taxed again when you take money out, and buyers pay about 12% less.']};
+function entSheet(){const e=pendEnt(),y0=electYear();
+ return`<p>Based on a year at your current pace: about ${usd(rnd(Math.max(0,owed(yr()).year),1000))} in taxable profit.</p>${['sole','llc','s','c'].map(k=>{const t=full(k);return`<div class="item"><div class="row sp"><h3>${ENT[k]}</h3><b>${usd(rnd(t.tot,100))} a year</b></div>${t.later>0?`<p>Plus about <b>${usd(rnd(t.later,1000))}</b> more once you take the profit out.</p>`:''}<p>${EINFO[k][0]}</p><p><b class="good">Good:</b> ${EINFO[k][1]}</p><p><b class="bad">Watch out:</b> ${EINFO[k][2]}</p>${k===e?'<b>This is you now'+(e!==entOf(yr())?', starting January 1':'')+'</b>':k==='sole'?'':`<button data-a="setent:${k}">Switch to ${ENT[k]}<br><small class="dim">${k==='llc'&&e==='sole'?'$125, right away':(tx().llc?'':'$125 to form an LLC first, ')+'taxed this way from January 1, '+y0}</small></button>`}</div>`}).join('')}`}
+
+/* ---------- things that go wrong (and sometimes right): yearly odds, scaled to the size of the company ---------- */
+const claimsYr=()=>(S.claims||[]).filter(d=>d>S.day-365).length,premUp=()=>1+.12*claimsYr();
+const insBase=()=>(has('papers')?280:0)+S.crew.length*60+S.trucks*250+(has('cins')?900:0);
+const fileClaim=ded=>{book('Insurance deductibles',-ded);(S.claims??=[]).push(S.day)};
+const downT=c=>((S.down||{})[c]||0)>S.day;
+const premNote=()=>`about ${usd(insBase()*.12*12)} over the next year`;
+function truckOut(c,days,why){(S.down??={})[c]=S.day+days;const r=days*130;return[['Rent a truck, '+usd(r),'go',()=>{book('Truck repairs',-r);S.down[c]=0}],['Park that crew for '+days+' days','']]}
+const RISK=[
+ // [name, times a year, what happens]
+ ['crash',()=>S.trucks*.12,()=>{const c=ri(0,S.trucks-1),w=pick(crewOf(c).length?crewOf(c):[{n:'You'}]),big=R()<.13,cost=rnd(big?rf(18000,70000):rf(1200,10500),100),ded=big?2500:1000,days=big?ri(8,14):ri(2,6);
+  const next=()=>{const o=truckOut(c,days);if(S.trucks>1||crewOf(c).length)ask(`Truck ${c+1} is in the body shop`,`<p>It will be gone about ${days} days.</p>`,o)};
+  ask(big?'Serious car accident':'Fender bender',`<p>${esc(w.n)} ${big?'ran a red light on Route 30 in':'backed'} truck ${c+1}${big?', and the other driver is hurt':' into a parked car'}. The damage comes to <b>${usd(cost)}</b>.</p><p class="dim">A claim costs you the ${usd(ded)} deductible, and your premiums go up ${premNote()}.</p>`,big?[['Call the insurance company','go',()=>{fileClaim(ded);next()}]]:[['File a claim','',()=>{fileClaim(ded);next()}],['Pay it yourself, '+usd(cost),'',()=>{book('Truck repairs',-cost);next()}]])}],
+ ['breakdown',()=>S.trucks*.25,()=>{const c=ri(0,S.trucks-1),a=rnd(rf(700,4200),50),d=ri(1,3);book('Truck repairs',-a);ask(`Truck ${c+1} broke down`,`<p>${pick(['The transmission is slipping.','The brakes are shot.','The alternator died in a customer\'s driveway.','A wheel bearing let go on Route 222.'])} The repair is ${usd(a)}, and it'll take ${d} day${d>1?'s':''}.</p>`,truckOut(c,d))}],
+ ['injury',()=>S.crew.length*.036*(has('rails')?.5:1),()=>{const a=S.crew.filter(w=>!w.out);if(!a.length)return;const w=pick(a),d=ri(4,28);w.out=S.day+d;w.m=cl(w.m-8,0,100);(S.claims??=[]).push(S.day);const c=rnd(rf(400,1800),50);book('Insurance deductibles',-c);ask(w.n+' got hurt on the job',`<p>${pick(['A fall from a ladder.','A back injury lifting bundles.','A deep cut from flashing metal.','A nail through the hand.'])} Workers' comp covers the medical bills. You're out ${usd(c)} in other costs, and ${esc(w.n)} is out until ${dstr(w.out,{month:'short',day:'numeric'})}.</p>${has('rails')?'':'<p class="dim">Safety rails would cut your injuries in half.</p>'}`,[['Send them a card','go']])}],
+ ['theft',()=>.08+S.trucks*.025,()=>{const a=rnd(rf(2500,14000),100);ask('Your trailer got broken into',`<p>Nailers, hoses and a compressor are gone. Replacing them costs <b>${usd(a)}</b>.</p><p class="dim">A claim costs a $1,000 deductible, and your premiums go up ${premNote()}.</p>`,[['File a claim','',()=>fileClaim(1000)],['Pay it yourself, '+usd(a),'',()=>book('Tools',-a)]])}],
+ ['lawsuit',()=>.08+S.trucks*.025,()=>{const cl0=S.clients?.length?pick(clients()).who:'A homeowner',a=rnd(rf(22000,80000),1000),pro=tx().llc,extra=pro?0:rnd(rf(3000,15000),100);
+  ask('You\'re being sued',`<p>${pick(['A visitor tripped over an extension cord at','Someone was hit by a falling scrap of metal at','A delivery driver slipped on loose shingles at'])} ${esc(cl0)}. They want <b>${usd(a)}</b>.</p>${pro?'<p class="good">Your company shield holds. They can\'t touch your house.</p>':`<p class="bad">You have no LLC, so your own lawyer to protect the house costs ${usd(extra)} either way.</p>`}<p class="dim">Settling costs a $5,000 deductible, and premiums go up ${premNote()}. Fighting costs $9,000 in legal fees. You'd win a little more than half the time.</p>`,
+   [['Let insurance settle it','go',()=>{fileClaim(5000);if(extra)book('Legal',-extra)}],['Fight it in court','',()=>{book('Legal',-9000-extra);if(R()<.55)ask('You won','<p>The judge threw it out. No claim on your record.</p>',[['Finally','go']]);else{fileClaim(5000);S.rev.push(2);ask('You lost','<p>Insurance paid, you owe the $5,000 deductible, and it made the local paper. That cost you a 2-star review.</p>',[['Ouch','']])}}]])}],
+ ['damage',()=>.1+S.trucks*.04,()=>{const j=pick(S.jobs.filter(j=>j.start));if(!j)return;const a=rnd(rf(600,6500),50);ask('Your crew broke something',`<p>${pick(['A bundle of material went through a windshield','Someone put a boot through a skylight','A tear-off chunk crushed an AC unit'])} at ${esc(j.who)}. Fixing it costs <b>${usd(a)}</b>.</p>`,[['Pay for it today','go',()=>jcost(j,'Repairs and damage',a)],['Argue about it','',()=>{if(R()<.35)toast('They let it go.');else{jcost(j,'Repairs and damage',a);j.dmg++;toast('You paid anyway, and it will show up in their review.')}}]])}],
+ ['osha',()=>.05+S.trucks*.015,()=>{if(has('rails')){ask('OSHA stopped by','<p>The inspector checked your rails, harnesses and paperwork. No violations.</p>',[['Good crew','go']]);return}const a=rnd(rf(4000,16500),100);ask('OSHA inspection',`<p>An inspector saw two people near the edge without fall protection. The proposed fine is <b>${usd(a)}</b>.</p><p class="dim">Settling early usually knocks some off. Safety rails keep this from happening again.</p>`,[['Settle for '+usd(a*.65),'go',()=>book('Fines',-a*.65)],['Contest it','',()=>{if(R()<.3){book('Fines',-1500);toast('It was reduced to a warning. Legal fees were $1,500.')}else{book('Fines',-a-1500);toast('You lost. Full fine plus $1,500 in fees.')}}]])}],
+ ['prices',()=>.8,()=>{if(S.matUp?.till>S.day)return;const p=ri(5,11);S.matUp={p,till:S.day+ri(45,90)};ask('Material prices jumped',`<p>${pick(['Resin costs are up','A plant shut down after a storm','Tariffs hit insulation board'])}. Your supplier is charging ${p}% more until about ${dstr(S.matUp.till,{month:'long',day:'numeric'})}. New bids already count it, but jobs you've won haven't.</p>`,[['Noted','go']])}],
+ ['press',()=>.5,()=>{for(let i=0;i<3;i++)addLead(0);if(comOK())addLead(1);ask('You made the news','<p>A local paper ran a nice story about your crew fixing a veteran\'s roof for free. The phone is ringing.</p>',[['Great','go']])}],
+ ['adjuster',()=>S.done>10?.5:0,()=>{addLead(0);addLead(0);if(comOK())addLead(1);ask('A good word','<p>An insurance adjuster who likes your work is sending people your way.</p>',[['Thank them','go']])}]];
+function risks(prev,log){if(S.day<20||(S.riskd||0)>S.day)return;const d=(S.day-prev)/365;for(const[k,f,go]of shuf(RISK))if(R()<f()*d){S.riskd=S.day+4;go();return}}
+
+/* ---------- day end ---------- */
+function autoDay(c,log,pl){
+ const f=boss(c);if(!f||downT(c)||S.worked[c]||wet(wx())&&1)return;
+ const j=pl?pl[c]:S.jobs.find(x=>x.crew===c&&(x.start||canBuy(matCost(x))));if(!j||!S.jobs.includes(j)||!j.start&&!canBuy(matCost(j)))return;
+ if(j.com&&wx()==='wind'){log.push(`Too windy for rubber at ${esc(j.who)}.`);return}
+ startJob(j);if(j.ond!==S.day){j.on++;j.ond=S.day}S.worked[c]=1;const h=Math.min(9.5,len()-.5);let b=power(c)*(h-.5)*(wx()==='hot'?.87:1);const q=cl(.8+f.s*.09+rf(-.02,.04),.7,.97);
+ const N=j.g.length;let i=N-1;
+ while(b>0&&i>=0){const ops=['T','D','S'].slice(j.g[i]);for(const o of ops){const k=mh(j,o)*j.cs;b-=k;doCell(j,i,o,q);if(short(j))supply(j)}i--}
+ payHours(c,h,j);j.tarp=0;
+ if(roofDone(j)&&b>-power(c)){j.flash=cl(q+rf(-.05,.04),0,1);j.clean=R()<.9?1:.5;const r=finish(j);log.push(`<b>${esc(f.n)}'s crew finished ${esc(j.who)}.</b> ${'★'.repeat(r.st)} Profit ${usd(r.pr)}.`)}
+ else{const pc=Math.round(100*j.g.filter(x=>x===3).length/N);j.tarp=1;log.push(`${esc(f.n)}'s crew tarped ${esc(j.who)} at ${pc}%.`)}}
+function endDay(){
+ const log=[],w0=wx();
+ const pl=dispatch(log);for(let c=0;c<S.trucks;c++)autoDay(c,log,pl);
+ S.crew.forEach(w=>{if(w.out)return;if(S.worked[w.c]){w.m=cl(w.m+1,0,100);w.s=Math.min(1.35,w.s+.003);w.idle=0}else{w.idle=(w.idle||0)+1;w.m=cl(w.m-(wet(w0)?1:3),0,100)}});
+ // estimator
+ estDay(log);
+ const prev=S.day,nd=next(S.day);
+ // friday pay
+ if(dow()===5){const sal=(S.est||0)*1250+(S.office?850:0);if(S.owed+sal){log.push(`Payday: ${usd(S.owed+sal)} in wages.`);book('Wages',-(S.owed+sal))}S.owed=0;book('Your pay',-ownPay());log.push(`You paid yourself ${usd(ownPay())} for the house.`)}
+ S.day=nd;S.used=0;S.worked={};S.lunch=0;S.wx.shift();fillWx();
+ if(mon(prev)!==mon()){const o=overhead();book('Overhead',-o);log.push(`Monthly overhead: ${usd(o)}.`);bldMonth(log);if(S.cash<0){const i=-S.cash*.015;book('Interest',-i);log.push(`Interest on the credit line: ${usd(i)}.`)}}
+ if(S.ads)book('Marketing',-35*(nd-prev));
+ if(mon(prev)!==mon()&&arr()){book('Maintenance',arr()/12);log.push(`Maintenance contracts: ${usd(arr()/12)} this month.`)}
+ taxDates(prev,log);maintMorning(log);risks(prev,log);rivalDay(log);if(S.offers&&S.offers.till<S.day&&S.offers.l.length){S.offers.l=[];log.push('The offers for your company expired.')}
+ // money in
+ S.ar=S.ar.filter(a=>{if(a.due<=S.day){book('Jobs',a.a);log.push(`<b>Check from ${esc(a.who)}: ${usd(a.a)}.</b>`);return false}return true});
+ bills().filter(b=>b.due<=S.day).forEach(b=>{if(S.cash-b.a>=-credit()){const late=b.late;payBill(b);log.push(`Paid the supplier ${usd(b.a)} for ${esc(b.who)}${late?', late':', on time'}.`)}
+  else{if(!b.late)log.push(`<b class="bad">You couldn't cover the ${usd(b.a)} supplier bill for ${esc(b.who)}. Your account is frozen until it's paid, and late fees are 1.5% a month.</b>`);b.late=1;b.a*=1+.0005*(nd-prev)}});
+ // bids answered
+ S.leads=S.leads.filter(l=>{if(l.st==='bid'&&l.dec<=S.day){const won=R()<l.bid.win;if(l.byEst){const q=(S.es[l.com?'cm':'rs']??=[0,0]);q[won?0:1]++;if(won){S.es.w++;S.es.v+=l.bid.price}else S.es.l++}if(won){const j=makeJob(l);log.push(`<b class="good">Won: ${esc(l.who)} for ${usd(j.price)}.</b>${j.dep?` Deposit ${usd(j.dep)}.`:''}`)}else log.push(`Lost ${esc(l.who)}. ${l.rv&&l.rv<l.bid.price*1.03?`They went with ${riv().n} for ${usd(l.rv)}.`:l.bid.price>l.fair*1.06?'"You were the high bid."':S.rev.length<4?'"We went with someone with more reviews."':'"It was close."'}`);return false}
+  if(l.exp<S.day){log.push(`${esc(l.who)} called someone else.`);return false}return true});
+ // weather
+ const w=wx();
+ if(w==='storm'){S.storm=S.day+11;log.push(`<b>Hail and wind overnight in ${pick(TOWNS)}.</b> Phones will ring for a couple of weeks.`)}
+ S.jobs.forEach(j=>{if(j.start&&j.tarp&&wet(w)){const open=j.g.filter(x=>x===1).length;if(R()<(open?.1+open*.012:.02)*(w==='storm'?2:1)){const a=ri(250,900);j.dmg++;jcost(j,'Repairs and damage',a);log.push(`<span class="bad">The tarp blew back at ${esc(j.who)}. Drywall repair ${usd(a)}.</span>`)}}});
+ S.jobs=S.jobs.filter(j=>{if(!j.start&&j.by<S.day){if(j.dep)book('Jobs',-j.dep);S.rev.push(2);log.push(`<span class="bad">${esc(j.who)} got tired of waiting and cancelled.${j.dep?' Deposit returned.':''} ★★</span>`);return false}return true});
+ // leads
+ S.signs=S.signs.filter(d=>d>S.day-30);
+ let e=(has('site')?.25:0)+(S.ads?.5:0)+(has('wrap')?.18:0)+(S.board?.6:0)+Math.min(.5,S.signs.length*.06)+Math.max(0,stars()-3.4)*.12*Math.min(1,S.done/8)*(S.trucks);
+ e*=SEASON[mon()]*(S.storm>S.day?2.4:1)*(S.office?1.2:1);let n=0;while(e>0){if(R()<e){addLead(0);n++}e--}
+ if(comOK()&&R()<.16+(has('tpo')?.12:0)+(S.board?.1:0)+Math.min(.2,S.com*.03)&&mktLeft()){const l=addLead(1);if(l)log.push(`<b>Commercial lead: ${esc(l.who)}.</b>`)}
+ if(n)log.push(n===1?'1 new lead called in.':n+' new leads called in.');
+ S.crew.forEach(x=>{if(x.out&&x.out<=S.day){x.out=0;log.push(`${esc(x.n)} is back.`)}});
+ if(S.apps.length&&S.appd<S.day)S.apps=[];
+ morning(log);if(!S.over&&!SIM.on)mentorCheck();
+ checkCash(log);
+ S.red=S.red;save();
+ render();
+ if(SIM.on)SIM.day.push(...log);else SIM.why='';
+ if(SIM.on);
+ else if(log.length)ask(dstr(S.day,{weekday:'long',month:'long',day:'numeric'}),`<div class="col">${log.map(x=>`<p style="padding:6px 0;border-bottom:1px solid var(--line)">${x}</p>`).join('')}</div>`,[['Get to work','go']],1);
+ else toast('Quiet night. '+WXN[w][0]+' today.')}
+// office staff, project managers and sales-rated liability insurance: a share of recent monthly sales that rises with size
+const OHB=[[60000,0],[300000,.06],[1500000,.1],[1e12,.14]];
+const avgSales=()=>{const k=Object.keys(S.books).sort().slice(-4),cur=mk(),full=k.filter(x=>x!==cur).slice(-3),use=full.length?full:k;return use.length?use.reduce((a,x)=>a+(S.books[x].Jobs||0)+(S.books[x].Maintenance||0),0)/use.length:0};
+const officeCost=()=>{let c=0,p=0;const x=avgSales();for(const[u,q]of OHB){if(x<=p)break;c+=(Math.min(x,u)-p)*q;p=u}return c};
+const overhead=()=>officeCost()+Math.max(0,S.trucks-3)*600+Math.max(0,S.crew.length-10)*80+320+(has('papers')?280:0)+S.crew.length*60+(S.trucks-1)*650+(has('shop')?(S.bld?BLD.carry:1400):0)+(has('cins')?900:0)+(S.board?1200:0)+(+S.own.van||0)*350+(has('boom')?600:0)+(S.acct?900+(['s','c'].includes(entOf(yr()))?300:0):0)+insBase()*(premUp()-1);
+function checkCash(log){if(S.cash<-credit()&&tx().jar>0){const x=Math.min(tx().jar,-credit()-S.cash+1);tx().jar-=x;S.cash+=x;log.push(`Pulled ${usd(x)} out of tax savings to stay within your credit line.`)}if(S.cash<-credit()){S.red++;if(S.red>5){S.over=1;return}log.push(`<b class="bad">You're past your credit limit. ${6-S.red} work day${S.red===5?'':'s'} to fix it or the bank shuts you down.</b>`)}else S.red=0}
+function morning(){
+ const cb=S.cb.find(c=>c.day<=S.day&&!c.on);
+ if(cb){cb.on=1;cb.lim=S.day+5}
+ S.cb=S.cb.filter(c=>{if(c.on&&c.lim<S.day){S.rev.push(1);clients().filter(x=>x.who===c.who).forEach(x=>x.st=1);ask('One star',`<p>You never came back to fix the leak for ${esc(c.who)}. They told the whole township.</p>`,[['Ouch','']]);return false}return true});
+ if(cb)ask('Leak callback',`<p>${esc(cb.who)} in ${cb.town} has a stain on the ceiling, and it's your roof. Fix it within 5 days or expect a one-star review.</p>`,[...(wet(wx())?[]:[['Fix it today, 4 hours','go',()=>A.fix(S.cb.indexOf(cb))]]),['Later, from the Jobs tab','',()=>{}]]);
+ const act=S.crew.filter(w=>!w.out);if(!act.length)return;
+ const w=pick(act);
+ if(w.m<25&&R()<.3){S.crew=S.crew.filter(x=>x!==w);ask(w.n+' quit',`<p>${w.idle>2?'"I need steady hours."':'"I\'m worn out, boss."'} Keep crews busy, and buy lunch now and then.</p>`,[['OK','']]);return}
+ if(R()<.022*act.length**.5*(1.6-w.m/100)){w.out=S.day+1;w.miss=(w.miss||0)+1;ask('No-show',`<p>${esc(w.n)} isn't answering the phone. You're a hand short today.</p>`,[['Figures','']]);return}
+ if(w.r!=='labor'&&R()<.008*Math.sqrt(act.length)){const up=ri(2,4);ask('Somebody wants '+w.n,`<p>${comOK()&&rivOn()?riv().n:'A competitor'} offered ${esc(w.n)} $${w.w+up} an hour. You pay $${w.w}.</p>`,[['Match it','go',()=>{w.w+=up;w.m=cl(w.m+15,0,100)}],['Let them go','',()=>{S.crew=S.crew.filter(x=>x!==w)}]])}}
+
+/* ---------- the commercial market and the rival ---------- */
+const RIVN=['Ironclad Roofing','Summit Ridge Exteriors','Copperhead Roofing','Big Valley Commercial'],RIVB=['Rick Danner','Lou Vance','Carla Boone','Duke Hollis'];
+const rivOn=()=>comOK()&&!((S.riv?.gone||0)>S.day);
+function riv(){if(!S.riv||S.riv.gone&&S.riv.gone<=S.day){const i=ri(0,3),o=S.riv?.n;let k=RIVN[i]===o?(i+1)%4:i;S.riv={n:RIVN[k],b:RIVB[k],gone:0}}return S.riv}
+const poolSize=()=>Math.max(3,Math.round((13+(has('tpo')?3:0)+(S.board?2:0)+(stars()>=4.7&&S.com>20?2:0))*SEASON[mon()]*(S.storm>S.day?1.25:1)));
+function mkt(){const k=mk();S.mkt??={};if(!S.mkt[k]){S.mkt[k]={n:poolSize(),u:0,w:0};for(const q of Object.keys(S.mkt).sort().slice(0,-4))delete S.mkt[q]}return S.mkt[k]}
+const mktLeft=()=>{const m=mkt();return Math.max(0,m.n-m.u)};
+const share=()=>{mkt();const l=Object.keys(S.mkt).sort().slice(-3).map(k=>S.mkt[k]),n=l.reduce((a,m)=>a+m.n,0);return Math.min(1,l.reduce((a,m)=>a+m.w,0)/Math.max(12,n))};
+const heat=()=>rivOn()?cl((share()-.15)/.5,0,1):0;
+const callP=()=>.45*Math.min(1,mktLeft()/Math.max(1,mkt().n)*1.6);
+// is the rival on this bid, and at what price
+function rivBid(l){if(!l.com||!rivOn())return 0;if(l.rv===undefined){const h=heat();l.rv=R()<.3+.6*h?rnd(l.fair*(rf(.97,1.09)-.2*h),10):0;l.rh=l.rv?rnd(l.rv*rf(.96,1.04),10):0}return l.rv}
+const rivMul=(l,p)=>{const v=rivBid(l);return v?1/(1+Math.exp(16*(p/v-1.03-(stars()-4)*.06))):1};
+const buyoutCost=()=>rnd(500000+1500000*share()+Math.min(1500000,avgSales()*.35),10000);
+function mktHTML(){if(!comOK())return'';const m=mkt(),h=heat(),v=rivOn()?riv():null;return`<div class="item"><div class="row sp"><h3>Commercial market</h3><b>${mktLeft()} of ${m.n} left</b></div><p>${mktLeft()?'Roofs still up for grabs in the county this month.':'Every commercial roof this month is spoken for. More come up on the 1st.'} You've won about ${Math.round(share()*100)}% lately.</p>${v?`<p><b>${v.n}:</b> ${h<.15?'Not paying you much attention.':h<.5?'Undercutting you on some bids.':h<.85?'Going after you hard, with lower prices on most bids.':'All-out price war. They want you gone.'}</p>${S.com>=25?`<button data-a="buyriv" ${S.cash<buyoutCost()+200000?'disabled':''}>Buy them out<br><small class="dim">${usd(buyoutCost())}. Adds 2 trucks and keeps the market calm for about 9 months.</small></button>`:''}`:`<p>You bought out the competition. Somebody new will move in around ${dstr(S.riv.gone,{month:'long',year:'numeric'})}.</p>`}</div>`}
+function rivalDay(log){if(!rivOn())return;riv();const h=heat();if(h>.25&&(S.riv.talk||0)<S.day&&R()<.012+h*.02){S.riv.talk=S.day+45;const v=S.riv,a=rnd(2500+avgSales()*.004,100);
+  ask(`${v.b} is talking about you`,`<p>The owner of ${v.n} is telling property managers your roofs leak.</p>`,[[`Send clients your photos and references, ${usd(a)}`,'go',()=>{book('Marketing',-a);toast('It worked. People saw through it.')}],['Ignore it','',()=>{if(R()<.5){S.rev.push(3);const c=signed();if(c.length&&R()<.5){const x=pick(c);x.plan=-1;x.wait=S.day+120;toast(x.who+' believed it and cancelled maintenance.')}else toast('It stuck a little. You picked up a 3-star review.')}else toast('Nobody bought it.')}]])}}
+
+/* ---------- optional tutorial: one tip at a time, chosen from what the player has done so far ---------- */
+function tip(){if(!S?.tut||SIM.on)return null;const l=S.leads,nw=l.find(x=>x.st==='new'),sn=l.find(x=>x.st==='seen'),bd=l.find(x=>x.st==='bid'),j=S.jobs[0],at=(t,a,b)=>tab===t?a:[b,`[data-a="tab:${t}"]`];
+ if(S.done)return['You finished a roof and got your first review. Next, buy a nailer, then hire a hand. The blue card on Today always shows your next goal.','',1];
+ if(!has('kit'))return at('shop',['Buy the ladder, harness and hand tools. You can\'t get on a roof without them.','[data-a="buy:kit"]'],'You start with a truck, a notebook and $3,000. First, open the Shop.');
+ if(!has('papers'))return at('shop',['Now get registered and insured, so you can sign a contract.','[data-a="buy:papers"]'],'Next, you need registration and insurance from the Shop.');
+ if(j&&!j.start)return wet(wx())?at('today',['You won a job, but nobody roofs in this weather. End the day.','[data-a="end"]'],'You won a job, but it\'s too wet to roof. Go to Today and end the day.'):left()<5?at('today',['You won a job. It\'s late, so end the day and start fresh in the morning.','[data-a="end"]'],'You won a job. It\'s late, so go to Today and end the day.'):at('jobs',['Start the job. The deposit helps pay for the shingles.',`[data-a="work:${j.id}"]`],'You won a job! Open Jobs.');
+ if(j)return wet(wx())||left()<2?at('today',['Not much daylight or good weather left. End the day.','[data-a="end"]'],'Go to Today and end the day.'):at('jobs',['Your roof is tarped. Get back up there and finish it.',`[data-a="work:${j.id}"]`],'Your roof isn\'t finished yet. Open Jobs.');
+ if(sn)return at('leads',['You\'ve measured it. Now write the bid.',`[data-a="bid:${sn.id}"]`],'Open Bids to price that job.');
+ if(nw&&left()>=1.5)return at('leads',['Somebody wants a price. Go inspect and measure their roof.',`[data-a="inspect:${nw.id}"]`],'You have a lead! Open Bids.');
+ if(bd||nw)return at('today',[bd?'Your bid is in. End the day to hear back. It can take a day or two.':'You\'re out of daylight. End the day, then inspect that roof tomorrow.','[data-a="end"]'],'Go to Today and end the day.');
+ return left()>=3?at('today',['You need a customer. Knock some doors: it takes 3 hours and gas money.','[data-a="knock"]'],'Go to Today to find a customer.'):at('today',['Out of daylight. End the day and try again tomorrow.','[data-a="end"]'],'Go to Today and end the day.')}
+function coach(){const c=$('coach'),me=mOn(),t=me?mStep():tip();document.querySelectorAll('.pt').forEach(e=>e.classList.remove('pt'));c.hidden=!t;if(!t)return;c.innerHTML=me?`<p>${esc(t[0])}</p><button data-a="mentoff">Hang up</button>`:`<p>${t[0]}</p><button data-a="tutoff">${t[2]?'Done':'Skip'}</button>`;const e=t[1]&&document.querySelector('#app '+t[1]);if(e){for(let d=e.closest('details');d;d=null)d.open=true;e.classList.add('pt');if(me&&$('main').contains(e))requestAnimationFrame(()=>e.scrollIntoView({block:'center'}))}}
+const say2=t=>S.tut&&!S.done?`<p class="tip">${t}</p>`:'';
+function roofTip(j){if(!mOn()&&(!S.tut||S.done))return'';const n=k=>j.g.filter(x=>x===k).length;
+ return roofDone(j)?'The roof is on. Do the flashing, then clean up the nails.':n(1)>=j.cols||(n(1)&&!n(0))?'Bare wood can\'t get rained on. Tap Dry in and cover it, starting from the bottom row.':n(2)>=j.cols||(n(2)&&!n(0)&&!n(1))?'Now tap Shingle and drag across the bottom row. Each row has to overlap the one below it.':n(3)?'Good. Do the same for the next row up. If you run out of light, you\'ll tarp it and come back tomorrow.':'Drag across the bottom row to tear off the old shingles. Only open what you can cover before dark.'}
+const HELP=[['Find work','Knock doors, mail flyers or run ads. Inspect each lead before you bid.'],['Bid it','Match the pitch, order enough waste and stay near the going rate. Try to keep 25% or more.'],['Work the roof','Tear off, dry in, then shingle from the bottom up. Every stroke uses daylight. If it gets dark, you tarp it and lose a day.'],['Hire','Hands work when you\'re up there with them. A foreman can run a crew without you.'],['Watch your cash','Wages go out Fridays and overhead on the 1st. Overhead climbs as you sell more.'],['Grow','After 8 good jobs, you can move up to commercial roofs. They pay more, but the check comes 30 days later.'],['Stuck?','Call your mentor from the Today tab. He\'ll point out each step in yellow until you\'re on your feet. The number of calls shows next to your score.'],['Cash out','Sell maintenance contracts, then sell the company and make the high score list.']];
+
+/* ---------- the mentor: looks at the company, says what's wrong, then points at one next step at a time ---------- */
+const MENT='Earl';
+const weekPay=()=>S.crew.reduce((a,w)=>a+(w.out?0:w.w),0)*BURDEN*9*4+(S.est||0)*1250+(S.office?850:0)+ownPay();
+const billsIn=d=>bills().filter(b=>b.due<=S.day+d).reduce((a,b)=>a+b.a,0);
+function outlook(){let c=S.cash+tx().jar;c+=S.ar.filter(a=>a.due<=S.day+14).reduce((a,x)=>a+x.a,0);c+=S.jobs.filter(j=>j.start&&!j.com).reduce((a,j)=>a+(j.price-j.dep)*.8,0);c-=billsIn(14)+weekPay()*(S.jobs.length?2:.6)+S.owed;
+ for(let d=S.day+1;d<=S.day+14;d++)if(dt(d).getUTCDate()===1)c-=overhead();return c}
+const month30=()=>S.cash+tx().jar+S.ar.filter(a=>a.due<=S.day+30).reduce((a,x)=>a+x.a,0)+S.jobs.filter(j=>j.start).reduce((a,j)=>a+(j.price-j.dep)*.75,0)-billsIn(30)-weekPay()*3-S.owed-overhead();
+function trouble(){const l=[],cr=credit();if(S.cash<-cr)l.push(`You're ${usd(-cr-S.cash)} past your credit limit. The bank closes you if that lasts.`);
+ else if(outlook()<-cr*.9)l.push('Payroll and bills are coming faster than your checks. You\'ll run past your credit line in about two weeks.');
+ if(bills().some(b=>b.late))l.push('Your supplier account is frozen over a late bill.');
+ const j=S.jobs.filter(j=>!j.start&&j.by-S.day<=3&&!canBuy(matCost(j)));if(j.length)l.push(`${j[0].who} is about to cancel, and you can't afford the materials to start.`);
+ if(!S.jobs.length&&!S.ar.length&&S.cash<1500&&S.done)l.push('You\'re nearly out of cash, with no work lined up.');return l}
+const mOn=()=>S?.mt?.on;
+const goodWork=j=>!wet(wx())&&!(j.com&&wx()==='wind')&&(j.start||canBuy(matCost(j)))&&!S.worked[j.crew]&&!downT(j.crew);
+const bidAt=l=>{const c=costs(l,{f:l.p,w:l.com?8:l.cut?15:12,pr:3,r:1});let t=l.fair*(S.rev.length<4?.95:S.mt.h?.97:1.02);if(rivBid(l))t=Math.min(t,l.rh*(1+(stars()-4)*.05));t=Math.max(t,c.cost*1.12);return Math.round(t/c.area*20)/20};
+function mStep(){if(!mOn()||SIM.on||S.sold)return null;const t=S.mt,h=t.h,at=(tb,txt,sel,nav)=>tab===tb?(tb==='leads'&&bidTab==='past'&&!/^\[data-a="(phone|visit)/.test(sel)?['Switch to your new leads.','[data-a="sub:new"]']:[txt,sel]):[nav||txt,`#nav [data-a="tab:${tb}"]`];
+ if(!S.done&&!S.crew.length){const o=S.tut;S.tut=1;const r=tip();S.tut=o;if(r)return r}
+ const nm={shop:'the Shop',books:'your Books',crew:'the Crew tab',jobs:'your Jobs',leads:'your Bids',today:'Today'},go=(tb,txt,a)=>at(tb,txt,`[data-a="${a}"]`,`${txt} Open ${nm[tb]}.`);
+ // 1. money first
+ if(!S.sup&&S.done>=8&&stars()>=4)return go('books','Open a supplier account, so materials wait 30 days for payment.','sup');
+ const av=S.ar.filter(canAdv);if(av.length&&(h||S.cash<0||outlook()<0))return go('books','Advance your finished commercial invoices. That\'s money you\'ve already earned.',av.length>1?'adv:all':'adv:'+S.ar.indexOf(av[0]));
+ if(h&&tx().jar>0&&S.cash<-credit())return go('books','Take your tax savings back out. Staying open comes first.','unjar');
+ if(h&&S.trucks<=3){const sales=Math.max(4000,avgSales()/4.3);if(S.est>1&&1250*S.est>sales*.12)return go('crew','You\'re paying more estimators than you need right now. Let one go.','estless');if(S.est===1&&1250>sales*.15)return go('crew','Let the estimator go for now. You can write the bids yourself until cash is back.','est');if(S.office&&850>sales*.12)return go('crew','Let the office manager go until you\'re steady again.','office');if(S.board)return go('shop','Take the billboard down. It\'s $1,200 a month you need elsewhere.','board')}
+ // 2. promises about to break
+ const ci=S.cb.findIndex(c=>c.on);if(ci>=0&&!wet(wx())&&left()>=4)return go('jobs','Fix that leak today. A one-star review costs far more.','fix:'+ci);
+ const gw=S.jobs.filter(goodWork),bossy=c=>!!boss(c),fee=j=>(j.price-j.dep)/Math.max(4,leftMh(j));
+ const risk=gw.filter(j=>!j.start&&j.by-S.day<=2).sort((a,b)=>b.dep-a.dep)[0];if(risk&&left()>=2&&!disp())return go('jobs',`Start ${risk.who} today, or they cancel and you owe back ${usd(risk.dep)}.`,'work:'+risk.id);
+ // 3. keep work coming: price jobs before climbing up
+ const wait=S.jobs.filter(j=>!j.start).length+S.leads.filter(l=>l.st==='bid').length*.6,cap=S.trucks*(h?3:4),big=l=>l.com&&(h||l.fair*.45>S.cash+credit()*.5-billsIn(20)||S.jobs.filter(j=>j.com&&!j.start).length>=S.trucks);
+ if(!S.est&&wait<cap){const can=S.leads.filter(l=>l.st!=='bid'&&!big(l)).sort((a,b)=>(b.st==='seen')-(a.st==='seen')||b.fair-a.fair),l=can[0];if(t.bd!==S.day){t.bd=S.day;t.n=0}
+  if(l?.st==='seen')return go('leads',`Write the bid for ${l.who}. I'll help you price it.`,'bid:'+l.id);
+  const roofToday=gw.length&&left()>=2;if(l&&left()>=(has('drone')?.75:1.5)&&(t.n<2||!roofToday))return go('leads',`Go measure ${l.who}'s roof. ${h?'House deposits bring in cash right away.':'You need more work lined up.'}`,'inspect:'+l.id)}
+ if(!S.est&&left()>=3&&wait<2&&!S.leads.some(l=>l.st!=='bid'&&!big(l))&&(!gw.length||left()>9))return go('today','You need customers. Knock some doors.','knock');
+ // 4. grow, only with real money in hand
+ if(!h){const g=growStep(go);if(g)return g}
+ // 5. get on the roof when it beats the phone
+ const w=gw.filter(j=>h||!bossy(j.crew)).sort((a,b)=>(b.start-a.start)||fee(b)-fee(a))[0];if(w&&left()>=2)return go('jobs',w.com&&w.start?`Work ${w.who} with your crew. The sooner it's done, the sooner you can advance ${usd(w.price-w.dep)}.`:`${w.start?'Get back up on':'Start'} ${w.who}. ${w.com?'It has to be underway before they cancel.':'Houses usually pay the day you finish.'}`,'work:'+w.id);
+ if(h&&!S.est&&left()>=3&&S.leads.filter(l=>!l.com).length<3)return go('today','You still have daylight. Knock doors for more houses.','knock');
+ if(!h&&left()>=3&&comOK()&&mktLeft()&&S.leads.filter(l=>l.com).length<8&&S.crew.some(w=>w.r==='foreman'))return go('today','Your crews have the roofs. Call property managers for commercial work.','calls');
+ if(!h&&left()>=1&&comOK()&&(t.pc!==S.day||t.pn<3)){const c=clients().filter(c=>c.plan<0&&c.wait<=S.day).sort((a,b)=>b.st-a.st)[0];if(c){if(t.pc!==S.day){t.pc=S.day;t.pn=0}return tab==='leads'&&bidTab==='past'?[`Call ${c.who} about maintenance. Listen for what they care about.`,`[data-a="phone:${c.id}"]`]:tab==='leads'?['Switch to your past clients.','[data-a="sub:past"]']:['Call a past client about maintenance. Open your Bids.','#nav [data-a="tab:leads"]']}}
+ return go('today',wet(wx())?'Nobody roofs in this weather. End the day.':'That\'s a good day. End it, and we\'ll see what tomorrow brings.','end')}
+function growStep(go){const free=S.cash-billsIn(14)-weekPay()*1.5,t1=S.crew.filter(w=>w.c===0),fm=S.crew.some(w=>w.r==='foreman'),buy=(k,m,why)=>!has(k)&&free>m&&S.cash>=TOOLS[k][1]?go('shop',`Buy the ${TOOLS[k][0].toLowerCase()}. ${why}`,'buy:'+k):null;
+ let g=buy('nailer',1700,'You\'ll shingle about 40% faster.')||buy('magnet',2500,'Cleaner yards mean better reviews.');if(g)return g;
+ const hire=(r,why)=>{const a=S.apps.filter(a=>a.r===r).sort((a,b)=>b.s/b.w-a.s/a.w)[0];return a?go('crew',`Hire ${a.n}. ${why}`,'hire:'+a.id):go('crew',`Run a hiring ad. ${why}`,'post')};
+ if(t1.length<2&&free>4200&&S.done>=2)return hire('roofer','A second set of hands nearly doubles your speed.');
+ if(!fm&&S.done>=5&&free>9000&&t1.length<5)return hire('foreman','A foreman runs the crew, so you can go sell.');
+ const q=S.jobs.length+S.leads.filter(l=>l.st==='bid').length*.6;
+ if(fm&&t1.length<5&&q>=2.5&&free>11000)return hire(S.apps.some(a=>a.r==='roofer')?'roofer':S.apps.length?'labor':'roofer','You have work waiting and empty seats on the truck.');
+ if(S.done>=8&&fm)g=buy('rubber',20000,'Commercial roofs pay several times what a house does.')||(has('rubber')&&stars()>=4?buy('cins',16000,'You need it to bid commercial work.'):null);if(g)return g;
+ if(S.done>=8&&fm){if(!S.office&&free>30000&&S.trucks>1)return go('crew','Hire an office manager. They\'ll send crews out and tell you what needs attention.','office');if(!S.est&&free>32000&&comOK())return go('crew','Hire an estimator, so bids go out every day without you.','est');if(!S.acct&&free>45000)return go('crew','Hire an accountant before taxes surprise you.','acct')}
+ if(comOK()&&S.done>=12){g=buy('shop',26000,'You need one to run more than one truck.');if(g)return g;const full=S.crew.length>=S.trucks*5-1;if(has('shop')&&full&&q>=S.trucks*2.5&&free>40000&&S.cash>30000)return go('shop','Buy another truck. Your crews are full and there\'s work waiting.','truck');
+  const ot=[...Array(S.trucks).keys()].find(c=>S.crew.filter(w=>w.c===c).length<5);if(!S.office&&ot>0&&free>12000){const nf=!S.crew.some(w=>w.c===ot&&w.r==='foreman'),a=S.apps.filter(a=>nf?a.r==='foreman':a.r!=='foreman').sort((a,b)=>b.s/b.w-a.s/a.w)[0];return a?go('crew',`Hire ${a.n} for truck ${ot+1}.`,'hire:'+a.id):go('crew',`Run a hiring ad. Truck ${ot+1} needs ${nf?'a foreman':'hands'}.`,'post')}}
+ g=(comOK()?buy('power',45000,'Tear-off goes 25% faster.')||buy('trailer',52000,'Dump fees drop 60%.')||buy('hoist',60000,'Everything on the roof goes faster.')||buy('tpo',80000,'It opens more commercial roofs.')||buy('shop',50000,'You need one to run more than one truck.')||(S.est?buy('van',75000,'Your estimator needs it for maintenance visits.'):null)||buy('cam',95000,'Maintenance visits will earn more.')||buy('rails',120000,'It cuts injuries in half.')||buy('soft',90000,'Your estimator bids one more lead a day.')||buy('boom',300000,'Commercial work goes 8% faster.'):null);if(g)return g;
+ const e=S.es;if(S.est&&e&&S.mt.md!==S.day){const up=(q,m)=>q&&q[0]+q[1]>15&&q[0]/(q[0]+q[1])>.9&&m<55;if(up(e.rs,S.marR??S.margin)&&(S.mt.mr||0)<S.day)return go('crew','You win nearly every house bid, so you\'re too cheap. Raise that margin.','marr:5');if(up(e.cm,S.margin)&&S.margin<40&&(S.mt.mc||0)<S.day)return go('crew','You win nearly every commercial bid. Raise that margin.','marg:5')}
+ if(rivOn()&&S.com>=25&&S.cash>buyoutCost()+500000)return go('leads','Buy out your rival. It ends the price war for about 9 months.','buyriv');
+ const r=[...(S.office?recs():[]),...(S.acct?accRecs():[])].find(u=>!/^(tab|fire|estless|recpost|mute)/.test(u.a)&&!(u.k==='truck'&&free<90000)&&!(u.a==='jar'&&S.cash<3000)&&!(u.a==='ents'&&(S.mt.en||0)>S.day));if(r)return go('today',r.t+'.',r.a);
+ return null}
+function callMentor(){const l=trouble(),h=l.length?1:0;S.ment=(S.ment||0)+1;S.tut=0;S.mt={on:1,h,from:S.day,til:S.day+(h?60:9)};const bank=h&&!S.forb&&S.cash<-credit();if(bank){S.forb=1;S.red=Math.min(S.red,-5)} // the bank waits, once per company
+ save();render();
+ ask(h?'"Alright, let\'s dig you out."':'"You\'re in decent shape. Let\'s make you some money."',`${l.map(x=>`<p class="bad"><b>${esc(x)}</b></p>`).join('')}${bank?`<p class="good"><b>${MENT} called your banker, and they'll wait 11 work days. They'll only do that once.</b></p>`:''}<p>${h?`${MENT} ran a roofing company for 40 years, and he's been in this hole himself. Follow the yellow, one step at a time, until you're out.`:`${MENT} will walk you through the next week. Follow the yellow.`}</p><p class="dim">Mentor calls so far: ${S.ment}. The number shows next to your score when you sell.</p>`,[['Let\'s do it','go']])}
+// called every morning: is the job done?
+function mentorCheck(){const t=S.mt;if(!t?.on)return;const l=trouble();if(t.h){if(!l.length&&S.cash>weekPay()&&outlook()>0&&month30()>0){t.on=0;ask('"You\'re out of the hole."',`<p>You have ${usd(S.cash)} in the bank, and the next month is covered. Before you spend it, keep enough for two paydays. Good work.</p>`,[['Thanks, '+MENT,'go']])}}
+ else if(l.length){t.h=1;t.til=S.day+60}else if(S.day>=t.til){t.on=0;ask('"That\'s a good week."',`<p>You know what to look for now. Call again anytime.</p>`,[['Thanks, '+MENT,'go']])}}
+function mBid(){if(!mOn()||!$('calc')&&est.f!=null&&0)return;if(!mOn())return;const l=lead,w=l.com?8:l.cut?15:12,r=bidAt(l);let m,sel;
+ if(est.f!==l.p){m='Match the pitch in your notes.';sel=`[data-a="pf:${l.p}"]`}else if(est.w!==w){m=`Order ${w}% waste for this shape.`;sel=`[data-a="pw:${w}"]`}else if(Math.abs(est.r-r)>.051){m=`I'd charge $${r.toFixed(2)} a sq ft.`;sel='[data-a="mset"]'}else{m='That\'s a good bid. Send it.';sel='[data-a="send"]'}
+ const d=document.createElement('div');d.className='tip';d.innerHTML=`${m}${sel.includes('mset')?` <button data-a="mset" style="margin-top:8px;width:100%">Use $${r.toFixed(2)}</button>`:''}`;const s=$('sheet'),x=s.querySelector(sel.includes('mset')?'#rate':sel);if(x)(x.closest('.chips,.row')||x).before(d);else s.prepend(d);
+ const p=s.querySelector(sel);if(p){p.classList.add('pt');p.scrollIntoView({block:'center'})}}
+const mentCard=()=>{if(mOn()||SIM.on)return'';const l=S.done||S.cash<500?trouble():[];return l.length?`<div class="item"><h3 class="bad">You're in trouble</h3><p>${esc(l[0])}</p><button class="go" data-a="mentor">Call your mentor<br><small>He'll show you the way out</small></button></div>`:''};
+
+/* ---------- run several days: stops when something needs the owner ---------- */
+let SIM={on:0};
+const STASK={calls:['Call property managers','3 hours a call block. Finds commercial leads.',()=>comOK()],past:['Call past clients about maintenance','1 hour a call. Uses your sales skill.',()=>clients().length>0],knock:['Knock doors','3 hours and $18 in gas a block. Finds houses.',()=>1]};
+const simTasks=()=>(S.simT??=comOK()?['calls']:['knock']).filter(k=>STASK[k][2]());
+const simFor=()=>S.simN??0,simKeep=l=>l.filter(x=>!/tarped|Office manager (sent|put)|with no deal|called someone else|Estimator bid|stayed in/.test(x));
+// the owner's day: phones and doors only, never a roof. Chosen jobs take turns until the light runs out
+function ownerDay(log){const ts=simTasks();if(!ts.length)return;let idle=0,i=0,lead=0,door=0;
+ while(idle<ts.length){const k=ts[i++%ts.length];idle++;
+  if(k==='past'){const c=clients().filter(c=>c.plan<0&&c.wait<=S.day&&(c.done===undefined||S.day-c.done>=3)).sort((a,b)=>callOdds(b)-callOdds(a))[0];if(!c||left()<1)continue;S.used++;S.sell=(S.sell||0)+1;const ok=!locked(c)&&R()<callOdds(c)+sellLv()*.012;c.tries=(c.tries||0)+1;idle=0;
+   if(ok){const x=R(),p=x<.45?0:x<.83?1:2;c.plan=p;c.fee=feeFor(c,p);c.cam=has('cam')?1:0;c.sgn=S.day;c.tries=0;c.next=S.day+ri(20,60);S.sell+=2;log.push(`<b class="good">You signed ${esc(c.who)} to ${PLAN[p][0]} maintenance, ${usd(c.fee)} a year.</b>`)}else c.wait=c.no||c.tries>=3?S.day+400:S.day+45}
+  else if(left()>=3){S.used+=3;idle=0;if(k==='calls'){if(R()<callP()&&addLead(1))lead++}else{book('Gas',-18);S.knocks++;let n=(R()<.32?0:R()<.85?1:2)+(S.storm>S.day?1:0);while(n--)if(addLead(0))door++}}}
+ if(lead)log.push(`<b>Your calls brought in ${lead} commercial lead${lead>1?'s':''}.</b>`);if(door)log.push(`You found ${door} homeowner${door>1?'s':''} who want${door>1?'':'s'} a price.`)}
+function simNew(k,days=14){const m=S.simSeen??={};if(m[k]>S.day)return false;m[k]=S.day+days;return true}
+function simWhy(cash0){
+ if(S.over)return'The bank shut you down.';
+ if(S.red>0&&simNew('red'+S.red,3))return'You\'re past your credit limit.';
+ if(S.cash<0&&cash0>=0&&simNew('neg',5))return'Your cash dropped below zero.';
+ const b=bills().find(b=>b.late);if(b&&simNew('late'+b.who+b.due,30))return`The supplier bill for ${b.who} is past due.`;
+ const pl=disp()?Object.values(plan()):[];const j=S.jobs.find(j=>!j.start&&j.by-S.day<=(disp()?1:2)&&!pl.includes(j)&&!S.simSeen?.['job'+j.id]);if(j){simNew('job'+j.id,30);return`${j.who} cancels after ${dstr(j.by)}, and nobody has started it.`}
+ for(let c=0;c<S.trucks;c++){const m=S.crew.filter(w=>w.c===c);if(m.length&&!m.some(w=>w.r==='foreman')&&simNew('boss'+c))return`Truck ${c+1} has no foreman, so it can't work.`}
+ if(!S.est&&S.leads.some(l=>l.st==='new')&&simNew('lead',3))return'You have leads to inspect and bid.';
+ if(S.simSug){const r=[...(S.office?recs():[]),...(S.acct?accRecs():[])].find(r=>r.k!=='meal'&&simNew('rec'+r.k.replace(/\d+/g,'')));if(r)return'A suggestion from your staff: '+r.t+'.'}
+ return''}
+function simStart(){closeSheet();SIM={on:1,days:0,log:[],cash:S.cash,done:S.done,rev:S.rev$,arr:arr(),why:''};tab='today';render();$('main').scrollTop=0;SIM.tm=setTimeout(simStep,350)}
+function simStop(why){if(!SIM.on)return;clearTimeout(SIM.tm);SIM.on=0;SIM.why=why||SIM.why||'You paused it.';save();render()}
+function simStep(){if(!SIM.on||!S)return;if(S.roof||!$('veil').hidden)return simStop();
+ const cash0=S.cash;SIM.day=[];if(S.office&&!S.noLunch&&!S.lunch&&S.crew.length&&recs().some(r=>r.k==='meal')){S.lunch=1;book('Crew',-16*S.crew.length);S.crew.forEach(w=>w.m=cl(w.m+7,0,100))}
+ ownerDay(SIM.day);endDay();SIM.days++;SIM.log.unshift([S.day,simKeep(SIM.day)]);SIM.log.length=Math.min(SIM.log.length,14);
+ const y=SIM.stop||simWhy(cash0);SIM.stop='';if(y)return simStop(y);
+ if(simFor()&&SIM.days>=simFor())return simStop('That\'s the time you set.');
+ render();SIM.tm=setTimeout(simStep,520)}
+function simSheet(){sheetBtns=[];const on=simTasks(),noF=[...Array(S.trucks).keys()].filter(c=>!S.crew.some(w=>w.c===c&&w.r==='foreman'));$('veil').hidden=false;const y=$('sheet').scrollTop;
+ $('sheet').innerHTML=`<h2>Run several days</h2><p>Your crews and office keep working. It stops when something needs you, like a leak, a tax bill or an accident.</p>${noF.length?`<p class="bad">${noF.length===S.trucks?'No truck has a foreman, so no roofs will get done while this runs.':'Truck '+noF.map(c=>c+1).join(', ')+' has no foreman and will sit still.'}</p>`:''}
+ <h3>What you'll do each day</h3><p class="dim">You stay off the roof. Pick more than one and you'll take turns.</p>${Object.entries(STASK).filter(([k,v])=>v[2]()).map(([k,v])=>`<button class="${on.includes(k)?'on':''}" style="text-align:left" aria-pressed="${on.includes(k)}" data-a="simt:${k}">${v[0]}<br><small>${v[1]}</small></button>`).join('')}${on.length?'':'<p class="dim">Nothing picked. You\'ll take the time off.</p>'}
+ <h3>How long</h3><div class="chips">${[[0,'Until something comes up'],[6,'1 week'],[26,'1 month']].map(([v,t])=>`<button class="${simFor()===v?'on':''}" aria-pressed="${simFor()===v}" data-a="simn:${v}">${t}</button>`).join('')}</div>
+ ${S.office||S.acct?`<button aria-pressed="${!!S.simSug}" class="${S.simSug?'on':''}" data-a="simsug">Also stop for staff suggestions: ${S.simSug?'on':'off'}</button>`:''}${S.office?`<button aria-pressed="${!S.noLunch}" class="${S.noLunch?'':'on'}" data-a="simlunch">Buy lunch when morale slips: ${S.noLunch?'off':'on'}</button>`:''}
+ <button class="go" data-a="simgo">Start</button><button data-a="close">Not now</button>`;$('sheet').scrollTop=y}
+const simStats=()=>`<div><div class="kv"><span>Work days</span><b>${SIM.days}</b></div><div class="kv"><span>Roofs finished</span><b>${S.done-SIM.done}</b></div><div class="kv"><span>Money in</span><b>${usd(S.rev$-SIM.rev)}</b></div><div class="kv"><span>Change in cash</span><b class="${S.cash<SIM.cash?'bad':'good'}">${usd(S.cash-SIM.cash)}</b></div></div>`;
+const simLogHTML=()=>SIM.log.filter(d=>d[1].length).map(([d,l])=>`<div><b>${dstr(d)}</b>${l.map(x=>`<p style="padding:3px 0">${x}</p>`).join('')}</div>`).join('');
+function simView(){return`<div class="item goal"><h2>Running the company</h2><p>${simTasks().map(k=>STASK[k][0]).join(', then ')||'You\'re taking time off'}.</p><button class="go" data-a="simstop">Pause</button></div>${simStats()}${simLogHTML()}`}
+function simCard(){return SIM.why?`<div class="item"><h3>Stopped: ${esc(SIM.why)}</h3>${simStats()}<div class="row"><button class="go x" data-a="simgo">Keep going</button><button class="x" data-a="sim">Change plan</button></div><details><summary style="min-height:44px;padding:10px 0;font-weight:600">What happened</summary>${simLogHTML()||'<p>Quiet days.</p>'}</details></div>`:''}
+
+/* ---------- actions ---------- */
+let est=null,lead=null,tapes=[];
+const spend=(h,t)=>{if(left()<h-.001){toast('Not enough daylight left for that.');return false}S.used+=h;return true};
+const A={
+ begin(){SIM={on:0};fresh($('cname').value.trim()||'Square One Roofing');S.prev=keepPrev;keepPrev=null;S.by=$('pname').value.trim();try{localStorage.setItem('square-one-name',S.by)}catch{}tab='today';$('start').hidden=true;save();render();ask('First time playing?','<p>I can walk you through your first roof, one step at a time. You can skip it whenever you like.</p>',[['Show me how','go',()=>{S.tut=1;save()}],['I\'ll figure it out','']])},
+ tutoff(){S.tut=0;act()},mentor(){callMentor()},mentoff(){S.mt.on=0;act()},mset(){est.r=bidAt(lead);bidSheet()},help(){ask('How to play',HELP.map(h=>`<div><h3>${h[0]}</h3><p>${h[1]}</p></div>`).join(''),[...(S&&!S.done&&!S.tut?[['Walk me through it','go',()=>{S.tut=1;tab='today';save()}]]:[]),['Close','']])},
+ sim(){SIM.why='';simSheet()},simt(k){const l=S.simT;S.simT=l.includes(k)?l.filter(x=>x!==k):[...l,k];simSheet()},simn(v){S.simN=+v;simSheet()},simsug(){S.simSug=S.simSug?0:1;simSheet()},simlunch(){S.noLunch=S.noLunch?0:1;simSheet()},simgo(){simStart()},simstop(){simStop()},
+ tab(t){simStop();if(t==='past'){bidTab='past';t='leads'}tab=t;render();$('main').scrollTop=0},
+ end(){if(S.roof)return;const idle=!wet(wx())&&S.jobs.length&&left()>5&&!Object.keys(S.worked).length&&!mOn()&&!S.crew.some(w=>w.r==='foreman');
+  if(idle)ask('Call it a day?',`<p>You still have ${left().toFixed(1)} hours of light and work waiting.</p>`,[['Keep working','go'],['End the day','',endDay]]);else endDay()},
+ knock(){if(!spend(3))return;book('Gas',-18);S.knocks++;let n=S.knocks===1?1:R()<.32?0:R()<.85?1:2;if(S.storm>S.day)n++;
+  for(let i=0;i<n;i++)addLead(0,S.knocks===1?'garage':undefined);toast(n?`${n} homeowner${n>1?'s want':' wants'} a price. Check Bids.`:'Three hours of "no thanks" and one mean dog.');act()},
+ calls(){if(!spend(3))return;const y=R()<callP()&&addLead(1);toast(y?'A property manager wants a number. Check Bids.':mktLeft()?'Left a lot of voicemails.':'Every commercial roof this month is already spoken for.');act()},
+ inspect(id){if(mOn())S.mt.n=(S.mt.n||0)+1;const l=S.leads.find(x=>x.id==id),h=has('drone')?.75:1.5;if(!has('kit'))return toast('Buy a ladder first, in the Shop.');if(!spend(h))return;book('Gas',-12);l.st='seen';l.exp+=3;act();A.bid(id)},
+ bid(id){lead=S.leads.find(x=>x.id==id);est=lead.e||{f:null,w:10,r:lead.com?10:5.5,pr:3};bidSheet()},
+ pf(v){est.f=+v;bidSheet()},pw(v){est.w=+v;bidSheet()},pp(v){est.pr=+v;bidSheet()},
+ step(v){est.r=cl(Math.round((est.r+ +v)*20)/20,2,20);$('rate').value=est.r;bidCalc()},
+ send(){if(!has('papers'))return toast('You need registration and insurance first, in the Shop.');const l=lead;sendBid(l,est);closeSheet();
+  if(l.k==='repair'){S.leads=S.leads.filter(x=>x!==l);if(R()<l.bid.win){makeJob(l);ask('"Sounds fair. When can you start?"',`<p>You won the repair for ${esc(l.who)} on the spot at ${usd(l.bid.price)}.</p>`,[['Nice','go']])}else toast(`${l.who} passed on your price.`)}else toast('Bid sent. They\'ll call in a day or two.');act()},
+ drop(id){S.leads=S.leads.filter(x=>x.id!=id);closeSheet();act()},
+ buy(t){const x=TOOLS[t]||ADS[t];if(has(t))return;if(S.cash-x[1]<-credit()*.5)return toast('You can\'t swing that yet.');
+  if(t==='rubber'&&S.done<8)return toast('Finish 8 jobs first.');if(t==='cins'&&(!has('rubber')||stars()<4))return toast('Needs the rubber kit and a 4-star average.');
+  S.own[t]=1;book(ADS[t]?'Marketing':t==='papers'||t==='cins'||t==='shop'?'Overhead':'Tools',-x[1]);toast(x[0]+': done.');if(t==='cins'){addLead(1,'shop');toast('You can bid commercial rubber now. One lead is waiting.')}act()},
+ truck(){if(!has('shop'))return toast('Rent a shop first.');if(S.cash<19000)return toast('A used work truck is $19,000 cash.');book('Tools',-19000);S.trucks++;act()},
+ flyers(){if(S.cash<150)return toast('Not enough cash.');book('Marketing',-150);const n=ri(1,3)+(S.storm>S.day?1:0);for(let i=0;i<n;i++)addLead(0);toast(`Flyers went out. ${n} call${n>1?'s':''} came in.`);S.fly=S.day+6;act()},
+ ads(){S.ads=S.ads?0:1;act()},board(){S.board=S.board?0:1;act()},
+ post(){if(S.cash<120)return toast('Not enough cash.');book('Hiring',-120);S.appd=S.day+6;S.apps=Array.from({length:4},(_,i)=>{const r=i===0?'labor':i===3&&S.done>=5?'foreman':pick(['labor','roofer','roofer']),[,s,w]=ROLE[r],k=s*rf(.85,1.18);return{id:S.id++,n:pick(FIRST)+' '+pick(LAST)[0]+'.',r,s:k,w:Math.round(w*(.75+.25*k/s)+rf(-1,2)),m:75,c:0}});act()},
+ hire(id){const a=S.apps.find(x=>x.id==id);const c=[...Array(S.trucks).keys()].find(c=>S.crew.filter(w=>w.c===c).length<5);if(c==null)return toast('Trucks are full: 5 hands each. You need another truck.');if(!has('papers'))return toast('Get insured before you hire.');book('Hiring',-350);a.c=c;S.crew.push(a);S.apps=S.apps.filter(x=>x!==a);toast(a.n+' starts tomorrow. Well, now.');act()},
+ fire(id){const w=S.crew.find(x=>x.id==id);ask('Let '+w.n+' go?','<p>You\'d lose the experience they\'ve built up. The rest of the crew will notice.</p>',[['Keep them','go'],['Let them go','',()=>{S.crew=S.crew.filter(x=>x!==w);S.crew.forEach(x=>x.m-=6);act()}]])},
+ move(id){const w=S.crew.find(x=>x.id==id),line=x=>`${esc(x.n)}, ${ROLE[x.r][0].toLowerCase()}`;
+  ask('Move '+w.n,`<p>${ROLE[w.r][0]} on truck ${w.c+1}. Take an open seat, or trade places with someone.</p>${[...Array(S.trucks).keys()].filter(c=>c!==w.c).map(c=>{const m=S.crew.filter(x=>x.c===c).sort((a,b)=>(b.r==='foreman')-(a.r==='foreman')||b.s-a.s);return`<div class="item"><div class="row sp"><h3>Truck ${c+1}</h3><span class="dim">${m.length} of 5 seats</span></div>${m.length<5?`<button class="go" data-a="trade:${w.id}:${c}:0">Take the open seat</button>`:''}${m.map(x=>`<button style="text-align:left" data-a="trade:${w.id}:${c}:${x.id}">Trade with ${line(x)}<br><small class="dim">Skill ${Math.round(x.s/1.35*100)} of 100</small></button>`).join('')}</div>`}).join('')}`,[['Never mind','']])},
+ trade(v){const[i,c,o]=v.split(':').map(Number),w=S.crew.find(x=>x.id===i),y=o&&S.crew.find(x=>x.id===o);if(y)y.c=w.c;w.c=c;closeSheet();toast(y?`${w.n} and ${y.n} traded trucks.`:`${w.n} is on truck ${c+1} now.`);act()},
+ raise(id){const w=S.crew.find(x=>x.id==id);w.w+=1;w.m=cl(w.m+14,0,100);act()},
+ bld(v){buyBld(+v)},bldpay(){const b=S.bld;if(S.cash<b.loan+20000)return;book('Building loan',-b.loan);b.loan=0;toast('Building paid off.');act()},
+ acct(){S.acct=S.acct?0:1;tx();if(S.acct)toast('Your accountant is on it. See Taxes in the Books tab.');act()},
+ jar(){const x=Math.min(needJar(),Math.max(0,S.cash));if(x<1)return toast('Nothing to move right now.');tx().jar+=x;S.cash-=x;toast(usd(x)+' put aside for taxes.');act()},
+ unjar(){S.cash+=tx().jar;tx().jar=0;act()},autojar(){tx().auto=tx().auto?0:1;act()},
+ ents(){ask('Which kind of company?',entSheet(),[['Close','']]);if(mOn()){S.mt.en=S.day+12;const b=$('sheet').querySelector(`[data-a="setent:${tx().llc?'s':'llc'}"]`);if(b){b.classList.add('pt');b.scrollIntoView({block:'center'})}}},
+ setent(k){closeSheet();const t=tx();if(!t.llc){book('Overhead',-125);t.llc=1}if(k!=='llc'||pendEnt()==='s'||pendEnt()==='c')t.el[electYear()]=k;toast(k==='llc'&&entOf(yr())==='llc'?'You\'re an LLC now.':`Filed. You're taxed as ${k==='llc'?'an LLC':k==='s'?'an S corp':'a C corp'} from January 1, ${electYear()}.`);act()},
+ disp(){S.dispOff=S.dispOff?0:1;act()},mute(k){(S.mute??={})[k]=S.day+6;act()},
+ put(v){const[i,c]=v.split(':').map(Number);S.crew.find(x=>x.id===i).c=c;act()},
+ promo(v){const[i,c]=v.split(':'),w=S.crew.find(x=>x.id==i),q=PRO[w.r];if(!q)return;w.w=Math.max(w.w+q[2],q[3]);w.r=q[0];w.s=Math.min(1.35,w.s+.06);w.m=cl(w.m+20,0,100);if(c!==undefined)w.c=+c;toast(`${w.n} is a ${q[0]} now.`);act()},
+ hireto(v){const[i,c]=v.split(':');A.hire(i);const w=S.crew.find(x=>x.id==i);if(w){w.c=+c;act()}},
+ recpost(){if(!S.apps.length||(recs().some(r=>r.a==='recpost'&&r.k.startsWith('fm'))&&!S.apps.some(a=>a.r==='foreman')))A.post();A.tab('crew');[...document.querySelectorAll('#main h2')].find(h=>h.textContent==='Hire')?.scrollIntoView()},
+ lunch(){if(S.lunch)return;S.lunch=1;book('Crew',-16*S.crew.length);S.crew.forEach(w=>w.m=cl(w.m+7,0,100));toast('Sheetz run. Spirits are up.');act()},
+ bk(v){S.bookTo=cl(target()+ +v,4,14);act()},
+ ecom(){S.estCom=S.estCom?0:1;act()},est(){S.est=S.est?0:1;S.eb=0;act()},est2(){const vn=(+S.own.van||0)>=S.est;if(vn&&S.cash<16000)return toast('You can\'t swing the truck yet.');if(vn){book('Tools',-16000);S.own.van=S.est+1}S.est++;S.eb=0;S.est2d=S.day;toast('Another estimator starts today.');act()},estless(){S.est=Math.max(1,S.est-1);S.eb=1;act()},fu(){S.noFu=S.noFu?0:1;act()},office(){S.office=S.office?0:1;act()},low(v){S.low=cl((S.low??25)+ +v,5,40);act()},buyriv(){const c=buyoutCost(),v=riv();if(S.cash<c+200000)return;ask('Buy '+v.n+'?',`<p>${v.b} wants ${usd(c)}. You get 2 trucks, and nobody undercuts you for about 9 months. After that, somebody new will come to town.</p>`,[['Not now','',()=>{}],['Write the check','go',()=>{book('Building',-c);S.trucks+=2;S.riv={n:v.n,b:v.b,gone:S.day+270};S.leads.forEach(l=>{if(l.st!=='bid')l.rv=l.com?undefined:l.rv});toast(v.n+' is yours.');save()}]])},
+ marg(v){if(mOn())S.mt.mc=S.day+12;S.marR??=S.margin;S.margin=cl(S.margin+ +v,15,55);act()},marr(v){if(mOn())S.mt.mr=S.day+12;S.marR=cl((S.marR??S.margin)+ +v,15,55);if(!comOK())S.margin=S.marR;act()},
+ jc(id){const j=S.jobs.find(x=>x.id==id);j.crew=(j.crew+1)%S.trucks;act()},
+ fix(i){if(wet(wx()))return toast('Not in this weather.');if(!spend(4))return;const c=S.cb[i];book('Repairs and damage',-(c.k?420:140));S.cb.splice(i,1);clients().filter(x=>x.who===c.who).forEach(x=>x.st=Math.min(5,x.st+.5));toast('Leak fixed. They appreciated you coming back.');act()},
+ work(id){const j=S.jobs.find(x=>x.id==id);if(!has('kit'))return toast('Buy a ladder and hand tools first.');if(wet(wx()))return toast('No roofing in the '+wx()+'.');if(j.com&&wx()==='wind')return toast('Too windy to handle rubber sheets.');if(left()<1.5)return toast('Not enough light to set up.');
+  if(S.worked[j.crew]&&S.roofd!==j.id)return toast('That crew already put in a day.');
+  const go=cash=>{startJob(j,cash===true);if(S.roofd!==j.id){S.used+=.5;payHours(j.crew,.5,j);j.on++;S.roofd=j.id;const sh=wx()==='cloud'&&R()<.4;S.roof={id:j.id,tool:'T',pace:'s',rain:sh?rf(.45,.85)*len():0,warn:0};j.tarp=0}else S.roof={...(S.lastRoof||{tool:'T',pace:'s'}),id:j.id};S.worked[j.crew]=1;openRoof()};
+  if(!j.start){const m=matCost(j),ac=supRoom()>=m,ca=S.cash+credit()>=m;if(!ac&&!ca)return toast(`Materials run ${usd(m)}. That's more than your cash, credit and supplier account can cover.`);
+   ask('Start this job?',`<p>The supplier drops ${j.ord.toFixed(1)} squares of ${j.com?'insulation board and '+sysName(j):'shingles, felt and drip edge'} for <b>${usd(m)}</b>. You promised ${j.prom} day${j.prom>1?'s':''}.</p>${S.sup?`<p class="dim">${ac?`On account, the bill is due ${dstr(S.day+30,{month:'short',day:'numeric'})}. You have ${usd(supRoom())} of room.`:`Your supplier account only has ${usd(supRoom())} of room.`}</p>`:''}<p class="dim">Only tear off what you can dry in before dark. ${S.wx[1].p>50?'Rain is likely tomorrow.':''}</p>`,[...(ac?[['Put it on account','go',()=>go()]]:[]),...(ca?[[ac?'Pay cash':'Load the truck',ac?'':'go',()=>go(true)]]:[]),['Not yet','']])}else go()},
+ tool(t){S.roof.tool=t;roofUI()},pace(p){S.roof.pace=p;roofUI()},
+ tarp(){tarpOff(false)},flash(){flashGame()},clean(){cleanGame()},
+ reset(){ask('Start over?',`<p>This wipes the company and starts a new one.${S.prev?' The company you set aside goes too.':''}</p>`,[['Keep playing','go'],['Start over','',()=>{S=null;$('start').hidden=false;drawYard($('sc'),1)}]])},
+ sup(){if(S.done<8||stars()<4)return toast('Suppliers want to see 8 finished jobs and 4 stars.');S.sup=1;toast('Account open. Materials now go on 30-day terms.');act()},
+ pay(i){const b=bills()[i];if(S.cash-b.a<-credit())return toast('Not enough cash or credit for that.');payBill(b);act()},
+ adv(i){const l=i==='all'?S.ar.filter(canAdv):[S.ar[i]],t=l.reduce((a,x)=>a+x.a,0);if(!l.length)return;ask('Advance '+(l.length>1?l.length+' invoices':'this invoice')+'?',`<p>You get <b>${usd(t*.77)}</b> today. That's 80% of ${usd(t)}, less a 3% fee of ${usd(t*.03)}. The other ${usd(t*.2)} comes when the customer pays.</p>`,[['Take the money','go',()=>{l.forEach(advance);if(S.cash>=-credit())S.red=0;act()}],['Wait for the check','']])},
+ phone(id){if(mOn())S.mt.pn=(S.mt.pn||0)+1;const c=clients().find(x=>x.id==id);if(!spend(1))return;act();startTalk(c)},
+ say(i){say(+i)},offer(k){offer(k)},take(){const m=T.counter;T.log.push([1,'That works. I\'ll send it over.']);endTalk(m)},
+ hang(){if(T&&!T.end){T.v=Math.min(T.v,40);T.c.wait=S.day+25;S.sell=(S.sell||0)+1}T=null;closeSheet();act()},
+ visit(id){const c=clients().find(x=>x.id==id);if(wet(wx()))return toast('Not in this weather.');if(!spend(3))return;const a=doVisit(c);toast(a?`Visit done. You found a repair and billed ${usd(a)}.`:'Visit done. Roof looks good.');act()},
+ sub(v){bidTab=v;render();$('main').scrollTop=0},
+ shopit(){makeOffers();act()},
+ haggle(i){const o=S.offers.l[i];o.c=1;const x=R();if(x<.38+sellLv()*.04){const u=ri(5,13);o.p=rnd(o.p*(1+u/100),1000);toast(`They came up ${u}%.`)}else if(x<.8)toast('They\'re holding firm.');else{S.offers.l.splice(i,1);toast(o.who+' walked away.')}act()},
+ deal(i){const o=S.offers.l[i];ask('Sell to '+o.who+'?',`<p>You get ${usd(upfront(o))} at closing${o.k==='local'?'':' and the rest over time'}. This ends your run with ${esc(S.name)} and puts the sale on the high score list.</p>`,[['Not yet',''],['Sell the company','go',()=>closeDeal(o)]])},
+ scores(){ask('Biggest sales',scoreHTML(),[['Close','']])},
+ swap(){SIM={on:0};const p=JSON.parse(S.prev),c={...S};delete c.prev;p.prev=JSON.stringify(c);S=p;S.roof=null;save();render();$('main').scrollTop=0;toast('Switched to '+usd(S.cash)+', '+S.done+' roofs.')},
+ modal(i){const b=sheetBtns[i];closeSheet();b[2]?.();if(b[2]&&S&&!S.roof)render()},
+ close(){closeSheet()}
+};
+function act(){save();render()}
+
+/* ---------- roof work ---------- */
+const RJ=()=>S.roof&&S.jobs.find(j=>j.id===S.roof.id);
+let last=-1,figs=[],bits=[],hint='',lastOp='',chain=0;
+const teamP=j=>power(j.crew,1)*(wx()==='hot'?.87:1);
+function openRoof(){S.lastRoof=S.roof;$('roof').hidden=false;last=-1;chain=0;const j=RJ();hint=S.tut&&!S.done?'':j.com?'Tear off, screw down insulation, then roll out the '+(j.sys?'TPO.':'rubber.'):'Drag across the roof to work. Tear off, dry in, then shingle from the bottom up.';if(j.g.every(x=>x!==0))S.roof.tool=j.g.some(x=>x===1)?'D':'S';figs=[];roofUI();sizeRoof()}
+function spendRoof(h,j){S.used+=h;payHours(j.crew,h,j)}
+function workCell(i){const r=S.roof,j=RJ();if(!r||!j||!$('veil').hidden)return;
+ if(!can(j,i,r.tool)){if(i!==last){const s=j.g[i];hint=s===3?'That spot is done.':r.tool==='T'?'Already torn off here.':s===0?'Tear off the old roof here first.':r.tool==='S'&&s===1?'Dry it in before you '+(j.com?'lay the '+sysName(j)+'.':'shingle.'):'Work from the bottom row up, so water sheds over each course.';$('hint').textContent=hint}return}
+ const adj=lastOp===r.tool&&last>=0&&(Math.abs(i-last)===1||Math.abs(i-last)===j.cols);chain=adj?chain+1:0;
+ const h=mh(j,r.tool)*j.cs/teamP(j)*PACE[r.pace][1]*(chain>1?.88:1)+(r.tool==='D'&&j.rot[i]?.5/teamP(j):0);
+ if(left()<h){tarpOff(true);return}
+ const hadRot=j.rot[i]&&r.tool==='T';
+ const q=PACE[r.pace][2]*(crewOf(j.crew).length?cl(.95+power(j.crew)/crewOf(j.crew).length*.05,.9,1.01):1);
+ spendRoof(h,j);doCell(j,i,r.tool,q);last=i;lastOp=r.tool;for(let k=0;k<5;k++)bits.push({i,x:rf(-.4,.4),y:rf(-.4,.4),vx:rf(-1,1),vy:rf(-2,0),t:1,op:r.tool});
+ hint=hadRot?'Rotten decking. You\'ll replace it and bill a change order.':chain>1?'Good rhythm. Unbroken strokes go faster.':'';
+ if(r.pace==='r'&&R()<.004*(j.p>=8&&!has('jacks')?2.5:1)){const c=crewOf(j.crew);if(c.length){const w=pick(c);w.out=S.day+ri(6,15);w.m-=20;book('Repairs and damage',-600);ask(w.n+' got hurt',`<p>Rushing on a roof catches up with you. ${esc(w.n)} is out until ${dstr(w.out)}, and you're out $600 on the claim.</p>`,[['Slow down','go']])}else{S.used=Math.min(len(),S.used+2);hint='You slipped and lost two hours at urgent care.'}}
+ if(short(j)){const cst=Math.max(1,j.sq*.08)*matRate(j)*1.25;supply(j);spendRoof(1.5,j);ask('Out of material',`<p>You didn't order enough waste. A supply run cost ${usd(cst)} and an hour and a half.</p>`,[['Order more next time','']])}
+ if(r.rain){if(!r.warn&&S.used>r.rain-1.2&&S.used<r.rain){r.warn=1;ask('Rain on the radar',`<p>A shower gets here in about an hour. Cover any bare wood before it does.</p>`,[['Move','go']])}
+  else if(S.used>=r.rain){r.rain=0;const open=j.g.filter(x=>x===1).length;S.used=len();if(open){const a=Math.round(open*rf(60,130));j.dmg++;jcost(j,'Repairs and damage',a);ask('Caught in the rain',`<p>Bare decking got soaked. Ceiling repairs cost you ${usd(a)}. The day is done.</p>`,[['Tarp it','go',()=>tarpOff(true)]])}else ask('Rained out',`<p>The shower hit, but everything was dried in. Good call. The day is done.</p>`,[['Head home','go',()=>tarpOff(true)]]);save(1);roofUI();return}}
+ const all=x=>j.g.every(x);
+ if(r.tool==='T'&&!j.g.includes(0)&&j.g.includes(1)){r.tool='D'}else if(r.tool==='D'&&!j.g.includes(1)&&!j.g.includes(0)){r.tool='S'}
+ save(1);roofUI()}
+function leaveRoof(){S.lastRoof=S.roof;S.roof=null;$('roof').hidden=true;act()}
+function tarpOff(dark){const j=RJ(),open=j.g.filter(x=>x===1).length;
+ const go=()=>{j.tarp=1;jcost(j,'Materials',45);if(dark)S.used=len();leaveRoof();if(dark)endDay()};
+ const pc=Math.round(100*j.g.filter(x=>x===3).length/j.g.length);
+ const body=`<p>The roof is ${pc}% finished. ${open?`${open} section${open>1?'s are':' is'} down to bare wood under the tarp, so rain tonight is a real risk.`:'Everything open is dried in, so a tarp is plenty.'}</p><p>This adds a day: day ${j.on+1} of the ${j.prom} you promised.</p>`;
+ if(dark)ask('Out of daylight. Tarp it off.',body,[['Tarp it and head home','go',go]]);else ask('Tarp it off for today?',body,[['Keep working','go'],['Tarp it','',go]])}
+function wrapUp(j){if(j.flash==null||j.clean==null||!roofDone(j)){roofUI();save(1);return}
+ const r=finish(j);S.roof=null;S.roofd=0;$('roof').hidden=true;act();ask0(resultHTML(r),[['On to the next one','go']])}
+function finCost(j,k){const b=k==='flash'?1+j.sq*.04:(has('magnet')?.5:1)+j.sq*.01;return b/Math.min(4,teamP(j))}
+function flashGame(){const j=RJ(),h=finCost(j,'flash');if(left()<h)return tarpOff(true);spendRoof(h,j);
+ let n=0,sc=0,x=0,raf,t0=performance.now();const sp=1500;
+ ask0(`<h2>${j.sys?'Weld the seams':j.com?'Roll the seams':'Flash the chimney'}</h2><p>${j.com?j.sys?'Too cool and the weld peels. Too hot and it burns through.':'Seams are where rubber roofs leak.':'Flashing is where roofs leak.'} Tap when the marker is in the green, four times.</p><div id="meter"><i></i></div><p id="fs" class="big" style="font-size:22px">0 of 4</p>`,[]);
+ const b=document.createElement('button');b.className='go';b.style.minHeight='64px';b.textContent=j.sys?'Weld':j.com?'Roll':'Nail';$('sheet').append(b);
+ const loop=t=>{const u=((t-t0)/(sp-n*170))%2;x=u<1?u:2-u;const m=$('meter');if(!m)return;m.firstChild.style.left=x*100+'%';raf=requestAnimationFrame(loop)};raf=requestAnimationFrame(loop);
+ b.onclick=()=>{const d=Math.abs(x-.5),s=d<.08?1:d<.2?.8:.45;sc+=s;n++;t0=performance.now()-R()*900;$('fs').textContent=`${n} of 4: ${s===1?'tight':s>.5?'close enough':'sloppy'}`;if(n===4){cancelAnimationFrame(raf);b.disabled=true;j.flash=sc/4;setTimeout(()=>{closeSheet();wrapUp(j)},650)}}}
+function cleanGame(){const j=RJ(),h=finCost(j,'clean');if(left()<h)return tarpOff(true);spendRoof(h,j);const N=16,rad=has('magnet')?46:26;
+ ask0(`<h2>Sweep the yard</h2><p>Drag to pick up the nails before the customer pulls in. <b id="cs"></b></p><div id="lawn"></div>`,[]);
+ const L=$('lawn');let got=0,end=Date.now()+9000,fin=0;const ns=Array.from({length:N},()=>{const e=document.createElement('i'),n={x:rf(.04,.93),y:rf(.05,.93),e};e.style.cssText=`left:${n.x*100}%;top:${n.y*100}%;transform:rotate(${ri(0,180)}deg)`;L.append(e);return n});
+ const done=()=>{if(fin)return;fin=1;clearInterval(iv);j.clean=got/N;setTimeout(()=>{closeSheet();wrapUp(j)},500)};
+ const iv=setInterval(()=>{const s=Math.max(0,Math.ceil((end-Date.now())/1000));if($('cs'))$('cs').textContent=`${got} of ${N}, ${s}s`;if(!s)done()},150);
+ const mv=e=>{if(fin)return;const b=L.getBoundingClientRect();for(const n of ns)if(n.e&&Math.hypot(n.x*b.width-(e.clientX-b.left),n.y*b.height-(e.clientY-b.top))<rad){n.e.remove();n.e=null;got++}if(got===N)done()};
+ L.onpointerdown=e=>{L.setPointerCapture(e.pointerId);mv(e)};L.onpointermove=e=>{if(e.buttons||e.pointerType==='touch')mv(e)}}
+function roofUI(){const r=S.roof,j=RJ();if(!r||!j)return;const F=j.com?{...FACR,S:'Lay '+sysName(j)}:FAC,cnt=[0,1,2,3].map(s=>j.g.filter(x=>x===s).length),dn=roofDone(j),fr=S.used/len();
+ $('rp').innerHTML=`<div class="row sp"><b>${esc(j.who)}, ${KIND[j.k].n.toLowerCase()}</b><span>Day ${j.on} of ${j.prom}</span></div>
+ <div class="sun" role="img" aria-label="Daylight used"><i style="left:${cl(fr*100,3,97)}%"></i></div><div class="row sp"><small>${clock(S.used)}, ${left().toFixed(1)} hours of light</small><small>${crewOf(j.crew).length?'You and '+crewOf(j.crew).length:'Just you'}</small></div>
+ ${roofTip(j)?`<p class="tip">${roofTip(j)}</p>`:''}<p id="hint" style="min-height:${roofTip(j)?0:44}px;font-weight:600;line-height:1.35">${dn?'Roof is on. Finish the details.':hint}</p>
+ ${dn?`<div class="two"><button class="${j.flash==null?'go':''}" data-a="flash" ${j.flash!=null?'disabled':''}>${j.sys?'Weld seams':j.com?'Roll seams':'Flashing'}<br><small>${j.flash!=null?'Done':finCost(j,'flash').toFixed(1)+' h'}</small></button><button class="${j.clean==null?'go':''}" data-a="clean" ${j.clean!=null?'disabled':''}>Clean up<br><small>${j.clean!=null?'Done':finCost(j,'clean').toFixed(1)+' h'}</small></button></div>`
+ :`<div class="three">${['T','D','S'].map((t,k)=>`<button class="${r.tool===t?'go':''}" aria-pressed="${r.tool===t}" data-a="tool:${t}">${F[t]}<br><small>${cnt[k]} ready</small></button>`).join('')}</div><div class="three">${Object.entries(PACE).map(([k,v])=>`<button class="${r.pace===k?'on':''}" aria-pressed="${r.pace===k}" data-a="pace:${k}">${v[0]}</button>`).join('')}</div>`}
+ <button data-a="tarp">Tarp it off and leave</button>`;
+ if(mOn()){const t=roofTip(j),k=/flashing/.test(t)?(j.flash==null?'flash':'clean'):/Dry in and/.test(t)?'tool:D':/tap Shingle/.test(t)?'tool:S':j.g.some(x=>x===0)&&!j.g.includes(1)&&left()<(mh(j,'T')+mh(j,'D'))*j.cs*1.3/teamP(j)?'tarp':/Good\./.test(t)?(j.g.includes(1)?'tool:D':j.g.some((x,i)=>can(j,i,'S'))?'tool:S':'tool:T'):'tool:T';$('rp').querySelector(`[data-a="${k}"]`)?.classList.add('pt')}}
+
+/* ---------- drawing ---------- */
+const SKY={sun:['#4aa3e8','#d5ecfb'],hot:['#5aaae0','#ffe9b8'],cloud:['#8fa9bf','#dfe6ec'],wind:['#6fa8d0','#e6eef3'],rain:['#5c6f80','#a9b6c0'],storm:['#39434f','#7d8791'],snow:['#aebccb','#eef2f6']};
+function fit(c){const d=Math.min(2,devicePixelRatio||1),w=c.clientWidth,h=c.clientHeight;if(c.width!==Math.round(w*d)||c.height!==Math.round(h*d)){c.width=w*d;c.height=h*d}const g=c.getContext('2d');g.setTransform(d,0,0,d,0,0);return[g,w,h]}
+const box=(g,c,x,y,w,h)=>{g.fillStyle=c;g.fillRect(x,y,w,h)};
+const poly=(g,c,...p)=>{g.fillStyle=c;g.beginPath();for(let i=0;i<p.length;i+=2)g.lineTo(p[i],p[i+1]);g.fill()};
+const circ=(g,c,x,y,r)=>{g.fillStyle=c;g.beginPath();g.arc(x,y,r,0,7);g.fill()};
+function sky(g,w,h,wt,fr){const[a,b]=SKY[wt];const G=g.createLinearGradient(0,0,0,h);G.addColorStop(0,a);G.addColorStop(1,b);g.fillStyle=G;g.fillRect(0,0,w,h);
+ if(!wet(wt)&&wt!=='cloud'){const x=w*(.08+.84*fr),y=h*(.42-.32*Math.sin(Math.PI*fr));circ(g,'#fff6cf66',x,y,h*.09);circ(g,'#ffe27a',x,y,h*.055)}
+ const cs=wt==='sun'||wt==='hot'?2:5;for(let i=0;i<cs;i++){const x=w*((i*.27+.15)%1),y=h*(.1+(i*37%20)/100),r=h*.05,c=wet(wt)?'#8794a0':'#ffffffd9';circ(g,c,x,y,r);circ(g,c,x+r,y-r*.5,r*1.2);circ(g,c,x+r*2.2,y,r)}
+ if(fr>.75){g.fillStyle=`rgba(255,120,50,${(fr-.75)*1.1})`;g.fillRect(0,0,w,h)}}
+function hills(g,w,h,y,sn){g.fillStyle=sn?'#cfdae2':'#7fae8e';g.beginPath();g.moveTo(0,h);for(let x=0;x<=w+20;x+=20)g.lineTo(x,y-h*.09-Math.sin(x/w*5+1)*h*.05);g.lineTo(w,h);g.fill();
+ g.fillStyle=sn?'#e6edf2':'#6b9c4d';g.beginPath();g.moveTo(0,h);for(let x=0;x<=w+20;x+=20)g.lineTo(x,y-h*.02-Math.sin(x/w*7+3)*h*.03);g.lineTo(w,h);g.fill()}
+function rainFX(g,w,h,wt){if(!wet(wt))return;if(wt==='snow'){for(let i=0;i<70;i++)circ(g,'#fff',(i*97)%w,(i*53)%h,1.8)}else{g.strokeStyle='#dcebf7aa';g.lineWidth=1.3;g.beginPath();for(let i=0;i<70;i++){const x=(i*97)%w,y=(i*61)%h;g.moveTo(x,y);g.lineTo(x-4,y+13)}g.stroke()}}
+function man(g,x,y,s,c,hat){circ(g,'#0003',x,y,s*.5);box(g,'#33465c',x-s*.28,y-s*.8,s*.22,s*.8);box(g,'#33465c',x+s*.06,y-s*.8,s*.22,s*.8);box(g,c,x-s*.36,y-s*1.6,s*.72,s*.85);circ(g,'#d49a73',x,y-s*1.85,s*.3);g.fillStyle=hat;g.beginPath();g.arc(x,y-s*1.95,s*.34,Math.PI,0);g.fill();g.fillRect(x-s*.45,y-s*1.98,s*.9,s*.09)}
+function truck(g,x,y,s,nm,wrap){g.fillStyle='#0003';g.beginPath();g.ellipse(x+s*1.5,y,s*1.7,s*.13,0,0,7);g.fill();
+ poly(g,'#f4f6f8',x,y-s*.25,x,y-s*.85,x+s*1.75,y-s*.85,x+s*1.75,y-s*1.4,x+s*2.35,y-s*1.4,x+s*2.65,y-s*.85,x+s*3.05,y-s*.75,x+s*3.1,y-s*.25);
+ box(g,'#1558b8',x,y-s*.45,s*3.08,s*.14);poly(g,'#8fc1e6',x+s*1.87,y-s*.87,x+s*1.87,y-s*1.28,x+s*2.28,y-s*1.28,x+s*2.5,y-s*.87);box(g,'#c9d2da',x+s*1.72,y-s*.85,s*.04,s*.6);
+ g.strokeStyle='#c98a2c';g.lineWidth=s*.07;g.beginPath();g.moveTo(x-s*.25,y-s*1.52);g.lineTo(x+s*2.4,y-s*1.52);g.moveTo(x-s*.25,y-s*1.66);g.lineTo(x+s*2.4,y-s*1.66);for(let i=0;i<9;i++){g.moveTo(x+i*s*.29,y-s*1.52);g.lineTo(x+i*s*.29,y-s*1.66)}g.stroke();box(g,'#444',x+s*.1,y-s*1.5,s*.07,s*.65);
+ if(wrap){g.fillStyle='#1558b8';g.font=`700 ${s*.24}px "Barlow Condensed",sans-serif`;g.textAlign='left';g.fillText(nm,x+s*.1,y-s*.56,s*1.55)}
+ for(const k of[.6,2.5]){circ(g,'#1d2329',x+s*k,y-s*.18,s*.29);circ(g,'#b8c2cb',x+s*k,y-s*.18,s*.13)}box(g,'#ffd773',x+s*3,y-s*.68,s*.09,s*.16)}
+function drawYard(c,intro){const[g,w,h]=fit(c);if(!w)return;const wt=intro?'sun':wx(),fr=intro?.3:cl(S.used/len(),.04,1),gy=h*.72,sn=wt==='snow',nm=intro?'Square One':S.name,shop=!intro&&has('shop'),k=Math.min(h,intro?w*.75:h);
+ sky(g,w,h,wt,fr);hills(g,w,h,gy,sn);
+ const bx=w*.72,bs=k*.22;box(g,'#a5342a',bx,gy-bs*.95,bs*1.5,bs*.95);poly(g,'#5d646c',bx-bs*.08,gy-bs*.9,bx+bs*.2,gy-bs*1.45,bx+bs*1.3,gy-bs*1.45,bx+bs*1.58,gy-bs*.9);box(g,'#f3ece2',bx+bs*.5,gy-bs*.55,bs*.5,bs*.55);circ(g,'#fff',bx+bs*.75,gy-bs*.75,bs*.13);circ(g,'#1558b8',bx+bs*.75,gy-bs*.75,bs*.07);box(g,'#c9ced3',bx+bs*1.65,gy-bs*1.7,bs*.38,bs*1.7);g.fillStyle='#9aa3ab';g.beginPath();g.arc(bx+bs*1.84,gy-bs*1.7,bs*.19,Math.PI,0);g.fill();
+ box(g,sn?'#dfe7ec':'#8e8f88',0,gy,w,h-gy);box(g,sn?'#cfd9e0':'#7b7c76',0,h*.93,w,h*.07);
+ const hs=k*.36,hx=w*.03;if(shop){box(g,S.bld?'#b5583f':'#d8dfe5',hx,gy-hs*1.05,hs*1.9,hs*1.15);box(g,'#1558b8',hx-hs*.04,gy-hs*1.13,hs*1.98,hs*.24);g.fillStyle='#fff';g.font=`700 ${hs*.17}px "Barlow Condensed",sans-serif`;g.textAlign='center';g.fillText(nm,hx+hs*.95,gy-hs*.95,hs*1.8);for(const d of[.15,1.02]){box(g,'#8b98a4',hx+hs*d,gy-hs*.7,hs*.72,hs*.8);for(let i=1;i<5;i++)box(g,'#74818d',hx+hs*d,gy-hs*.7+i*hs*.16,hs*.72,1.5)}}
+ else{box(g,'#e9dfcd',hx+hs*.1,gy-hs*.72,hs*1.3,hs*.8);poly(g,'#454b53',hx-hs*.02,gy-hs*.68,hx+hs*.3,gy-hs*1.2,hx+hs*1.2,gy-hs*1.2,hx+hs*1.52,gy-hs*.68);box(g,'#fff',hx+hs*.32,gy-hs*.5,hs*.86,hs*.58);for(let i=1;i<4;i++)box(g,'#d5dade',hx+hs*.32,gy-hs*.5+i*hs*.14,hs*.86,1.5)}
+ const ts=k*(intro?.2:.17),n=intro?1:S.trucks;for(let i=n-1;i>=0;i--)truck(g,w*(intro?.3:.4)+i*ts*1.2,h*.9-i*ts*.32,ts,nm,intro||has('wrap'));
+ const cr=intro?0:Math.min(8,S.crew.length);for(let i=0;i<=cr;i++)man(g,w*.1+i*k*.09,h*.95,k*.07,i?['#e8501f','#d9e021','#e8501f'][i%3]:'#1558b8',i?'#ffd23c':'#fff');
+ if(!intro&&has('trailer')){box(g,'#2f3942',w*.86,h*.76,k*.4,k*.16);circ(g,'#14191e',w*.92,h*.93,k*.04)}
+ rainFX(g,w,h,wt)}
+let geo=null;
+function sizeRoof(){drawRoof()}
+function drawRoof(){const j=RJ();if(!j)return;const[g,w,h]=fit($('rc'));if(!w||!h)return;const fr=cl(S.used/len(),.03,1);
+ sky(g,w,h,S.roof.rain&&S.roof.warn?'rain':wx(),fr);const gy=h*.9;hills(g,w,h,h*.62,0);box(g,'#5f9145',0,h*.62,w,h);
+ const com=j.com,rw=Math.min(w*.9,h*1.35),pitchH=com?.6:.44+j.p*.014,rh=Math.min(h*pitchH,rw*j.rows/j.cols*1.15),rx=(w-rw)/2,ry=h*(com?.12:.15)+(h*.5-rh)*.25,wallH=Math.max(26,gy-ry-rh);
+ // wall
+ const wl=com?'#a65a41':['#e8e2d2','#cfd9df','#b7564a'][j.id%3];box(g,wl,rx+(com?0:rw*.04),ry+rh,rw*(com?1:.92),wallH);box(g,'#0003',rx+(com?0:rw*.04),ry+rh,rw*(com?1:.92),6);
+ if(com){for(let i=0;i<5;i++)box(g,i===2?'#51606c':'#a8cfe6',rx+rw*(.06+i*.18),ry+rh+wallH*.3,rw*.13,wallH*(i===2?.7:.42))}
+ else{const n=j.k==='garage'?0:4;for(let i=0;i<n;i++){const x=rx+rw*(.1+i*.22);box(g,'#fff',x-2,ry+rh+wallH*.22-2,rw*.1+4,wallH*.42+4);box(g,'#7fa9c4',x,ry+rh+wallH*.22,rw*.1,wallH*.42)}if(!n){box(g,'#f7f7f5',rx+rw*.2,ry+rh+wallH*.25,rw*.6,wallH*.75);box(g,'#ccd2d6',rx+rw*.2,ry+rh+wallH*.5,rw*.6,2)}}
+ box(g,'#4f8a3d',0,gy,w,h-gy);
+ // dumpster and ladder
+ const ds=w*.15;poly(g,'#0f7a55',4,gy-ds*.42,4+ds,gy-ds*.42,ds*.92,gy+ds*.12,4+ds*.08,gy+ds*.12);const junk=j.g.filter(x=>x>0).length/j.g.length;if(junk)poly(g,'#5b534c',8,gy-ds*.42,4+ds*.5,gy-ds*(.42+.3*junk),ds,gy-ds*.42);
+ if(com){box(g,'#dfe4e8',rx-7,ry-7,rw+14,rh+14);box(g,'#aab4bd',rx-7,ry+rh,rw+14,7)}else{box(g,'#0004',rx-4,ry+rh,rw+8,5);box(g,'#f5f6f7',rx-4,ry+rh-1,rw+8,4)}
+ const cw=rw/j.cols,ch=rh/j.rows;geo={rx,ry,cw,ch,rw,rh};
+ for(let i=0;i<j.g.length;i++){const x=rx+(i%j.cols)*cw,y=ry+Math.floor(i/j.cols)*ch,s=j.g[i];
+  if(s===0){box(g,com?'#80868b':'#7c7268',x,y,cw+.6,ch+.6);if(com){circ(g,'#6c7277',x+cw*.4,y+ch*.6,Math.min(cw,ch)*.22);box(g,'#92989c',x,y,cw,1.5)}else{tabs(g,x,y,cw,ch,'#665d54',i);if(i*7%5===0)circ(g,'#6f8250',x+cw*.6,y+ch*.55,Math.min(cw,ch)*.14)}}
+  else if(s===1){box(g,'#d9b27a',x,y,cw+.6,ch+.6);g.strokeStyle='#b98f56';g.lineWidth=1.2;g.strokeRect(x+.5,y+.5,cw,ch);g.beginPath();g.moveTo(x+cw*.1,y+ch*.35);g.quadraticCurveTo(x+cw*.5,y+ch*.2,x+cw*.9,y+ch*.4);g.moveTo(x+cw*.1,y+ch*.7);g.quadraticCurveTo(x+cw*.5,y+ch*.6,x+cw*.9,y+ch*.75);g.stroke();if(j.rot[i]){g.fillStyle='#4b2f1b';g.beginPath();g.ellipse(x+cw*.5,y+ch*.5,cw*.32,ch*.3,.3,0,7);g.fill()}}
+  else if(s===2){box(g,com?'#efe3b6':'#b9c4ce',x,y,cw+.6,ch+.6);g.fillStyle=com?'#c4b478':'#97a5b2';if(com){for(const a of[.2,.8])for(const b of[.25,.75])circ(g,'#a89758',x+cw*a,y+ch*b,1.8);g.strokeStyle='#d3c48c';g.strokeRect(x+.5,y+.5,cw,ch)}else{g.fillRect(x,y+ch*.48,cw,1.5);g.fillRect(x,y,cw,1.5)}}
+  else{box(g,com?(j.sys?'#eef2f5':'#23272b'):j.col,x,y,cw+.6,ch+.6);if(com){if(i%j.cols%3===0)box(g,j.sys?'#c3ccd4':'#3f464c',x,y,3,ch);}else tabs(g,x,y,cw,ch,'#0000003d',i)}}
+ if(!com){box(g,'#8b939b',rx-4,ry-5,rw+8,7);if(j.k!=='garage'){const x=rx+rw*.72,cs=Math.min(rw*.09,40);box(g,'#a34d38',x,ry-cs*1.1,cs,cs*1.7);box(g,'#7f3928',x+cs*.7,ry-cs*1.1,cs*.3,cs*1.7);box(g,'#c9cfd4',x-3,ry-cs*1.2,cs+6,6);box(g,j.flash!=null?'#dfe5ea':'#6b5247',x-2,ry+cs*.48,cs+4,5)}}
+ else for(const[a,b]of[[.16,.2],[.7,.35]]){const x=rx+rw*a,y=ry+rh*b,s=Math.min(rw*.1,46);box(g,'#0004',x+4,y+4,s,s*.7);box(g,'#c7d0d7',x,y,s,s*.7);circ(g,'#8794a0',x+s*.5,y+s*.35,s*.24);circ(g,'#5f6b76',x+s*.5,y+s*.35,s*.08)}
+ g.strokeStyle='#d8982f';g.lineWidth=3;const lx=rx+rw*.93;g.beginPath();g.moveTo(lx,gy+8);g.lineTo(lx,ry+rh-14);g.moveTo(lx+14,gy+8);g.lineTo(lx+14,ry+rh-14);for(let y=gy;y>ry+rh-10;y-=11){g.moveTo(lx,y);g.lineTo(lx+14,y)}g.stroke();
+ // crew
+ const n=1+crewOf(j.crew).length,ps=Math.min(14,h*.035);while(figs.length<n)figs.push({x:rx+rw*(.15+.12*figs.length),y:ry+rh*.97});
+ figs.slice(0,n).forEach((f,k)=>{let tx=rx+rw*(.12+.13*k),ty=ry+rh*.98;if(last>=0){tx=rx+((last%j.cols)+.5)*cw+(k%2?1:-1)*Math.ceil(k/2)*cw*.75;ty=ry+(Math.floor(last/j.cols)+.95)*ch+(k%3)*3}tx=cl(tx,rx+8,rx+rw-8);f.x+=(tx-f.x)*.2;f.y+=(ty-f.y)*.2;man(g,f.x,f.y,ps,k?['#e8501f','#d9e021'][k%2]:'#1558b8',k?'#ffd23c':'#fff')});
+ bits=bits.filter(b=>(b.t-=.05)>0);for(const b of bits){b.x+=b.vx*.04;b.y+=b.vy*.05;b.vy+=.15;box(g,b.op==='T'?'#5b534c':b.op==='D'?'#e9eef2':'#e4b14d',rx+((b.i%j.cols)+.5+b.x)*cw,ry+(Math.floor(b.i/j.cols)+.5+b.y)*ch,4,4)}
+ if(fr>.8){g.fillStyle=`rgba(20,20,60,${(fr-.8)*2})`;g.fillRect(0,0,w,h)}}
+function tabs(g,x,y,w,h,c,i){g.fillStyle=c;const r=3;for(let k=0;k<r;k++){g.fillRect(x,y+h*(k+1)/r-1.5,w,1.5);for(let t=0;t<3;t++)g.fillRect(x+w*((t+(k%2?.5:0))/3),y+h*k/r,1.5,h/r)}}
+function loop(){if(S?.roof&&!$('roof').hidden)drawRoof();requestAnimationFrame(loop)}
+const rc=$('rc');const hit=e=>{if(!geo||!RJ())return;const b=rc.getBoundingClientRect(),c=Math.floor((e.clientX-b.left-geo.rx)/geo.cw),r=Math.floor((e.clientY-b.top-geo.ry)/geo.ch),j=RJ();if(c<0||r<0||c>=j.cols||r>=j.rows)return;const i=r*j.cols+c;if(i!==rc.cur){rc.cur=i;workCell(i)}};
+rc.onpointerdown=e=>{rc.setPointerCapture(e.pointerId);rc.down=1;rc.cur=-1;touched=true;hit(e)};rc.onpointermove=e=>{if(rc.down)hit(e)};rc.onpointerup=rc.onpointercancel=()=>rc.down=0;
+
+/* ---------- sheets ---------- */
+let bidTab='new';
+let queue=[],sheetBtns=[];
+function ask(t,b,btns,front){if(SIM.on){ // news goes in the log; anything with a choice stops the run
+  if(btns.length===1&&!btns[0][2]){const d=document.createElement('div');d.innerHTML=b;SIM.day.push(`<b>${esc(t)}.</b> ${esc(d.textContent.trim())}`);return}
+  SIM.stop||=t}
+ const it=[`<h2>${esc(t)}</h2>${b}`,btns];front?queue.unshift(it):queue.push(it);if($('veil').hidden)pump()}
+function ask0(html,btns){if($('veil').hidden)show([html,btns]);else queue.unshift([html,btns])}
+function show([h,b]){sheetBtns=b;$('sheet').innerHTML=h+b.map((x,i)=>`<button class="${x[1]}" data-a="modal:${i}">${esc(x[0])}</button>`).join('');$('veil').hidden=false;$('sheet').scrollTop=0}
+function pump(){if(queue.length)show(queue.shift())}
+function closeSheet(){$('veil').hidden=true;$('sheet').innerHTML='';pump()}
+let tt;function toast(s){$('toast').textContent=s;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,3200)}
+function bidSheet(){const l=lead,e=est,y=$('sheet').scrollTop;const chip=(v,cur,a,t)=>`<button class="${v===cur?'on':''}" aria-pressed="${v===cur}" data-a="${a}:${v}">${t}</button>`;
+ const area=l.foot*fac(l.p),lo=l.fair/area*.9,hi=l.fair/area*1.1;
+ sheetBtns=[];$('veil').hidden=false;$('sheet').innerHTML=`<div class="row sp"><h2>${esc(l.who)}, ${l.town}</h2><button data-a="close">Close</button></div>
+ <div class="note"><div>${KIND[l.k].n}, footprint <b>${l.foot.toLocaleString()} sq ft</b></div><div>Pitch gauge reads <b>${l.p?l.p+'/12':'Flat'}</b></div><div>Old layers to tear off <b>${l.layers}</b></div><div>Shape <b>${l.com?'Simple, two AC units':l.cut?'Hips and valleys':'Plain gable'}</b></div></div>
+ <p>"${esc(l.mood)}"</p>${rivBid(l)?`<p><b class="bad">${riv().n} is bidding too.</b> Word is they'll come in around ${usd(l.rh)}, or $${(l.rh/(l.foot*fac(l.p))).toFixed(2)} a sq ft. Good reviews let you charge a little more than they do.</p>`:''}
+ <h3>Pitch multiplier</h3>${say2('Tap the one that matches the pitch gauge in your notes. A steeper roof has more area than its footprint.')}<div class="chips">${PITCH.map(p=>chip(p[0],e.f,'pf',p[1]+'<br><small>×'+p[2]+'</small>')).join('')}</div>
+ <h3>Waste to order</h3>${say2('Pick 10% for a plain gable or 15% with hips and valleys. Too little means a supply run in the middle of the job.')}<p class="dim"><small>Rule of thumb: 10% on a plain gable, 15% with hips and valleys, 5 to 8% on flat rubber.</small></p><div class="chips">${[5,8,10,12,15,18].map(v=>chip(v,e.w,'pw',v+'%')).join('')}</div>
+ <h3>Promise a finish</h3><div class="chips">${chip(1,e.pr,'pp','Tight')}${chip(3,e.pr,'pp','Normal')}${chip(5,e.pr,'pp','Extra time')}</div>
+ ${e.f==null?'<p class="bad">Pick the pitch multiplier to work out the roof area.</p>':`<h3>Your price per sq ft</h3>${say2('Set a price inside the going rate and check what\'s left over. Then send the bid.')}<p class="dim"><small>Going rate for a roof like this: $${lo.toFixed(2)} to $${hi.toFixed(2)}.</small></p><div class="row"><button data-a="step:-0.05" aria-label="Lower price">−</button><input class="x" type="range" id="rate" aria-label="Price per square foot" min="2" max="${Math.max(16,Math.ceil(hi+3))}" step="0.05" value="${e.r}"><button data-a="step:0.05" aria-label="Raise price">+</button></div><div id="calc"></div>`}
+ <button class="go" data-a="send" ${e.f==null?'disabled':''}>Send the bid</button><button data-a="drop:${l.id}">Pass on this one</button>`;$('sheet').scrollTop=y;bidCalc();mBid()}
+function bidCalc(){if(!$('calc'))return;const c=costs(lead,est),pr=c.price-c.cost;lead.e=est;$('calc').innerHTML=`<div class="row sp"><span class="big" style="font-size:36px">${usd(c.price)}</span><b>$${est.r.toFixed(2)} a sq ft</b></div><div class="kv"><span>Roof area</span><b>${Math.round(c.area).toLocaleString()} sq ft (${c.sq.toFixed(1)} squares)</b></div><div class="kv"><span>Material, ${c.ord.toFixed(1)} squares</span><b>${usd(c.mat)}</b></div><div class="kv"><span>Dump and permit</span><b>${usd(c.dump+c.per)}</b></div><div class="kv"><span>Crew labor</span><b>${usd(c.lab)}</b></div><div class="kv"><span>Time with truck 1's crew</span><b>${Math.round(c.hrs)} man-hours, about ${c.days} day${c.days>1?'s':''}</b></div><div class="kv"><span>You promise</span><b>${c.days+est.pr} days</b></div><div class="kv"><span>Left over</span><b class="${pr<0?'bad':'good'}">${usd(pr)} (${Math.round(100*pr/Math.max(1,c.price))}%)</b></div>`}
+document.addEventListener('input',e=>{if(e.target.id==='bname'&&S){S.by=e.target.value.trim();try{localStorage.setItem('square-one-name',S.by)}catch{}save()}});
+$('sheet').addEventListener('input',e=>{if(e.target.id==='rate'){est.r=+e.target.value;bidCalc()}});
+
+/* ---------- screens ---------- */
+const WXN={sun:['Clear'],hot:['Hot'],cloud:['Cloudy'],wind:['Windy'],rain:['Rain'],storm:['Storm'],snow:['Snow']};
+const wxi=w=>{const cl='<path d="M7 19a5 5 0 0 1 .5-10 7 7 0 0 1 13 2 4 4 0 0 1 0 8z" fill="#8fa2b3"/>';return`<svg viewBox="0 0 28 28" aria-hidden="true">${w==='sun'||w==='hot'?`<circle cx="14" cy="14" r="7" fill="${w==='hot'?'#e8501f':'#f0a81c'}"/><path d="M14 2v3M14 23v3M2 14h3M23 14h3M5.500 5.500l2 2M20.500 20.500l2 2M5.500 22.500l2-2M20.500 7.500l2-2" stroke="${w==='hot'?'#e8501f':'#f0a81c'}" stroke-width="2"/>`:w==='wind'?'<path d="M3 10h15a3 3 0 1 0-3-3M3 15h20a3 3 0 1 1-3 3M3 20h10" fill="none" stroke="#6f879c" stroke-width="2"/>':cl+(w==='rain'?'<path d="M9 21l-1 4M14 21l-1 4M19 21l-1 4" stroke="#2a7de1" stroke-width="2"/>':w==='storm'?'<path d="M15 16l-4 6h4l-2 5" fill="none" stroke="#e8501f" stroke-width="2"/>':w==='snow'?'<path d="M9 23h.1M14 25h.1M19 23h.1" stroke="#5fa8e6" stroke-width="3" stroke-linecap="round"/>':'')}</svg>`};
+const GOALS=[
+ ['Get on a roof','Buy a ladder, harness and hand tools.',()=>has('kit'),'shop','Go to the shop'],
+ ['Get legal','Register with the state and get insured so you can sign contracts.',()=>has('papers'),'shop','Go to the shop'],
+ ['Find a customer','Knock some doors. It costs gas and three hours.',()=>S.leads.length||S.done||S.jobs.length,'knock','Knock doors'],
+ ['Win a job','Inspect a lead, work up a price and send it.',()=>S.jobs.length||S.done,'leads','See your bids'],
+ ['Finish your first roof','Only tear off what you can cover before dark.',()=>S.done>=1,'jobs','See your jobs'],
+ ['Work faster','Buy a nailer and compressor.',()=>has('nailer'),'shop','Go to the shop'],
+ ['Hire your first hand','Post an ad and bring someone on.',()=>S.crew.length>=1,'crew','Find help'],
+ ['Get known','Finish 8 jobs with a 4-star average.',()=>S.done>=8&&stars()>=4,'jobs','See your jobs'],
+ ['Get off the roof','Hire a foreman who can run the crew without you.',()=>S.crew.some(w=>w.r==='foreman'),'crew','Find a foreman'],
+ ['Two trucks','Rent a shop and buy a second truck.',()=>S.trucks>1,'shop','Go to the shop'],
+ ['Learn rubber','Buy the rubber kit and commercial insurance.',()=>comOK(),'shop','Go to the shop'],
+ ['First commercial roof','Finish a rubber job. Materials come out of your pocket long before the check comes in.',()=>S.com>=1,'leads','See your bids'],
+ ['Warehouse money','Finish 5 commercial roofs.',()=>S.com>=5,'leads','See your bids'],
+ ['Million-dollar company','Bring in $1,000,000 in all-time revenue.',()=>S.rev$>=1e6,'books','See the books'],
+ ['Steady money','Call past commercial clients and sign 5 maintenance contracts.',()=>signed().length>=5,'past','Call past clients'],
+ ['Hand off the visits','Hire an estimator and buy a service truck.',()=>S.est&&has('van'),'crew','Find an estimator'],
+ ['Biggest in the county','Reach $5,000,000 in all-time revenue.',()=>S.rev$>=5e6,'books','See the books'],
+ ['Cash out','Sell the company and make the high score list.',()=>!!S.sold,'books','See what it\'s worth']];
+const goalN=()=>{let i=0;while(i<GOALS.length&&GOALS[i][2]())i++;return i};
+const pctDone=j=>Math.round(100*j.g.reduce((a,b)=>a+b,0)/(3*j.g.length));
+const V={
+ today(){if(SIM.on)return simView();const i=goalN(),G=GOALS[i],w=wx();
+  return mentCard()+simCard()+(G?`<div class="item goal"><h2>${G[0]}</h2><p>${G[1]}</p><button class="go" data-a="${G[3]==='knock'?'knock':'tab:'+G[3]}">${G[4]}</button></div>`:`<div class="item goal"><h2>You run this county</h2><p>Every goal is done. Keep going as long as you like.</p></div>`)+
+  recHTML()+accHTML()+S.jobs.filter(j=>j.start).slice(0,2).map(jobCard).join('')+
+  `<div class="fc">${S.wx.map((x,k)=>`<div>${k?dstr(x.d,{weekday:'short'}):'Today'}${wxi(k&&wet(x.w)&&x.p<60?'cloud':x.w)}${k?x.p+'% rain':WXN[w][0]}</div>`).join('')}</div>`+
+  `<div class="two"><button data-a="knock">Knock doors<br><small class="dim">3 h, $18 gas</small></button>${comOK()?'<button data-a="calls">Call property managers<br><small class="dim">3 h</small></button>':`<button data-a="flyers" ${S.fly>S.day?'disabled':''}>Mail flyers<br><small class="dim">${S.fly>S.day?'Again '+dstr(S.fly,{weekday:'short'}):'$150'}</small></button>`}</div>`+
+  (S.storm>S.day?'<p><b>Storm season.</b> Leads are pouring in, and customers want it fast.</p>':'')+
+  `<button class="blue" data-a="end" style="min-height:54px">End the day</button><button data-a="sim" style="min-height:54px">Run several days<br><small class="dim">Stops when something needs you</small></button>${mOn()?'':`<button data-a="mentor" style="min-height:54px">Call your mentor<br><small class="dim">He'll show you what to do next. Used ${S.ment||0} time${S.ment===1?'':'s'}, and it's listed with your score.</small></button>`}`},
+ leads(){const top=`<div class="two">${[['new','New leads'],['past','Past clients']].map(([k,t])=>`<button class="${bidTab===k?'on':''}" aria-pressed="${bidTab===k}" data-a="sub:${k}">${t}</button>`).join('')}</div>`;if(bidTab==='past')return top+clientsHTML();return top+mktHTML()+(S.leads.length?S.leads.map(l=>`<div class="item"><div class="row sp"><h3>${esc(l.who)}</h3><span class="dim">${l.town}</span></div><p>${l.com?(l.sys?'Commercial white TPO: ':'Commercial rubber: '):''}${KIND[l.k].n.toLowerCase()}, ${l.st==='new'?'about '+(Math.round(l.foot/100)*100).toLocaleString()+' sq ft':l.foot.toLocaleString()+' sq ft footprint'}</p>${l.st==='bid'?`<p>${l.byEst?"Your estimator's":'Your'} bid is in at <b>${usd(l.bid.price)}</b>. Waiting to hear.</p>`:l.st==='seen'?`<button class="go" data-a="bid:${l.id}">Write the bid</button>`:`<button data-a="inspect:${l.id}">Inspect and measure<br><small class="dim">${has('drone')?'45 min':'1.5 h'}, $12 gas</small></button>`}${l.st!=='bid'?`<small class="dim">Will call someone else after ${dstr(l.exp)}</small>`:''}</div>`).join(''):'<p>No leads yet. Knock doors, mail flyers or run ads to get the phone ringing.</p><button class="go" data-a="knock">Knock doors</button>')},
+ jobs(){return`<h2>Jobs</h2>`+planHTML()+S.cb.map((c,i)=>c.on?`<div class="item"><h3 class="bad">Leak at ${esc(c.who)}</h3><p>Fix it by ${dstr(c.lim)} or take a one-star review.</p><button class="go" data-a="fix:${i}">Fix the leak<br><small>4 h, ${c.k?'$420':'$140'}</small></button></div>`:'').join('')+(S.jobs.length?S.jobs.map(jobCard).join(''):'<p>Nothing on the board. Win a bid and it shows up here.</p>')},
+ crew(){const c=S.crew;return`<div class="row sp"><h2>Crew</h2><span class="dim">${c.length} on payroll</span></div>`+
+  [...Array(S.trucks).keys()].map(k=>{const m=c.filter(w=>w.c===k);return`<h3>Truck ${k+1}${k===0?' (yours)':''}</h3>`+(m.length?m.map(w=>`<div class="item"><div class="row sp"><b>${esc(w.n)}</b><span>${ROLE[w.r][0]}, $${w.w}/h</span></div><div class="row"><small style="width:56px">Skill</small><div class="bar x"><i style="width:${cl(w.s/1.35*100,5,100)}%;background:var(--link)"></i></div></div><div class="row"><small style="width:56px">Morale</small><div class="bar x"><i style="width:${w.m}%"></i></div></div>${w.out?`<small class="bad">Out until ${dstr(w.out)}</small>`:''}${w.miss?`<small class="dim">${w.miss} no-show${w.miss>1?'s':''}</small>`:''}<div class="row">${PRO[w.r]&&w.s>=PRO[w.r][1]?`<button data-a="promo:${w.id}">Promote to ${PRO[w.r][0]}</button>`:''}<button data-a="raise:${w.id}">Raise $1</button>${S.trucks>1?`<button data-a="move:${w.id}">Switch truck</button>`:''}<button data-a="fire:${w.id}">Let go</button></div></div>`).join(''):'<p class="dim">Nobody yet.</p>')+(m.length&&!m.some(w=>w.r==='foreman')?'<small class="dim">No foreman, so this crew only works when you\'re on the roof with them.</small>':'')}).join('')+
+  (c.length?`<button data-a="lunch" ${S.lunch?'disabled':''}>Buy lunch<br><small class="dim">${usd(16*c.length)}, lifts morale</small></button>`:'')+
+  `<h2>Hire</h2>`+(S.apps.length?S.apps.map(a=>`<div class="item"><div class="row sp"><b>${esc(a.n)}</b><span>${ROLE[a.r][0]}, $${a.w}/h</span></div><p class="dim">${a.s/ROLE[a.r][1]>1.08?'Fast and tidy.':a.s/ROLE[a.r][1]<.94?'Green, but shows up.':'Solid references.'} ${a.r==='foreman'?'Can run a job without you.':''}</p><button data-a="hire:${a.id}">Hire<br><small class="dim">$350 for gear and paperwork</small></button></div>`).join('')+`<button data-a="post">Run a new ad<br><small class="dim">$120. Replaces these with four new applicants.</small></button><small class="dim">These applicants are gone after ${dstr(S.appd,{month:'short',day:'numeric'})}.</small>`:'<button data-a="post">Post a help-wanted ad<br><small class="dim">$120, four applicants</small></button>')+
+  (S.done<5?`<small class="dim">Foremen start applying once you've finished 5 roofs. You've done ${S.done}.</small>`:'')+`<small class="dim">Wages carry 35% on top for payroll tax and workers' comp. Hands are paid only for hours worked, every Friday.</small>`+
+  (S.done>=8?`<h2>Office</h2><div class="item"><h3>Estimator${S.est>1?'s ('+S.est+')':''}</h3><p>${S.est>1?'Each one has':'Has'} 9 hours a day for bids, maintenance visits and calling past customers about maintenance contracts. $1,250 a week${S.est>1?' each':''}.</p>${S.est?`<div class="stp"><button data-a="marr:-5" aria-label="Lower house margin">−</button><b>Houses: ${S.marR??S.margin}% margin</b><button data-a="marr:5" aria-label="Raise house margin">+</button></div>${comOK()?`<div class="stp"><button data-a="marg:-5" aria-label="Lower commercial margin">−</button><b>Commercial: ${S.margin}% margin</b><button data-a="marg:5" aria-label="Raise commercial margin">+</button></div>`:''}${comOK()?`<div class="stp"><button data-a="low:-5" aria-label="Lower the floor">−</button><b>Down to ${S.low??25}% against ${rivOn()?riv().n:'a rival'}</b><button data-a="low:5" aria-label="Raise the floor">+</button></div>`:''}<div class="stp"><button data-a="bk:-2" aria-label="Book fewer days ahead">−</button><b>Book ${target()} work days ahead</b><button data-a="bk:2" aria-label="Book more days ahead">+</button></div>${comOK()?`<div class="two"><button class="${S.estCom?'':'on'}" aria-pressed="${!S.estCom}" ${S.estCom?'data-a="ecom"':''}>Bid everything</button><button class="${S.estCom?'on':''}" aria-pressed="${!!S.estCom}" ${S.estCom?'':'data-a="ecom"'}>Commercial only</button></div>`:''}<p><b>${openDays()<=0?'Paused. Bids still out should fill every truck.':estList().length?'Bidding tonight, biggest first.':S.estCom?'Waiting on commercial leads.':'Waiting on new leads.'}</b> ${openDays()>0?`About ${Math.ceil(openDays())} crew days to fill.`:''}</p><div>${disp()?`<div class="kv"><span>Work booked per truck</span><b>${(target()-(openDays()+S.leads.filter(l=>l.st==='bid').reduce((a,l)=>a+daysFor(total(l),staffed().reduce((x,c)=>x+power(c),0)/staffed().length)*.5,0))/staffed().length).toFixed(1)} days</b></div>`:staffed().map(c=>`<div class="kv"><span>Truck ${c+1}</span><b>${truckDays(c)} days booked</b></div>`).join('')}</div>${(e=>e?`<div><div class="kv"><span>Bids sent</span><b>${e.b}</b></div><div class="kv"><span>Won</span><b>${e.w}${e.w+e.l?` (${Math.round(100*e.w/(e.w+e.l))}%)`:''}</b></div>${[['rs','Houses'],['cm','Commercial']].map(([k,t])=>e[k]?`<div class="kv"><span>&nbsp; ${t}</span><b>${e[k][0]} of ${e[k][0]+e[k][1]} (${Math.round(100*e[k][0]/(e[k][0]+e[k][1]))}%)</b></div>`:'').join('')}<div class="kv"><span>Work brought in</span><b>${usd(e.v)}</b></div></div>`:'<small class="dim">His bids and wins will show here.</small>')(S.es)}${target()>8?'<small class="dim">Customers cancel if you haven\'t started within 16 days, so rain can bite you this far out.</small>':''}`:''}${S.est?`<div class="kv"><span>Follow-up calls</span><b>${S.es?.g||0} signed of ${S.es?.c||0}</b></div>${S.es?.f?`<div class="kv"><span>Contracts they signed</span><b>${usd(S.es.f)} a year</b></div>`:''}<div class="kv"><span>Left undone last night</span><b>${S.undone&&undoneTxt(S.undone)||'Nothing'}</b></div><button data-a="fu">${S.noFu?'Have them call past customers':'I\'ll make the follow-up calls myself'}</button>`:''}${S.est?`<button data-a="est2" ${S.est>2?'disabled':''}>Hire another estimator<br><small class="dim">$1,250 a week${(+S.own.van||0)>=S.est?', plus a $16,000 service truck':''}</small></button>`:''}${S.est>1?'<button data-a="estless">Let one go</button>':''}<button data-a="est">${S.est?S.est>1?'Let them all go':'Let the estimator go':'Hire an estimator'}</button></div><div class="item"><h3>Office manager</h3><p>Answers every call, chases late checks, sends every crew to the right job each morning and tells you what needs attention. $850 a week.</p><button data-a="office">${S.office?'Let the office manager go':'Hire an office manager'}</button></div>`:'')+`<div class="item"><h3>Accountant</h3><p>Works out your taxes, tells you what to put aside, spots year-end purchases and compares LLC, S corp and C corp. $900 a month.</p><button data-a="acct">${S.acct?'Let the accountant go':'Hire an accountant'}</button></div>`},
+ shop(){const it=(t,x)=>`<div class="item"><div class="row sp"><h3>${x[0]}</h3><b>${has(t)?'Owned':usd(x[1])}</b></div><p class="dim">${x[2]}</p>${has(t)?'':`<button data-a="buy:${t}">Buy</button>`}</div>`,ks=Object.keys(TOOLS),un=ks.filter(k=>!has(k));
+  return`<h2>Tools and trucks</h2>`+un.filter(k=>(k!=='cins'||has('rubber'))&&(!['boom','tpo'].includes(k)||comOK())&&(k!=='soft'||S.done>=8)&&(k!=='cam'||S.com>0)&&(k!=='rails'||S.done>=8)).map(k=>it(k,TOOLS[k])).join('')+`<div class="item"><div class="row sp"><h3>Another work truck</h3><b>$19,000</b></div><p class="dim">Seats 5 more hands, so another crew can work another roof. You run ${S.trucks} now. Adds ${S.trucks>=3?'$1,250':'$650'} a month.</p><button data-a="truck">Buy</button></div>`+
+  bldHTML()+`<h2>Marketing</h2>`+Object.keys(ADS).filter(k=>!has(k)).map(k=>it(k,ADS[k])).join('')+
+  `<div class="item"><div class="row sp"><h3>Mail flyers</h3><b>$150</b></div><p class="dim">One to three calls. One mailing a week.</p><button data-a="flyers" ${S.fly>S.day?'disabled':''}>Send</button></div><div class="item"><div class="row sp"><h3>Search ads</h3><b>$35 a day</b></div><p class="dim">About a lead every two days in season.</p><button data-a="ads">${S.ads?'Turn off':'Turn on'}</button></div><div class="item"><div class="row sp"><h3>Billboard on Route 30</h3><b>$1,200 a month</b></div><p class="dim">Billed on the first. Helps with commercial too.</p><button data-a="board">${S.board?'Take it down':'Put it up'}</button></div>`+
+  (un.length<ks.length?`<p class="dim">You own: ${ks.filter(has).map(k=>TOOLS[k][0].toLowerCase()).join(', ')}.</p>`:'')},
+ books(){const ms=Object.keys(S.books).sort(),b=S.books[mk()]||{},net=Object.values(b).reduce((a,x)=>a+x,0),l6=ms.slice(-6),mx=Math.max(1,...l6.map(m=>S.books[m].Jobs||0));
+  return`<h2>${dt(S.day).toLocaleDateString('en-US',{month:'long',year:'numeric',timeZone:'UTC'})}</h2><div>${Object.entries(b).sort((a,c)=>c[1]-a[1]).map(([k,v])=>`<div class="kv"><span>${k==='Jobs'?'Money in from jobs':k}</span><b>${usd(v)}</b></div>`).join('')||'<p class="dim">Nothing yet this month.</p>'}<div class="kv"><b>Net cash</b><b class="${net<0?'bad':'good'}">${usd(net)}</b></div></div>
+  <h2>Money in by month</h2><div class="cols">${l6.map(m=>`<div>${usd((S.books[m].Jobs||0)/1000)}k<i style="height:${Math.max(0,(S.books[m].Jobs||0)/mx*65)}%"></i>${new Date(m+'-15').toLocaleDateString('en-US',{month:'short'})}</div>`).join('')}</div>
+  ${taxHTML()}
+  <h2>Owed to you</h2>${S.ar.length?S.ar.map((a,i)=>`<div class="kv" style="align-items:center"><span>${esc(a.who)}, about ${dstr(a.due,{month:'short',day:'numeric'})}${a.adv?'<br><small class="dim">Rest of an advanced invoice</small>':''}</span><span class="row" style="flex:none"><b>${usd(a.a)}</b>${canAdv(a)?`<button data-a="adv:${i}">Advance</button>`:''}</span></div>`).join('')+(S.ar.filter(canAdv).length>1?`<button class="go" data-a="adv:all">Advance all commercial invoices<br><small>${usd(S.ar.filter(canAdv).reduce((x,a)=>x+a.a,0)*.77)} today, after a 3% fee</small></button>`:''):'<p class="dim">Everybody\'s paid up.</p>'}
+  <h2>Supplier account</h2>${S.sup?`<div><div class="kv"><span>Limit</span><b>${usd(supLimit())}</b></div><div class="kv"><span>Room left</span><b>${bills().some(b=>b.late)?'Frozen, bill past due':usd(supRoom())}</b></div>${bills().map((b,i)=>`<div class="kv" style="align-items:center"><span>${esc(b.who)}, ${b.late?'<b class="bad">past due</b>':'due '+dstr(b.due,{month:'short',day:'numeric'})}</span><span class="row" style="flex:none"><b>${usd(b.a)}</b><button data-a="pay:${i}">Pay</button></span></div>`).join('')}</div><small class="dim">Bills are paid by themselves on the due date. Each one paid on time raises your limit 10%, up to double. A late one freezes the account and resets that.</small>`:`<p>Get materials now and pay in 30 days. Takes 8 finished jobs and 4 stars.</p><button class="go" data-a="sup">Open a supplier account</button>`}
+  <h2>What you owe</h2><div><div class="kv"><span>Wages due Friday</span><b>${usd(S.owed+(S.est||0)*1250+(S.office?850:0))}</b></div><div class="kv"><span>Your pay, every Friday</span><b>${usd(ownPay())}</b></div>${claimsYr()?`<div class="kv"><span>Insurance claims in the last year</span><b>${claimsYr()} (premiums up ${Math.round((premUp()-1)*100)}%)</b></div>`:''}<div class="kv"><span>Overhead on the 1st</span><b>${usd(overhead())}</b></div>${officeCost()>0?`<div class="kv"><span>&nbsp; Office staff, managers and liability</span><b>${usd(officeCost())}</b></div><small class="dim">This grows with your sales: nothing up to $60,000 a month, then 6%, 10% and 14% on each step up.</small>`:''}${S.bld&&S.bld.loan>0?`<div class="kv"><span>Building loan</span><b>${usd(S.bld.loan)}</b></div>`:''}<div class="kv"><span>Credit line</span><b>${usd(credit())}</b></div></div><small class="dim">Your cash can go below zero up to the credit line, at 1.5% a month. Stay past the limit for more than 5 work days and it's over.</small>
+  ${sellHTML()}
+  <h2>Biggest sales</h2><label for="bname">Your name on the family list</label><input type="text" id="bname" maxlength="18" value="${esc(S.by||'')}">${scoreHTML()}
+  <h2>Your save</h2>${codeHTML()}
+  <h2>All time</h2><div><div class="kv"><span>Revenue</span><b>${usd(S.rev$)}</b></div><div class="kv"><span>Roofs finished</span><b>${S.done} (${S.com} commercial)</b></div></div>${S.prev?(o=>`<button class="blue" data-a="swap">Switch to your other company<br><small>${usd(o.cash)}, ${o.done} roofs</small></button>`)(JSON.parse(S.prev)):''}<button data-a="help">How to play</button><button data-a="reset">Start a new company</button>`}};
+function jobCard(j){const auto=boss(j.crew);return`<div class="item"><div class="row sp"><h3>${esc(j.who)}</h3><b>${usd(j.price)}</b></div><p>${KIND[j.k].n}, ${j.town}. ${j.sq.toFixed(1)} squares${j.p?', '+j.p+'/12 pitch':', flat, '+sysName(j)}.</p>${j.start?`<div class="bar" role="img" aria-label="${pctDone(j)}% done"><i style="width:${pctDone(j)}%"></i></div><small>${pctDone(j)}% done. ${j.on} day${j.on===1?'':'s'} in, ${j.prom} promised${j.tarp?', tarped':''}.</small>`:`<small class="dim">Start by ${dstr(j.by)} or they cancel.</small>`}<div class="row"><button class="go x" data-a="work:${j.id}">${j.start?'Get back up there':'Start the job'}</button>${S.trucks>1&&!disp()?`<button data-a="jc:${j.id}">Truck ${j.crew+1}</button>`:''}</div>${auto&&!disp()?`<small class="dim">Or leave it: ${esc(auto.n)} runs truck ${j.crew+1} when you end the day.</small>`:''}</div>`}
+const NAV=[['today','Today','<path d="M3 11 12 4l9 7M6 9v11h12V9"/>'],['leads','Bids','<path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h3"/>'],['jobs','Jobs','<path d="M7 21V3M15 21V3M7 7h8M7 12h8M7 17h8"/>'],['crew','Crew','<path d="M5 15a7 7 0 0 1 14 0M3 15h18M10 8V5h4v3M8 19h8"/>'],['shop','Shop','<path d="M4 5h11v5H4zM15 6h4l1 2-5 1M9 10v11"/>'],['books','Books','<path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/>']];
+function render(){if(!S)return;
+ $('cash').textContent=usd(S.cash);$('cash').style.color=S.cash<0?'#ffc2ad':'#fff';$('date').textContent=dstr(S.day);
+ $('stars').textContent=S.rev.length?`★ ${stars().toFixed(1)} from ${S.rev.length} review${S.rev.length>1?'s':''}`:'No reviews yet';$('left').textContent=`${clock(S.used)}, ${left().toFixed(1)} h of light`;
+ $('main').innerHTML=V[tab]();
+ const bd={leads:S.leads.filter(l=>l.st!=='bid').length,jobs:S.jobs.length+S.cb.filter(c=>c.on).length};
+ $('nav').innerHTML=NAV.map(([k,n,p])=>`<button class="${tab===k?'on':''}" ${tab===k?'aria-current="page"':''} data-a="tab:${k}"><svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>${n}${bd[k]?`<i>${bd[k]}</i>`:''}</button>`).join('');
+ coach();$('yard').hidden=tab!=='today';if(tab==='today')drawYard($('yard'));
+ if(S.sold){if($('veil').hidden)soldUI();return}
+ if(S.over){queue=[];ask0(`<h2>The bank called</h2><p>${esc(S.name)} ran out of road on ${dstr(S.day,{month:'long',day:'numeric',year:'numeric'})}. You finished ${S.done} roof${S.done===1?'':'s'} and brought in ${usd(S.rev$)}.</p><p>Most roofers fail from cash flow, not bad roofs. Take deposits, price for overhead, and don't float a big commercial job on fumes.</p>`,[['Start over','go',()=>{S=null;$('start').hidden=false;drawYard($('sc'),1)}]])}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b||b.disabled)return;touched=true;const[a,...v]=b.dataset.a.split(':');A[a]?.(v.join(':'))});
+
+/* ---------- saving: this browser at once, then online under the player's save code ---------- */
+const KEY='square-one-save',LS={get(k){try{return localStorage.getItem('square-one-'+k)||''}catch{return''}},set(k,v){try{localStorage.setItem('square-one-'+k,v)}catch{}}};
+let saveSt='local',cq=0,sending=false,hold=false,wake=null,rev=+LS.get('rev')||0;
+const ABC='BCDGHJKLMNPQRSTVWXZ23456789',okCode=c=>/^[A-Z2-9]{12}$/.test(c),tidy=c=>String(c).toUpperCase().replace(/[^A-Z0-9]/g,''),pretty=c=>c.replace(/(.{4})(?=.)/g,'$1-');
+let code=LS.get('code')||(document.cookie.match(/(?:^|; )sq1=([A-Z2-9]{12})/)||[])[1]||'',codeNew=!code;
+if(!okCode(code)){code=[...crypto.getRandomValues(new Uint8Array(12))].map(b=>ABC[b%ABC.length]).join('');codeNew=true;rev=0}
+let fam=LS.get('fam');
+const online=location.protocol!=='file:';
+const api=(m,p,body,h={})=>fetch('/api/'+p,{method:m,body,headers:{'X-Code':code,...(fam?{'X-Family':encodeURIComponent(fam)}:{}),...h}});
+function setCode(c,r){code=c;codeNew=false;rev=r;LS.set('code',c);LS.set('rev',r)}
+function save(quick){if(!S)return;S.t=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}if(!quick)push()}
+const pack=o=>JSON.stringify(o,(k,v)=>typeof v==='number'&&!Number.isInteger(v)?Math.round(v*1e4)/1e4:v);
+async function cloudSet(){const t=S.t,z=pack(S),c=code;const tr=LS.get('tries').split(',').filter(x=>x&&x!==String(t));LS.set('tries',[...tr,t].slice(-20).join(','));
+ const r=await api('PUT','save',z,{'X-T':String(t),'X-Rev':String(rev)});if(c!==code)return;
+ if(r.status===409){const d=await r.json();if(LS.get('tries').split(',').includes(String(d.t))){rev=d.rev;LS.set('rev',rev);cq=1;return}hold=true;await pull();return}
+ if(!r.ok)throw r.status;setCode(c,(await r.json()).rev);LS.set('sync',t);LS.set('tries','');setSave('cloud')}
+async function push(){if(!online||!S||hold)return;cq=1;if(sending)return;sending=true;let bad=0;
+ while(cq&&!hold){cq=0;try{if(S){await cloudSet();bad=0}}catch(e){setSave('local');cq=1;bad++}
+  await new Promise(r=>{const t=setTimeout(r,bad?Math.min(120000,15000*bad):15000);wake=()=>{clearTimeout(t);r()}});wake=null}sending=false}
+addEventListener('visibilitychange',()=>{if(document.hidden){if(S){if(+LS.get('sync')!==S.t)push()}wake?.()}});
+addEventListener('online',()=>{push();wake?.()});
+// Compare with the online copy. Loads it when this phone has nothing newer, asks when both changed.
+async function pull(){const r=await api('GET','save');if(r.status===404){rev=0;hold=false;if(S)push();return}if(!r.ok)throw r.status;
+ const d=await r.json(),mine=[...LS.get('tries').split(','),LS.get('sync')].includes(String(d.t));
+ if(d.rev===rev||(S&&mine)){setCode(code,d.rev);hold=false;if(S){setSave('cloud');push()}else take(d);return}
+ if(!S||S.t===+LS.get('sync')){take(d);return}
+ const s=JSON.parse(d.s);hold=true;setSave('local');
+ ask('Two versions of your game',`<p>This game was also played on another phone or browser. Which one do you want to keep?</p><div class="kv"><span>Here: ${esc(S.name)}</span><b>${usd(S.cash)}, ${S.done} roofs</b></div><div class="kv"><span>Other one: ${esc(s.name)}</span><b>${usd(s.cash)}, ${s.done} roofs</b></div>`,[['Keep this one','',()=>{setCode(code,d.rev);hold=false;push()}],['Load the other one','go',()=>take(d)]])}
+function take(d){const s=scrub(d.s);if(!s)return;setCode(code,d.rev);LS.set('sync',d.t);hold=false;try{localStorage.setItem(KEY,JSON.stringify(s))}catch{}setSave('cloud');load(s)}
+function scrub(z){try{const s=JSON.parse(JSON.stringify(JSON.parse(z)).replace(/[<>]/g,''));return s&&s.v===1&&typeof s.name==='string'&&Array.isArray(s.jobs)&&Array.isArray(s.crew)&&typeof s.cash==='number'?s:null}catch{return null}}
+function setSave(v){if(v===saveSt)return;const was=saveSt;saveSt=v;if(was==='cloud'&&v==='local'&&!hold)toast('Can\'t get online. Saving on this device for now.');document.querySelectorAll('.svst').forEach(e=>e.innerHTML=saveTxt())}
+const saveTxt=()=>saveSt==='cloud'?`<b class="good">Saved online.</b> Your save code is <b style="white-space:nowrap;user-select:all">${pretty(code)}</b>. Write it down. It brings this game back on any phone or browser.`:'<b class="bad">Saved on this device only.</b> It will save online by itself once you have a connection. Until then, clearing your browser would erase it.';
+const codeHTML=()=>`<p class="svst">${saveTxt()}</p><small class="dim">Anyone with the code can open your game, so keep it to yourself.</small><button data-a="cpcode">Copy my save code</button><button data-a="usecode">Use a different save code</button><button data-a="dl">Download a backup file</button><button data-a="ul">Load a backup file</button>`;
+let typed='';document.addEventListener('input',e=>{if(e.target.classList.contains('typed'))typed=e.target.value});
+Object.assign(A,{
+ async cpcode(){try{await navigator.clipboard.writeText(pretty(code));toast('Copied '+pretty(code))}catch{toast('Your code is '+pretty(code))}},
+ usecode(){typed='';ask('Pick up a saved game',`<label for="ucode">Save code</label><input type="text" id="ucode" class="typed" maxlength="20" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX">${S?`<p>This replaces ${esc(S.name)} on this device. ${saveSt==='cloud'?`To come back to it, you'll need its code: <b>${pretty(code)}</b>.`:'<b class="bad">It isn\'t saved online yet, so download a backup first.</b>'}</p>`:'<p>You\'ll find it at the bottom of the Books tab on your other phone or browser.</p>'}`,[['Cancel',''],['Load it','go',()=>useCode(tidy(typed))]])},
+ dl(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([pack(S)],{type:'application/json'}));a.download=(S.name.replace(/[^\w -]/g,'').trim()||'roofing')+' backup.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000)},
+ ul(){let i=document.getElementById('bkf');if(!i){i=document.createElement('input');i.type='file';i.id='bkf';i.hidden=true;i.accept='.json,.txt,application/json,text/plain';document.body.append(i);i.onchange=async()=>{const f=i.files[0];i.value='';if(!f)return;const s=scrub(await f.text());if(!s){toast('That isn\'t a Square One backup.');return}const go=()=>{load(s);save();toast('Loaded '+s.name+'.')};S?ask('Load this backup?',`<p>${esc(s.name)}, ${usd(s.cash)}, ${s.done} roofs. It replaces ${esc(S.name)}.</p>`,[['Cancel',''],['Load it','go',go]]):go()}}i.click()},
+ bv(v){view=v;boardDraw()},
+ fam(){typed=fam;if(!$('veil').hidden)closeSheet();ask('Family list',`<p>Agree on one code with your family. Everyone who enters it shares a private list, and each player's name shows on it.</p><label for="fcode">Family code, 6 characters or more</label><input type="text" id="fcode" class="typed" maxlength="40" autocomplete="off" autocapitalize="none" value="${esc(fam)}"><small class="dim">Pick something strangers wouldn't guess, like three random words.</small>`,[...(fam?[['Leave the list','',()=>setFam('')]]:[['Cancel','',()=>{}]]),['Save','go',()=>{const c=typed.trim();if(c.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'').length<6)toast('Use at least 6 letters or numbers.');else setFam(c)}]])}});
+async function useCode(c){if(!okCode(c)){toast('That code should be 12 letters and numbers.');return}
+ try{const r=await fetch('/api/save',{headers:{'X-Code':c}});if(r.status===404){toast('No game has that code. Check it and try again.');return}if(!r.ok)throw 0;const d=await r.json();code=c;LS.set('tries','');take(d);toast('Loaded '+S.name+'.')}catch{toast('Couldn\'t reach the game. Try again in a minute.')}}
+async function setFam(c){fam=c;LS.set('fam',c);view=c?'fam':'all';famList=[];boardDraw();try{await api('POST','family')}catch{}poll();toast(c?'You\'re on the family list.':'You left the family list.')}
+function load(s){clearTimeout(SIM.tm);SIM={on:0};S=s;if(S.est&&S.estCom===undefined&&comOK())S.estCom=1;$('start').hidden=true;if(S.roof&&RJ()){openRoof()}else{S.roof=null;$('roof').hidden=true}render()}
+async function link(){if(!online)return;poll();if(codeNew){if(S)push();return}try{await pull()}catch{if(S)push()}}
+function start(){$('pname').value=LS.get('name');let s=null;try{s=JSON.parse(localStorage.getItem(KEY))}catch{}
+ if(s?.v===1)load(s);else{$('start').hidden=false;drawYard($('sc'),1)}
+ document.fonts?.ready.then(()=>{if(S)render();else drawYard($('sc'),1)});link();requestAnimationFrame(loop)}
+addEventListener('resize',()=>{if(S){if(tab==='today')drawYard($('yard'))}else drawYard($('sc'),1)});
+if(location.hash==='#dev')window.G={pack,push,get code(){return code},get mine(){return mine},sendScores,poll,get saveSt(){return saveSt},mStep,trouble,outlook,callMentor,bidAt,mentorCheck,roofTip,share,heat,mktLeft,mkt,buyoutCost,riv,avgSales,officeCost,tip,simStep,simStart,get SIM(){return SIM},callOdds,RISK,claimsYr,overhead,estDay,followUps,newLead,bldDep,bldPay,bldEq,buyBld,mh,matRate,taxOn,owed,tx,accRecs,nextDue,taxGap,needJar,entOf,yearBooks,dayOf,cutBy,plan,recs,say,offer,startTalk,clients,signed,arr,biz,makeOffers,closeDeal,doVisit,due,WHO,get T(){return T},get scores(){return scores},A,get S(){return S},set S(x){S=x},workCell,endDay,costs,sendBid,addLead,winP,closeSheet,can,RJ,autoDay,render,ask0,power,left,fresh,makeJob,startJob,finish,doCell};
+start();
+}
+</script></body></html>
